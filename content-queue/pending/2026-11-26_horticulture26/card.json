@@ -23,11 +23,22 @@
   "videoPath": "bharat100-studio/content-queue/pending/2026-11-26_horticulture26/video.mp4",
   "thumbnailFile": "thumbnail.jpg",
   "thumbnailFrame": 175,
-  "status": "pending",
+  "status": "scheduled",
   "platforms": [
     "Instagram",
     "YouTube",
     "X",
     "Threads"
-  ]
+  ],
+  "approvedAt": "2026-11-28T20:36:18.792Z",
+  "scheduledAt": "2026-11-28T20:48:21.341Z",
+  "bufferPostIds": {
+    "Instagram": "6b0b3b4d1a50ad40506603ee",
+    "X": "6b0b3b4fc2c05b6cf49d921d",
+    "Threads": "6b0b3b5164285fb3373607a6"
+  },
+  "thumbnailSetOk": true,
+  "youtubeVideoId": "ZfpWDC4WbNM",
+  "youtubeUrl": "https://youtube.com/watch?v=ZfpWDC4WbNM",
+  "youtubeScheduledAt": "2026-11-28T20:48:36.323Z"
 }
