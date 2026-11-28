@@ -45,5 +45,7 @@
   "facebookPostId": "1850863969700503",
   "facebookScheduledAt": "2026-11-28T20:50:23.264Z",
   "mastodonStatusId": "296834",
-  "mastodonScheduledAt": "2026-11-28T20:50:30.934Z"
+  "mastodonScheduledAt": "2026-11-28T20:50:30.934Z",
+  "blueskyPostUri": "at://did:plc:qpuxotrsnxru3ntu2qtpdunj/app.bsky.feed.post/3n3fmg6jfkz26",
+  "blueskyPostedAt": "2026-11-28T21:09:40.035Z"
 }
