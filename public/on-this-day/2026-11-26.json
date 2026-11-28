@@ -1,0 +1,46 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "1949",
+      "headline": "After three years of debate, the document that still runs the country was finally adopted."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "What happened",
+      "headline": "The Constituent Assembly formally adopted the Constitution of India on November 26, 1949.",
+      "body": "The drafting process ran from December 1946 to November 1949 - nearly three years of debate across the Assembly before the final document was adopted. It took effect two months later, on January 26, 1950, now celebrated as Republic Day."
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "Why the date is marked separately",
+      "headline": "The Government of India declared November 26 as Constitution Day in 2015, distinct from Republic Day.",
+      "body": "Constitution Day - Samvidhan Divas - marks the day the document itself was adopted, separate from the day it formally came into force. It remains the world's longest written constitution."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "A Viksit Bharat is still built on the same document nearly three years of debate produced.",
+      "body": "Every institution, election, and policy shaping India's path to 2047 traces back to the framework adopted on this day in 1949."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "Business Standard - Indian Constitution turns 75: how it became world's longest written charter",
+      "url": "https://www.business-standard.com/india-news/indian-constitution-turns-75-how-it-became-world-s-longest-written-charter-124112600561_1.html"
+    },
+    {
+      "text": "Wikiwand - Constitution Day (India)",
+      "url": "https://wikiwand.com/en/Constitution_Day_(India)"
+    }
+  ]
+}

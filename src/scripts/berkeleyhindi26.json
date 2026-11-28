@@ -1,0 +1,47 @@
+{
+  "id": "berkeleyhindi26",
+  "title": "A family just gave UC Berkeley's Hindi program its largest gift ever",
+  "pillar": "Diaspora Dividend",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-11-28",
+  "sources": [
+    "American Bazaar, October 16, 2026 - UC Berkeley gets largest gift to elevate Hindi studies",
+    "UC Berkeley Arts & Humanities - Milestone gift to the Department of South and Southeast Asian Studies"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "Usha Jain spent 44 years building UC Berkeley's Hindi language program from the ground up.",
+      "sub": "Her own family just gave it the largest gift in its history."
+    },
+    {
+      "kind": "point",
+      "text": "Jain arrived in the US from India in 1960 and was hired as a Hindi instructor at UC Berkeley in 1964, going on to shape the program for over four decades.",
+      "narration": "Jain arrived in the US from India in nineteen sixty and was hired as a Hindi instructor at UC Berkeley in nineteen sixty-four, going on to shape the program for over four decades."
+    },
+    {
+      "kind": "point",
+      "text": "Her daughter Amita Jain and son-in-law Niteen Patkar have now established two endowments in her honor - one for Hindi language instruction, and one supporting graduate students in the department.",
+      "narration": "Her daughter Amita Jain and son in law Niteen Patkar have now established two endowments in her honor, one for Hindi language instruction, and one supporting graduate students in the department."
+    },
+    {
+      "kind": "stat",
+      "text": "The department's own chair called it the largest gift in the history of UC Berkeley's South and Southeast Asian Studies department.",
+      "stat": "Largest Ever",
+      "statLabel": "gift in the history of UC Berkeley's Dept. of South & Southeast Asian Studies",
+      "narration": "The department's own chair called it the largest gift in the history of UC Berkeley's South and Southeast Asian Studies department."
+    },
+    {
+      "kind": "closer",
+      "text": "She built the program for four decades without ever asking for this -",
+      "sub": "her own family made sure it would outlast her anyway.",
+      "narration": "She built the program for four decades without ever asking for this. Her own family made sure it would outlast her anyway."
+    }
+  ],
+  "outroCta": "Follow for the next diaspora story",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next diaspora story.",
+  "caption": "Usha Jain spent 44 years building UC Berkeley's Hindi language program from the ground up. Her own family just gave it the largest gift in its history.\n\nJain arrived in the US from India in 1960 and was hired as a Hindi instructor at UC Berkeley in 1964, shaping the program for over four decades. Her daughter Amita Jain and son-in-law Niteen Patkar have now established two endowments in her honor - one for Hindi language instruction, and one supporting graduate students in the department.\n\nThe department's own chair called it the largest gift in the history of UC Berkeley's South and Southeast Asian Studies department.\n\nShe built the program for four decades without ever asking for this. Her own family made sure it would outlast her anyway.\n\nSources: American Bazaar, UC Berkeley Arts & Humanities",
+  "hashtags": ["#Bharat100", "#IndianDiaspora", "#India2047", "#Education", "#HindiLanguage"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}

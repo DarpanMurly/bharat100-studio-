@@ -1,0 +1,46 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "1927",
+      "headline": "He built a prosthetic foot cheap enough for anyone - and it's since been fitted on over a million people."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "What happened",
+      "headline": "Dr. Pramod Karan Sethi, born November 28, 1927, co-invented the Jaipur Foot - a low-cost prosthetic limb.",
+      "body": "Working at SMS Medical College, Jaipur, Sethi and craftsman Ram Chandra Sharma designed a rubber-based prosthetic foot that could be made cheaply and worked well for people walking barefoot, squatting, or working in fields - conditions most Western prosthetics weren't built for."
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "The scale of the impact",
+      "headline": "The Jaipur Foot has since been fitted on an estimated one million-plus amputees, mostly in developing countries.",
+      "body": "Sethi received the Ramon Magsaysay Award in 1981 for the work - recognition for a design built specifically around what low-income amputees actually needed, not what the existing prosthetics industry assumed they needed."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "A Viksit Bharat benefits every time a medical innovation is designed for the people who actually need it, not just the people who can afford it.",
+      "body": "The Jaipur Foot is still one of India's most-cited examples of frugal innovation solving a problem at the scale it actually exists."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "NY Sun - P.K. Sethi, 80, Invented Prosthetic Foot",
+      "url": "https://www.nysun.com/article/obituaries-pk-sethi-80-invented-prosthetic-foot"
+    },
+    {
+      "text": "Ramon Magsaysay Award Foundation - P.K. Sethi profile",
+      "url": "https://rmaward.asia/?p=3084"
+    }
+  ]
+}

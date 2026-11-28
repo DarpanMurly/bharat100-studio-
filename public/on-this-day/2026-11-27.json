@@ -1,0 +1,46 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "1907",
+      "headline": "One poem made him a legend. His son made the family name a household one."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "What happened",
+      "headline": "Harivansh Rai Bachchan, one of Hindi literature's most celebrated poets, was born on November 27, 1907, in Allahabad.",
+      "body": "He's best remembered for \"Madhushala\" (The House of Wine), a long poem using the metaphor of a tavern to explore life, death, and philosophy - a work that remains a touchstone of modern Hindi poetry nearly a century later."
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "What came after",
+      "headline": "His son carried the family name into an entirely different art form.",
+      "body": "Harivansh Rai Bachchan's son, Amitabh Bachchan, went on to become one of Indian cinema's most enduring stars - a second act for the family name that reached a far larger audience than the poetry alone."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "A Viksit Bharat still draws on the literary tradition poets like Bachchan built, long before the country had the global stage it has today.",
+      "body": "Hindi literature's reach into the present - through poetry, cinema, and everything in between - traces back to work like his."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "Wikipedia - Harivansh Rai Bachchan",
+      "url": "https://en.wikipedia.org/wiki/Harivansh_Rai_Bachchan"
+    },
+    {
+      "text": "The Knowledge Library - November 27 in history",
+      "url": "https://www.theknowledgelibrary.in/?p=67878"
+    }
+  ]
+}

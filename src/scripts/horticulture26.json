@@ -1,0 +1,46 @@
+{
+  "id": "horticulture26",
+  "title": "India's horticulture output is projected at a record, from less farmland than last year",
+  "pillar": "Sector Futures",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-11-26",
+  "sources": [
+    "NewKerala/ANI, November 17, 2026 - India achieves record horticulture output projection, 386.9 lakh tonnes",
+    "News on Air, November 2026 - Agriculture Minister projects India's horticulture production to reach 386.9 lakh tonnes in 2025-26"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "India's farmland for horticulture actually shrank this year.",
+      "sub": "The projected harvest grew anyway."
+    },
+    {
+      "kind": "stat",
+      "text": "India's horticulture output for 2025-26 is projected at a record 386.9 lakh tonnes, up 4.36% from last year.",
+      "stat": "386.9 Lakh T",
+      "statLabel": "projected horticulture output, 2025-26 (3rd Advance Estimate)",
+      "narration": "India's horticulture output for twenty twenty five, twenty six is projected at a record three hundred eighty six point nine lakh tonnes, up four point three six percent from last year."
+    },
+    {
+      "kind": "point",
+      "text": "That growth came even as the land under cultivation fell slightly, from 301.36 to 297.21 lakh hectares - more output from less land.",
+      "narration": "That growth came even as the land under cultivation fell slightly, from three hundred one point three six to two hundred ninety seven point two one lakh hectares. More output from less land."
+    },
+    {
+      "kind": "point",
+      "text": "Potato output alone jumped nearly 12%, and floriculture grew over 14% - both ahead of the overall average."
+    },
+    {
+      "kind": "closer",
+      "text": "This is still a projection, not a final count -",
+      "sub": "but a smaller footprint producing a bigger harvest is exactly the kind of growth that compounds.",
+      "narration": "This is still a projection, not a final count. But a smaller footprint producing a bigger harvest is exactly the kind of growth that compounds."
+    }
+  ],
+  "outroCta": "Follow for the next sector breakdown",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next sector breakdown.",
+  "caption": "India's farmland for horticulture actually shrank this year. The projected harvest grew anyway.\n\nIndia's horticulture output for 2025-26 is projected at a record 386.9 lakh tonnes, up 4.36% from last year - even as land under cultivation fell slightly, from 301.36 to 297.21 lakh hectares. More output from less land.\n\nPotato output alone jumped nearly 12%, and floriculture grew over 14% - both ahead of the overall average.\n\nThis is still a projection, not a final count. But a smaller footprint producing a bigger harvest is exactly the kind of growth that compounds.\n\nSources: NewKerala/ANI, News on Air (November 2026)",
+  "hashtags": ["#Bharat100", "#IndiaEconomy", "#Agriculture", "#Horticulture", "#India2047", "#FarmProductivity", "#IndiaGrowth"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads"]
+}

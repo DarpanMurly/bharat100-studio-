@@ -1,0 +1,46 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "1993",
+      "headline": "Parliament adjourned in his memory - rare for someone who never held office."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "What happened",
+      "headline": "J.R.D. Tata, the industrialist known as the father of Indian civil aviation, died on November 29, 1993, in Geneva, at age 89.",
+      "body": "As chairman of Tata Group, Tata built the conglomerate into one of India's most significant industrial houses across decades, and personally founded India's first commercial airline, Tata Airlines, which later became Air India."
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "How he was remembered",
+      "headline": "India's Parliament adjourned in his memory - an honor rarely extended to someone who was never a member.",
+      "body": "He was awarded the Bharat Ratna, India's highest civilian honor, in 1992, a year before his death - recognition that arrived while he could still see the economy he'd helped build begin opening up after 1991's liberalization."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "A Viksit Bharat still runs on institutions built by people who treated industry as a long-term national project, not a short-term bet.",
+      "body": "Tata died just as India's economy was opening to the world - leaving behind a company positioned to meet that moment because of decades of groundwork laid well before it arrived."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maps of India - J.R.D. Tata passed away",
+      "url": "https://www.mapsofindia.com/on-this-day/29th-november-1993-j-r-d-tata-industrialist-aviator-and-philanthropist-passed-away"
+    },
+    {
+      "text": "Free Press Journal - JRD Tata Death Anniversary",
+      "url": "https://www.freepressjournal.in/business/jrd-tata-death-anniversary-remembering-the-life-and-legacy-of-the-father-of-indian-aviation-on-his-memorial-day"
+    }
+  ]
+}
