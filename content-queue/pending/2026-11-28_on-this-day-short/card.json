@@ -48,5 +48,9 @@
   "mastodonScheduledAt": "2026-11-28T20:50:30.934Z",
   "blueskyPostUri": "at://did:plc:qpuxotrsnxru3ntu2qtpdunj/app.bsky.feed.post/3n3fmg6jfkz26",
   "blueskyPostedAt": "2026-11-28T21:09:40.035Z",
-  "facebookFirstCommentId": "1850863969700503_1215844617778577"
+  "facebookFirstCommentId": "1850863969700503_1215844617778577",
+  "bufferPostLinks": {
+    "Instagram": "https://www.instagram.com/reel/DgTJwKBhFRQ/",
+    "Threads": "https://www.threads.com/@bharatat100/post/DgTJwPGBg6n"
+  }
 }
