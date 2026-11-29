@@ -1,0 +1,46 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "2000",
+      "headline": "A 50th-anniversary pageant in London crowned an Indian woman for the second year running."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "What happened",
+      "headline": "Priyanka Chopra was crowned Miss World 2000 at the Millennium Dome in London on November 30, 2000.",
+      "body": "It was the pageant's 50th-anniversary edition. She was crowned by the reigning Miss World, fellow Indian Yukta Mookhey - making it back-to-back Indian wins, and the fifth Indian Miss World overall."
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "What came after",
+      "headline": "The crown was a starting point, not the story - she went on to build one of the most recognizable entertainment careers to come out of India.",
+      "body": "Decades of Bollywood lead roles followed, then a crossover into American film and television most Indian entertainers hadn't attempted at that scale."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "Soft power compounds the same way economic power does.",
+      "body": "A global stage in 2000 became a global career by the 2020s - the kind of visibility that makes India's culture, not just its economy, a reference point abroad."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "Wikipedia - Miss World 2000",
+      "url": "https://en.wikipedia.org/wiki/Miss_World_2000"
+    },
+    {
+      "text": "Gulf News - Priyanka Chopra celebrates 20 years of being crowned Miss World",
+      "url": "https://gulfnews.com/entertainment/bollywood/priyanka-chopra-celebrates-20-years-of-being-crowned-miss-world-1.74846037"
+    }
+  ]
+}

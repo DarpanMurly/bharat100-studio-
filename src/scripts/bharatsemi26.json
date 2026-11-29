@@ -1,0 +1,46 @@
+{
+  "id": "bharatsemi26",
+  "title": "A Delhi chip startup just raised $24M to build sensors most of the world still imports",
+  "pillar": "Personal Growth",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-11-30",
+  "sources": [
+    "TechCrunch, November 15, 2026 - Indian chip startup Bharat Semi lands $24M seed round as it eyes global AI sensor market",
+    "YourStory, November 2026 - Bharat Semi raises $24M to develop AI-enabled sensors"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "Vrinda Kapoor left a government frontier-tech role to build chips.",
+      "sub": "Investors just backed that bet with $24 million."
+    },
+    {
+      "kind": "point",
+      "text": "Kapoor, formerly with NITI Aayog's Frontier Tech Hub, co-founded Bharat Semi with Vinayak Dalmia to build AI-enabled, single-chip image sensors.",
+      "narration": "Kapoor, formerly with NITI Aayog's Frontier Tech Hub, co-founded Bharat Semi with Vinayak Dalmia to build AI enabled, single chip image sensors."
+    },
+    {
+      "kind": "stat",
+      "text": "The New Delhi startup raised a $24 million all-equity seed round, led by Info Edge, South Park Commons, and IndusBridge Ventures.",
+      "stat": "$24 Million",
+      "statLabel": "seed round, Bharat Semi (Nov 2026)",
+      "narration": "The New Delhi startup raised a twenty four million dollar all equity seed round, led by Info Edge, South Park Commons, and IndusBridge Ventures."
+    },
+    {
+      "kind": "point",
+      "text": "The goal: commercial production by 2027, competing in a sensor market India currently imports almost all of."
+    },
+    {
+      "kind": "closer",
+      "text": "Most chip stories in India are about fabs everyone can see.",
+      "sub": "This one is about the sensor inside everything else - built here instead of imported.",
+      "narration": "Most chip stories in India are about fabs everyone can see. This one is about the sensor inside everything else, built here instead of imported."
+    }
+  ],
+  "outroCta": "Follow for the next builder story",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next builder story.",
+  "caption": "Vrinda Kapoor left a government frontier-tech role to build chips. Investors just backed that bet with $24 million.\n\nKapoor, formerly with NITI Aayog's Frontier Tech Hub, co-founded Bharat Semi with Vinayak Dalmia to build AI-enabled, single-chip image sensors. The New Delhi startup raised a $24 million all-equity seed round, led by Info Edge, South Park Commons, and IndusBridge Ventures - aiming for commercial production by 2027, in a sensor market India currently imports almost all of.\n\nMost chip stories in India are about fabs everyone can see. This one is about the sensor inside everything else - built here instead of imported.\n\nSources: TechCrunch, YourStory (November 2026)",
+  "hashtags": ["#Bharat100", "#Startup", "#DeepTech", "#India2047", "#Semiconductors", "#WomenInTech", "#IndiaGrowth"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}

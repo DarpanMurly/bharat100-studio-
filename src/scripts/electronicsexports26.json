@@ -1,0 +1,46 @@
+{
+  "id": "electronicsexports26",
+  "title": "India's electronics exports jumped 44% in six months - and it's not just phones anymore",
+  "pillar": "Sector Futures",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-11-30",
+  "sources": [
+    "News On Air (Govt. of India), November 17, 2026 - India's electronics exports grow 44% to $32 bn in six months this fiscal",
+    "Free Press Journal, November 2026 - India's electronics exports jump 44 per cent to $31.97 billion in April-September FY27"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "India's electronics exports didn't just grow this year.",
+      "sub": "They grew nearly half again in six months."
+    },
+    {
+      "kind": "stat",
+      "text": "Electronics exports rose 44% to $31.97 billion between April and September 2026, up from $22.20 billion a year earlier.",
+      "stat": "$31.97 Bn",
+      "statLabel": "electronics exports, April-September FY27 (+44% YoY)",
+      "narration": "Electronics exports rose forty four percent to thirty one point nine seven billion dollars between April and September twenty twenty six, up from twenty two point two billion dollars a year earlier."
+    },
+    {
+      "kind": "point",
+      "text": "Smartphones still lead at $18.17 billion, up nearly 36% - but it's no longer a one-product story.",
+      "narration": "Smartphones still lead at eighteen point one seven billion dollars, up nearly thirty six percent. But it's no longer a one product story."
+    },
+    {
+      "kind": "point",
+      "text": "Everything else - circuit boards, networking gear, memory chips - grew even faster than smartphones did."
+    },
+    {
+      "kind": "closer",
+      "text": "A sector built on assembling one product is fragile.",
+      "sub": "A sector where the other products are growing faster than the flagship is the one that compounds toward 2047.",
+      "narration": "A sector built on assembling one product is fragile. A sector where the other products are growing faster than the flagship is the one that compounds toward twenty forty seven."
+    }
+  ],
+  "outroCta": "Follow for the next sector breakdown",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next sector breakdown.",
+  "caption": "India's electronics exports didn't just grow this year. They grew nearly half again in six months.\n\nElectronics exports rose 44% to $31.97 billion between April and September 2026, up from $22.20 billion a year earlier. Smartphones still lead at $18.17 billion, up nearly 36% - but it's no longer a one-product story. Everything else - circuit boards, networking gear, memory chips - grew even faster than smartphones did.\n\nA sector built on assembling one product is fragile. A sector where the other products are growing faster than the flagship is the one that compounds toward 2047.\n\nSources: News On Air (Govt. of India), Free Press Journal (November 2026)",
+  "hashtags": ["#Bharat100", "#IndiaEconomy", "#Electronics", "#MakeInIndia", "#India2047", "#Exports", "#IndiaGrowth"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads"]
+}

@@ -32,6 +32,7 @@ import avinashgupta26 from "./scripts/avinashgupta26.json";
 import banaji26 from "./scripts/banaji26.json";
 import batteryStorage26 from "./scripts/battery-storage26.json";
 import berkeleyhindi26 from "./scripts/berkeleyhindi26.json";
+import bharatsemi26 from "./scripts/bharatsemi26.json";
 import budget from "./scripts/budget.json";
 import c295tata26 from "./scripts/c295tata26.json";
 import cens26 from "./scripts/cens26.json";
@@ -62,6 +63,7 @@ import dixit26 from "./scripts/dixit26.json";
 import drdogan26 from "./scripts/drdogan26.json";
 import droneudyami26 from "./scripts/droneudyami26.json";
 import electronics26 from "./scripts/electronics26.json";
+import electronicsexports26 from "./scripts/electronicsexports26.json";
 import evgrowth26 from "./scripts/evgrowth26.json";
 import evsept26 from "./scripts/evsept26.json";
 import evtwowheeler26 from "./scripts/evtwowheeler26.json";
@@ -174,6 +176,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "banaji26": banaji26 as VideoScript,
   "battery-storage26": batteryStorage26 as VideoScript,
   "berkeleyhindi26": berkeleyhindi26 as VideoScript,
+  "bharatsemi26": bharatsemi26 as VideoScript,
   "budget": budget as VideoScript,
   "c295tata26": c295tata26 as VideoScript,
   "cens26": cens26 as VideoScript,
@@ -204,6 +207,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "drdogan26": drdogan26 as VideoScript,
   "droneudyami26": droneudyami26 as VideoScript,
   "electronics26": electronics26 as VideoScript,
+  "electronicsexports26": electronicsexports26 as VideoScript,
   "evgrowth26": evgrowth26 as VideoScript,
   "evsept26": evsept26 as VideoScript,
   "evtwowheeler26": evtwowheeler26 as VideoScript,
