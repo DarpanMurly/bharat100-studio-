@@ -1,0 +1,84 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "Weekly Recap",
+      "headline": "This week in India's growth story."
+    },
+    {
+      "kind": "recap-list",
+      "eyebrow": "Monday, Nov 23",
+      "headline": "3 stories.",
+      "listItems": [
+        "A 'Lakhpati Didi' is a rural woman whose household income crosses one lakh rupees a year. As of this year, that's no longer a rare story - it's 3.76 crore of them.",
+        "Smallholder farmers across India lose huge amounts of produce to spoilage before it ever reaches a market. Nidhi Pant built a machine small enough to fix that on the farm itself.",
+        "Some historians say he beat Marconi to radio waves. He never patented it."
+      ]
+    },
+    {
+      "kind": "recap-list",
+      "eyebrow": "Tuesday, Nov 24",
+      "headline": "2 stories.",
+      "listItems": [
+        "J. Haja Funyamin dropped out of school in 6th grade and sold samosas on a Chennai street. On November 17, 2026, a Union Minister gave him an award named after JRD Tata.",
+        "He was executed for refusing to abandon his faith. Every November 24, Sikhs mark the day he chose it anyway."
+      ]
+    },
+    {
+      "kind": "recap-list",
+      "eyebrow": "Wednesday, Nov 25",
+      "headline": "4 stories.",
+      "listItems": [
+        "Every EV battery needs processed lithium and nickel. India barely processes any of it domestically - that's starting to change.",
+        "He was sent back to Kerala at age 4 for school. He just won a global award named after a US President.",
+        "The day before the Constitution was adopted, its own architect warned the country not to trust it blindly.",
+        "Wilma Rodrigues was a Mumbai journalist with no background in waste management. She moved to Bengaluru in 2000 and built one of India's biggest circular-economy businesses anyway."
+      ]
+    },
+    {
+      "kind": "recap-list",
+      "eyebrow": "Thursday, Nov 26",
+      "headline": "2 stories.",
+      "listItems": [
+        "India's farmland for horticulture actually shrank this year. The projected harvest grew anyway.",
+        "After three years of debate, the document that still runs the country was finally adopted."
+      ]
+    },
+    {
+      "kind": "recap-list",
+      "eyebrow": "Friday, Nov 27",
+      "headline": "1 story.",
+      "listItems": [
+        "One poem made him a legend. His son made the family name a household one."
+      ]
+    },
+    {
+      "kind": "recap-list",
+      "eyebrow": "Saturday, Nov 28",
+      "headline": "2 stories.",
+      "listItems": [
+        "Usha Jain spent 44 years building UC Berkeley's Hindi language program from the ground up. Her own family just gave it the largest gift in its history.",
+        "He built a prosthetic foot cheap enough for anyone - and it's since been fitted on over a million people."
+      ]
+    },
+    {
+      "kind": "recap-list",
+      "eyebrow": "Sunday, Nov 29",
+      "headline": "1 story.",
+      "listItems": [
+        "Parliament adjourned in his memory - rare for someone who never held office."
+      ]
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "Every week adds another piece.",
+      "body": "None of these stories are the whole picture on their own - the picture is what they add up to, one week at a time, for the next 20 years."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for next week's stories."
+    }
+  ]
+}
