@@ -23,11 +23,22 @@
   "videoPath": "bharat100-studio/content-queue/pending/2026-11-30_electronicsexports26/video.mp4",
   "thumbnailFile": "thumbnail.jpg",
   "thumbnailFrame": 173,
-  "status": "pending",
+  "status": "scheduled",
   "platforms": [
     "Instagram",
     "YouTube",
     "X",
     "Threads"
-  ]
+  ],
+  "approvedAt": "2026-11-29T18:00:58.069Z",
+  "scheduledAt": "2026-11-30T13:30:00.000Z",
+  "bufferPostIds": {
+    "Instagram": "6b0c68687409e3e8629c5acc",
+    "X": "6b0c686accd886702818f021",
+    "Threads": "6b0c686cf3fb62025654bf82"
+  },
+  "thumbnailSetOk": true,
+  "youtubeVideoId": "-gdz-DDvO94",
+  "youtubeUrl": "https://youtube.com/watch?v=-gdz-DDvO94",
+  "youtubeScheduledAt": "2026-11-30T13:30:00.000Z"
 }
