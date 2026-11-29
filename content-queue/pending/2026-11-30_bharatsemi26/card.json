@@ -23,7 +23,7 @@
   "videoPath": "bharat100-studio/content-queue/pending/2026-11-30_bharatsemi26/video.mp4",
   "thumbnailFile": "thumbnail.jpg",
   "thumbnailFrame": 524,
-  "status": "pending",
+  "status": "scheduled",
   "platforms": [
     "Instagram",
     "YouTube",
@@ -32,5 +32,20 @@
     "Facebook",
     "Mastodon",
     "Bluesky"
-  ]
+  ],
+  "approvedAt": "2026-11-29T18:01:42.237Z",
+  "scheduledAt": "2026-11-30T13:30:00.000Z",
+  "bufferPostIds": {
+    "Instagram": "6b0c689929c771e720c51b2b",
+    "X": "6b0c689b29c771e720c51caa",
+    "Threads": "6b0c689d7409e3e8629c7eef"
+  },
+  "thumbnailSetOk": true,
+  "youtubeVideoId": "1Rfq9XR9Nlo",
+  "youtubeUrl": "https://youtube.com/watch?v=1Rfq9XR9Nlo",
+  "youtubeScheduledAt": "2026-11-30T13:30:00.000Z",
+  "facebookPostId": "1984964855811462",
+  "facebookScheduledAt": "2026-11-30T13:30:00.000Z",
+  "mastodonStatusId": "297120",
+  "mastodonScheduledAt": "2026-11-30T13:30:00.000Z"
 }
