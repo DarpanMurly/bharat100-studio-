@@ -1,0 +1,46 @@
+{
+  "id": "giva26",
+  "title": "A jewellery brand just raised ₹975 crore to open 160 more stores",
+  "pillar": "Personal Growth",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-12-01",
+  "sources": [
+    "Inc42, November 2026 - GIVA Raises ₹975 Cr Led By Multiples PE, Eyes 160 New Stores In FY27",
+    "YourStory, November 2026 - Jewellery brand GIVA raises $100M from Multiples PE"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "Ishendra Agarwal started GIVA in 2019, selling jewellery online.",
+      "sub": "Investors just valued that bet at ₹975 crore of fresh capital."
+    },
+    {
+      "kind": "stat",
+      "text": "Bengaluru-based GIVA raised ₹975 crore, led by Multiples Alternate Asset Management, with Epiq Capital and Edelweiss Discovery Fund also participating.",
+      "stat": "₹975 Crore",
+      "statLabel": "funding raised by GIVA (November 2026)",
+      "narration": "Bengaluru based GIVA raised nine hundred seventy five crore rupees, led by Multiples Alternate Asset Management, with Epiq Capital and Edelweiss Discovery Fund also participating."
+    },
+    {
+      "kind": "point",
+      "text": "The plan: 160 new stores across FY27, and a push toward profitability by FY28.",
+      "narration": "The plan: one hundred sixty new stores across FY twenty seven, and a push toward profitability by FY twenty eight."
+    },
+    {
+      "kind": "point",
+      "text": "Co-founded by Agarwal and Nikita Prasad, with former COO Aditya Labroo elevated to co-founder in 2025."
+    },
+    {
+      "kind": "closer",
+      "text": "A category everyone assumed was already crowded -",
+      "sub": "just raised the kind of money that funds a 160-store physical expansion, not a pivot.",
+      "narration": "A category everyone assumed was already crowded just raised the kind of money that funds a one hundred sixty store physical expansion, not a pivot."
+    }
+  ],
+  "outroCta": "Follow for the next builder story",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next builder story.",
+  "caption": "Ishendra Agarwal started GIVA in 2019, selling jewellery online. Investors just valued that bet at ₹975 crore of fresh capital.\n\nBengaluru-based GIVA raised ₹975 crore, led by Multiples Alternate Asset Management, with Epiq Capital and Edelweiss Discovery Fund also participating. The plan: 160 new stores across FY27, and a push toward profitability by FY28. Co-founded by Agarwal and Nikita Prasad, with former COO Aditya Labroo elevated to co-founder in 2025.\n\nA category everyone assumed was already crowded just raised the kind of money that funds a 160-store physical expansion, not a pivot.\n\nSources: Inc42, YourStory (November 2026)",
+  "hashtags": ["#Bharat100", "#Startup", "#D2C", "#India2047", "#Jewellery", "#IndiaGrowth"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}

@@ -1,0 +1,46 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "1963",
+      "headline": "A negotiated agreement, not a conflict, turned a hill region into India's 16th state."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "What happened",
+      "headline": "Nagaland became India's 16th state on December 1, 1963, under the State of Nagaland Act, 1962.",
+      "body": "President Sarvepalli Radhakrishnan formally inaugurated the state at Kohima. It followed the 16-Point Agreement of 1960 between the Naga People's Convention and the Government of India - a negotiated path to statehood rather than an imposed one."
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "What followed",
+      "headline": "A democratically elected state government took office the following year, giving the region its own legislature within the Union.",
+      "body": "The agreement built on the earlier Naga Hills-Tuensang Area arrangement of 1957, which had already granted a measure of self-administration before full statehood followed."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "A union that can absorb difference through negotiation, not force, is the one built to last to 2047.",
+      "body": "Every state added through agreement rather than annexation is a test of whether India's federal structure can hold - Nagaland passed that test more than six decades ago."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maps of India - 1st December 1963: Nagaland became the 16th state of India",
+      "url": "https://www.mapsofindia.com/on-this-day/1st-december-1963-nagaland-became-the-16th-state-of-india"
+    },
+    {
+      "text": "News on Air - Nagaland celebrating Statehood Day",
+      "url": "https://newsonair.gov.in/"
+    }
+  ]
+}

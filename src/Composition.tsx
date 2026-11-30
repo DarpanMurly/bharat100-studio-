@@ -80,6 +80,7 @@ import gavini26 from "./scripts/gavini26.json";
 import gdpq1fy27 from "./scripts/gdpq1fy27.json";
 import ghosh26 from "./scripts/ghosh26.json";
 import ghoshvaibhav26 from "./scripts/ghoshvaibhav26.json";
+import giva26 from "./scripts/giva26.json";
 import grseraichak26 from "./scripts/grseraichak26.json";
 import gstoct26 from "./scripts/gstoct26.json";
 import h2train26 from "./scripts/h2train26.json";
@@ -224,6 +225,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "gdpq1fy27": gdpq1fy27 as VideoScript,
   "ghosh26": ghosh26 as VideoScript,
   "ghoshvaibhav26": ghoshvaibhav26 as VideoScript,
+  "giva26": giva26 as VideoScript,
   "grseraichak26": grseraichak26 as VideoScript,
   "gstoct26": gstoct26 as VideoScript,
   "h2train26": h2train26 as VideoScript,
