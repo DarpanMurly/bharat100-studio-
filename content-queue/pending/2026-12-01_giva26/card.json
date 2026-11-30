@@ -22,7 +22,7 @@
   "videoPath": "bharat100-studio/content-queue/pending/2026-12-01_giva26/video.mp4",
   "thumbnailFile": "thumbnail.jpg",
   "thumbnailFrame": 230,
-  "status": "pending",
+  "status": "scheduled",
   "platforms": [
     "Instagram",
     "YouTube",
@@ -31,5 +31,20 @@
     "Facebook",
     "Mastodon",
     "Bluesky"
-  ]
+  ],
+  "approvedAt": "2026-11-30T20:07:33.356Z",
+  "scheduledAt": "2026-12-01T13:30:00.000Z",
+  "bufferPostIds": {
+    "Instagram": "6b0dd78e60461392b9d69853",
+    "X": "6b0dd7903afb44531b11c84d",
+    "Threads": "6b0dd792be4569860bb8b9ef"
+  },
+  "thumbnailSetOk": true,
+  "youtubeVideoId": "wckNcRJAZSg",
+  "youtubeUrl": "https://youtube.com/watch?v=wckNcRJAZSg",
+  "youtubeScheduledAt": "2026-12-01T13:30:00.000Z",
+  "facebookPostId": "1171950485458832",
+  "facebookScheduledAt": "2026-12-01T13:30:00.000Z",
+  "mastodonStatusId": "297504",
+  "mastodonScheduledAt": "2026-12-01T13:30:00.000Z"
 }
