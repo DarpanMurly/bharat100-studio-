@@ -40,5 +40,9 @@
   "thumbnailSetOk": true,
   "youtubeVideoId": "-gdz-DDvO94",
   "youtubeUrl": "https://youtube.com/watch?v=-gdz-DDvO94",
-  "youtubeScheduledAt": "2026-11-30T13:30:00.000Z"
+  "youtubeScheduledAt": "2026-11-30T13:30:00.000Z",
+  "bufferPostLinks": {
+    "Instagram": "https://www.instagram.com/reel/DgXhJmrKQLp/",
+    "Threads": "https://www.threads.com/@bharatat100/post/DgXhGjSRyhw"
+  }
 }

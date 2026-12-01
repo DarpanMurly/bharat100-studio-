@@ -48,5 +48,9 @@
   "youtubeScheduledAt": "2026-12-01T07:30:00.000Z",
   "facebookFirstCommentId": "2635732106906739_1469526751985819",
   "blueskyPostUri": "at://did:plc:qpuxotrsnxru3ntu2qtpdunj/app.bsky.feed.post/3n3lq5l6prx2c",
-  "blueskyPostedAt": "2026-12-01T07:32:24.747Z"
+  "blueskyPostedAt": "2026-12-01T07:32:24.747Z",
+  "bufferPostLinks": {
+    "Instagram": "https://www.instagram.com/reel/DgZctnBCRmb/",
+    "Threads": "https://www.threads.com/@bharatat100/post/DgZcnFDPO6x"
+  }
 }

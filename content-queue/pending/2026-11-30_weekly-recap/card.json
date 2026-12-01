@@ -55,5 +55,9 @@
   "mastodonScheduledAt": "2026-11-30T15:30:00.000Z",
   "scheduledAt": "2026-11-30T15:30:00.000Z",
   "blueskyPostUri": "at://did:plc:qpuxotrsnxru3ntu2qtpdunj/app.bsky.feed.post/3n3k63uxyiz2j",
-  "blueskyPostedAt": "2026-11-30T16:36:40.788Z"
+  "blueskyPostedAt": "2026-11-30T16:36:40.788Z",
+  "bufferPostLinks": {
+    "Threads": "https://www.threads.com/@bharatat100/post/DgXuz2GR6o_",
+    "Instagram": "https://www.instagram.com/reel/DgXu2sWRmbl/"
+  }
 }
