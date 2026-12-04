@@ -1,0 +1,46 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "1971",
+      "headline": "120 soldiers held a desert post overnight. At dawn, the Air Force finished what they'd started."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "What happened",
+      "headline": "In the early hours of December 5, 1971, Indian Air Force Hunters struck an advancing Pakistani armored column at Longewala, Rajasthan.",
+      "body": "A post defended by roughly 120 soldiers of 23 Punjab Regiment had held through the night against a much larger armored assault - once daylight allowed strikes, four Hawker Hunters and three HF-24 Maruts broke the column. India marks December 5 as Parakram Diwas in commemoration."
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "Why it mattered",
+      "headline": "The aircraft couldn't strike at night - they lacked night-vision capability at the time.",
+      "body": "The outcome depended on the post holding until dawn. It became one of the clearest examples of coordinated ground-and-air defence in the 1971 war, and a case study still taught on tactical patience under pressure."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "A force that couldn't strike at night in 1971 is the same institution investing in the capability to do exactly that by 2047.",
+      "body": "Every capability gap a military identifies in a hard night becomes next decade's procurement priority - that's how defence self-reliance actually compounds."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "Tribune India - The IAF's role in routing Pakistan at Laungewala",
+      "url": "https://www.tribuneindia.com/news/features/the-iafs-role-in-routing-pakistan-at-laungewala-457358"
+    },
+    {
+      "text": "Bharat Rakshak / IAF History - Hunters at Dawn: The Air Battle of Longewala",
+      "url": "https://www.bharat-rakshak.com/IAF/?p=1669"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "emergent26",
+  "title": "Twin brothers built an AI coding startup that hit unicorn status in a year",
+  "pillar": "Personal Growth",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-12-05",
+  "sources": [
+    "TechCrunch, July 15, 2026 - Indian AI coding startup Emergent becomes a unicorn just over a year after launch",
+    "Inc42, 2026 - Emergent Joins Unicorn Club After Raising $130 Mn At $1.5 Bn Valuation"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "Mukund and Madhav Jha are twin brothers who built the same company.",
+      "sub": "One year after launch, it's worth $1.5 billion."
+    },
+    {
+      "kind": "stat",
+      "text": "Emergent, the AI app-building platform, raised $130 million at a $1.5 billion valuation - a 5x jump in four months - becoming India's 6th unicorn of 2026.",
+      "stat": "$1.5 Billion",
+      "statLabel": "Emergent's valuation after its Series C (2026)",
+      "narration": "Emergent, the AI app building platform, raised one hundred thirty million dollars at a one point five billion dollar valuation, a five x jump in four months, becoming India's sixth unicorn of twenty twenty six."
+    },
+    {
+      "kind": "point",
+      "text": "CEO Mukund Jha and CTO Madhav Jha run a roughly 200-person team that's about 95% based in India, despite the company's San Francisco headquarters.",
+      "narration": "CEO Mukund Jha and CTO Madhav Jha run a roughly two hundred person team that's about ninety five percent based in India, despite the company's San Francisco headquarters."
+    },
+    {
+      "kind": "point",
+      "text": "The round was led by Creaegis, with Khosla Ventures, SoftBank Vision Fund 2, Lightspeed and Y Combinator all participating."
+    },
+    {
+      "kind": "closer",
+      "text": "The headquarters address says San Francisco.",
+      "sub": "The team that actually built the product says India.",
+      "narration": "The headquarters address says San Francisco. The team that actually built the product says India."
+    }
+  ],
+  "outroCta": "Follow for the next builder story",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next builder story.",
+  "caption": "Mukund and Madhav Jha are twin brothers who built the same company. One year after launch, it's worth $1.5 billion.\n\nEmergent, the AI app-building platform, raised $130 million at a $1.5 billion valuation - a 5x jump in four months - becoming India's 6th unicorn of 2026. CEO Mukund Jha and CTO Madhav Jha run a roughly 200-person team that's about 95% based in India, despite the company's San Francisco headquarters. The round was led by Creaegis, with Khosla Ventures, SoftBank Vision Fund 2, Lightspeed and Y Combinator all participating.\n\nThe headquarters address says San Francisco. The team that actually built the product says India.\n\nSources: TechCrunch, Inc42 (2026)",
+  "hashtags": ["#Bharat100", "#Startup", "#AI", "#Unicorn", "#India2047", "#IndiaGrowth"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "infraoct26",
+  "title": "India's infrastructure output just grew at its fastest pace on record",
+  "pillar": "Sector Futures",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-12-04",
+  "sources": [
+    "Newswire.lk (via Reuters), November 2026 - India records highest infrastructure growth in new series as output jumps 10.9%",
+    "Swarajya Mag, November 2026 - India's IIP growth doubles to 13.2% in October from 6.7% in September"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "India's core infrastructure sectors just posted their fastest growth since the index was redesigned.",
+      "sub": "And overall industrial output nearly doubled its pace in a single month."
+    },
+    {
+      "kind": "stat",
+      "text": "India's core infrastructure output index rose 10.9% year-on-year in October 2026 - the fastest pace since the revised series began.",
+      "stat": "+10.9%",
+      "statLabel": "core infrastructure output growth, October 2026 (y/y)",
+      "narration": "India's core infrastructure output index rose ten point nine percent year on year in October twenty twenty six, the fastest pace since the revised series began."
+    },
+    {
+      "kind": "point",
+      "text": "Those eight core sectors make up roughly a third of all industrial production - so this isn't a narrow spike, it's a broad base.",
+      "narration": "Those eight core sectors make up roughly a third of all industrial production. So this isn't a narrow spike, it's a broad base."
+    },
+    {
+      "kind": "point",
+      "text": "Overall industrial output grew 13.2% in October, nearly double September's 6.7% pace."
+    },
+    {
+      "kind": "closer",
+      "text": "A one-month number can be noise.",
+      "sub": "A third of the industrial economy accelerating at once, right as factory PMI also climbs, is a trend.",
+      "narration": "A one month number can be noise. A third of the industrial economy accelerating at once, right as factory PMI also climbs, is a trend."
+    }
+  ],
+  "outroCta": "Follow for the next sector breakdown",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next sector breakdown.",
+  "caption": "India's core infrastructure sectors just posted their fastest growth since the index was redesigned. And overall industrial output nearly doubled its pace in a single month.\n\nIndia's core infrastructure output index rose 10.9% year-on-year in October 2026 - the fastest pace since the revised series began. Those eight core sectors make up roughly a third of all industrial production, so this isn't a narrow spike, it's a broad base. Overall industrial output grew 13.2% in October, nearly double September's 6.7% pace.\n\nA one-month number can be noise. A third of the industrial economy accelerating at once, right as factory PMI also climbs, is a trend.\n\nSources: Newswire.lk via Reuters, Swarajya Mag (November 2026)",
+  "hashtags": ["#Bharat100", "#IndiaEconomy", "#Infrastructure", "#MakeInIndia", "#India2047", "#IndiaGrowth"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads"]
+}

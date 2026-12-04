@@ -1,0 +1,46 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "1971",
+      "headline": "A fleet of missile boats struck a harbor at night, and the region's naval warfare changed."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "What happened",
+      "headline": "On the night of December 4-5, 1971, the Indian Navy launched Operation Trident, striking Karachi harbor with missile boats.",
+      "body": "It was the first combat use of anti-ship missiles in the region's naval history, damaging and sinking several Pakistani naval vessels and fuel infrastructure at the port. India marks December 4 every year as Navy Day in commemoration."
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "Why it mattered strategically",
+      "headline": "The strike demonstrated a capability India had built, not borrowed in the moment - missile boats, trained crews, and a plan executed at night.",
+      "body": "Navy Day has since become an annual marker of how far India's indigenous naval capability has come since that operation, decades before the current push for domestically built warships and submarines."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "Defence self-reliance in 1971 was still mostly aspiration. By 2047, it's meant to be the default.",
+      "body": "Every year the Navy marks this day, it's also marking how much of its current fleet is now built in Indian shipyards rather than bought abroad."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "The Better India - Operation Trident, 1971: How Indian Navy Pulled Off One Of Its Greatest Victories",
+      "url": "https://www.thebetterindia.com/"
+    },
+    {
+      "text": "Free Press Journal - Indian Navy Day: Know How 'Operation Trident' Is Connected To Maritime Prowess",
+      "url": "https://www.freepressjournal.in/"
+    }
+  ]
+}

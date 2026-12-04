@@ -33,6 +33,7 @@ import banaji26 from "./scripts/banaji26.json";
 import batteryStorage26 from "./scripts/battery-storage26.json";
 import berkeleyhindi26 from "./scripts/berkeleyhindi26.json";
 import bharatsemi26 from "./scripts/bharatsemi26.json";
+import bobabhai26 from "./scripts/bobabhai26.json";
 import budget from "./scripts/budget.json";
 import c295tata26 from "./scripts/c295tata26.json";
 import cens26 from "./scripts/cens26.json";
@@ -64,6 +65,7 @@ import drdogan26 from "./scripts/drdogan26.json";
 import droneudyami26 from "./scripts/droneudyami26.json";
 import electronics26 from "./scripts/electronics26.json";
 import electronicsexports26 from "./scripts/electronicsexports26.json";
+import emergent26 from "./scripts/emergent26.json";
 import evgrowth26 from "./scripts/evgrowth26.json";
 import evsept26 from "./scripts/evsept26.json";
 import evtwowheeler26 from "./scripts/evtwowheeler26.json";
@@ -89,6 +91,7 @@ import henfruit26 from "./scripts/henfruit26.json";
 import horticulture26 from "./scripts/horticulture26.json";
 import icgsajit26 from "./scripts/icgsajit26.json";
 import indoremetro26 from "./scripts/indoremetro26.json";
+import infraoct26 from "./scripts/infraoct26.json";
 import inssurya26 from "./scripts/inssurya26.json";
 import ipo125b26 from "./scripts/ipo125b26.json";
 import ironlady26 from "./scripts/ironlady26.json";
@@ -126,6 +129,7 @@ import pfbr26 from "./scripts/pfbr26.json";
 import pharmaexports26 from "./scripts/pharmaexports26.json";
 import pixxel26 from "./scripts/pixxel26.json";
 import pliimpact26 from "./scripts/pliimpact26.json";
+import pminov26 from "./scripts/pminov26.json";
 import pmioct26 from "./scripts/pmioct26.json";
 import pmrc26 from "./scripts/pmrc26.json";
 import portslogistics26 from "./scripts/portslogistics26.json";
@@ -179,6 +183,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "battery-storage26": batteryStorage26 as VideoScript,
   "berkeleyhindi26": berkeleyhindi26 as VideoScript,
   "bharatsemi26": bharatsemi26 as VideoScript,
+  "bobabhai26": bobabhai26 as VideoScript,
   "budget": budget as VideoScript,
   "c295tata26": c295tata26 as VideoScript,
   "cens26": cens26 as VideoScript,
@@ -210,6 +215,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "droneudyami26": droneudyami26 as VideoScript,
   "electronics26": electronics26 as VideoScript,
   "electronicsexports26": electronicsexports26 as VideoScript,
+  "emergent26": emergent26 as VideoScript,
   "evgrowth26": evgrowth26 as VideoScript,
   "evsept26": evsept26 as VideoScript,
   "evtwowheeler26": evtwowheeler26 as VideoScript,
@@ -235,6 +241,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "horticulture26": horticulture26 as VideoScript,
   "icgsajit26": icgsajit26 as VideoScript,
   "indoremetro26": indoremetro26 as VideoScript,
+  "infraoct26": infraoct26 as VideoScript,
   "inssurya26": inssurya26 as VideoScript,
   "ipo125b26": ipo125b26 as VideoScript,
   "ironlady26": ironlady26 as VideoScript,
@@ -272,6 +279,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "pharmaexports26": pharmaexports26 as VideoScript,
   "pixxel26": pixxel26 as VideoScript,
   "pliimpact26": pliimpact26 as VideoScript,
+  "pminov26": pminov26 as VideoScript,
   "pmioct26": pmioct26 as VideoScript,
   "pmrc26": pmrc26 as VideoScript,
   "portslogistics26": portslogistics26 as VideoScript,
