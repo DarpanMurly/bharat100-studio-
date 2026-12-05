@@ -1,0 +1,46 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "1956",
+      "headline": "One man chaired the committee that wrote India's rulebook. On December 6, the country marks his passing."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "What happened",
+      "headline": "Dr. B.R. Ambedkar, chairman of the Constitution's Drafting Committee, died in Delhi on December 6, 1956.",
+      "body": "India observes this date as Mahaparinirvan Diwas, with large gatherings at Chaitya Bhoomi in Mumbai, where his remains were cremated. He is remembered first as a jurist and economist who shaped the legal architecture of the republic."
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "What he actually built",
+      "headline": "A trained economist and lawyer with degrees from Columbia and the London School of Economics, he led the committee that drafted the Constitution adopted in 1950.",
+      "body": "That document set up the courts, the federal structure, and the fundamental rights every Indian citizen holds today - the operating system the country has run on for over seven decades."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "Every institution India is trying to modernize by 2047 still runs on the legal foundation one Drafting Committee built in under three years.",
+      "body": "Rule of law isn't a given - it's infrastructure somebody had to design first."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "Scroll.in - Mahaparinirvan Diwas: Why is it celebrated on 6th December?",
+      "url": "https://scroll.in/"
+    },
+    {
+      "text": "Outlook India - On Mahaparinirvan Divas, Remembering B R Ambedkar, The Champion of Dalit Rights",
+      "url": "https://www.outlookindia.com/"
+    }
+  ]
+}

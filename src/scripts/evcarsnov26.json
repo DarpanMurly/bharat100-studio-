@@ -1,0 +1,46 @@
+{
+  "id": "evcarsnov26",
+  "title": "Electric car sales in India nearly doubled in a single month",
+  "pillar": "Sector Futures",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-12-06",
+  "sources": [
+    "Autocar Pro, November 2026 - Electric car sales nearly double in November, cross 3 lakh units in 2026",
+    "Evfy, November 2026 - Electric car sales in India, November 2026"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "Electric car sales in India nearly doubled in a single month.",
+      "sub": "Not a two-wheeler number this time - actual passenger cars."
+    },
+    {
+      "kind": "stat",
+      "text": "India registered 33,420 electric passenger vehicles in November 2026, according to VAHAN data, up from 17,092 a year earlier - a 96% year-on-year jump.",
+      "stat": "+96%",
+      "statLabel": "YoY growth in electric passenger vehicle registrations, November 2026",
+      "narration": "India registered thirty three thousand four hundred twenty electric passenger vehicles in November twenty twenty six, according to VAHAN data, up from seventeen thousand ninety two a year earlier - a ninety six percent year on year jump."
+    },
+    {
+      "kind": "point",
+      "text": "That brings the cumulative total for the year to 3,23,121 EV cars sold between January and November 2026.",
+      "narration": "That brings the cumulative total for the year to three lakh twenty three thousand one hundred twenty one EV cars sold between January and November twenty twenty six."
+    },
+    {
+      "kind": "point",
+      "text": "Tata Motors led the field with 13,611 units - a 42% share of the entire electric car market last month."
+    },
+    {
+      "kind": "closer",
+      "text": "Two-wheelers got the EV transition moving first.",
+      "sub": "Cars just posted the number that says the shift is spreading, not stalling.",
+      "narration": "Two wheelers got the EV transition moving first. Cars just posted the number that says the shift is spreading, not stalling."
+    }
+  ],
+  "outroCta": "Follow for the next sector breakdown",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next sector breakdown.",
+  "caption": "Electric car sales in India nearly doubled in a single month. Not a two-wheeler number this time - actual passenger cars.\n\nIndia registered 33,420 electric passenger vehicles in November 2026, per VAHAN data, up from 17,092 a year earlier - a 96% year-on-year jump. That brings the cumulative total for the year to 3,23,121 EV cars sold between January and November 2026. Tata Motors led the field with 13,611 units, a 42% share of the market last month.\n\nTwo-wheelers got the EV transition moving first. Cars just posted the number that says the shift is spreading, not stalling.\n\nSources: Autocar Pro, Evfy, citing VAHAN data (November 2026)",
+  "hashtags": ["#Bharat100", "#ElectricVehicles", "#MakeInIndia", "#India2047", "#EVIndia", "#IndiaGrowth"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}

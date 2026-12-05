@@ -1,0 +1,46 @@
+{
+  "id": "soketai26",
+  "title": "A Bengaluru team VCs doubted just raised $27M to build India's own AI models",
+  "pillar": "Personal Growth",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-12-06",
+  "sources": [
+    "TechCrunch, December 1, 2026 - India leads Soket's $27M round after VCs doubted its AI model ambitions",
+    "Inc42, December 2026 - Soket AI Closes $27 Mn Seed Round, Targets 120 Bn Parameter Model"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "Investors doubted a small Bengaluru team could build its own AI model.",
+      "sub": "It just closed $27 million to prove them wrong."
+    },
+    {
+      "kind": "stat",
+      "text": "Soket AI Labs, founded by Abhishek Upperwal, raised a $27 million seed round - about $21 million in compute and storage credits from the government's IndiaAI Mission, plus $6 million in cash from Bajaj Finserv, Pennant Technologies, Finvolve and India Accelerator.",
+      "stat": "$27 Million",
+      "statLabel": "Soket AI Labs' seed round (Dec 2026)",
+      "narration": "Soket AI Labs, founded by Abhishek Upperwal, raised a twenty seven million dollar seed round - about twenty one million dollars in compute and storage credits from the government's India AI Mission, plus six million dollars in cash from Bajaj Finserv, Pennant Technologies, Finvolve and India Accelerator."
+    },
+    {
+      "kind": "point",
+      "text": "Soket is one of just three startups picked by India's IndiaAI Mission to build sovereign foundation models - and it's already shipped a 26-billion-parameter open-weight model called EKA-1.",
+      "narration": "Soket is one of just three startups picked by India's India AI Mission to build sovereign foundation models - and it's already shipped a twenty six billion parameter open weight model called EKA-1."
+    },
+    {
+      "kind": "point",
+      "text": "Next target: a 120-billion-parameter model, built by a team that raised money precisely because most investors thought this was out of their league."
+    },
+    {
+      "kind": "closer",
+      "text": "Building a foundation model from India, for India, sounded unrealistic a year ago.",
+      "sub": "A government mission and three investors just bet $27 million that it isn't.",
+      "narration": "Building a foundation model from India, for India, sounded unrealistic a year ago. A government mission and three investors just bet twenty seven million dollars that it isn't."
+    }
+  ],
+  "outroCta": "Follow for the next builder story",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next builder story.",
+  "caption": "Investors doubted a small Bengaluru team could build its own AI model. It just closed $27 million to prove them wrong.\n\nSoket AI Labs, founded by Abhishek Upperwal, raised a $27 million seed round - about $21 million in compute and storage credits from the government's IndiaAI Mission, plus $6 million in cash from Bajaj Finserv, Pennant Technologies, Finvolve and India Accelerator. Soket is one of just three startups picked by the IndiaAI Mission to build sovereign foundation models, and it's already shipped a 26-billion-parameter open-weight model called EKA-1. Next target: a 120-billion-parameter model.\n\nBuilding a foundation model from India, for India, sounded unrealistic a year ago. A government mission and three investors just bet $27 million that it isn't.\n\nSources: TechCrunch, Inc42 (December 2026)",
+  "hashtags": ["#Bharat100", "#AI", "#Startup", "#MakeInIndia", "#India2047", "#SovereignAI"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}
