@@ -22,7 +22,7 @@
   "videoPath": "bharat100-studio/content-queue/pending/2026-12-04_bobabhai26/video.mp4",
   "thumbnailFile": "thumbnail.jpg",
   "thumbnailFrame": 194,
-  "status": "pending",
+  "status": "scheduled",
   "platforms": [
     "Instagram",
     "YouTube",
@@ -31,5 +31,20 @@
     "Facebook",
     "Mastodon",
     "Bluesky"
-  ]
+  ],
+  "approvedAt": "2026-12-05T04:45:43.574Z",
+  "scheduledAt": "2026-12-05T04:57:43.908Z",
+  "bufferPostIds": {
+    "Instagram": "6b139719553e4aa09ceb1000",
+    "X": "6b13971ba9e9f3efc00087ff",
+    "Threads": "6b13971d7dfe7571aa2bd6df"
+  },
+  "thumbnailSetOk": true,
+  "youtubeVideoId": "gYT8VrrKROE",
+  "youtubeUrl": "https://youtube.com/watch?v=gYT8VrrKROE",
+  "youtubeScheduledAt": "2026-12-05T04:58:24.830Z",
+  "facebookPostId": "1173884625091568",
+  "facebookScheduledAt": "2026-12-05T04:59:19.817Z",
+  "mastodonStatusId": "298642",
+  "mastodonScheduledAt": "2026-12-05T04:59:24.711Z"
 }
