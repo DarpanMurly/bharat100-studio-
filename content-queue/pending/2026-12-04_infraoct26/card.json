@@ -22,11 +22,22 @@
   "videoPath": "bharat100-studio/content-queue/pending/2026-12-04_infraoct26/video.mp4",
   "thumbnailFile": "thumbnail.jpg",
   "thumbnailFrame": 269,
-  "status": "pending",
+  "status": "scheduled",
   "platforms": [
     "Instagram",
     "YouTube",
     "X",
     "Threads"
-  ]
+  ],
+  "approvedAt": "2026-12-05T04:44:44.443Z",
+  "scheduledAt": "2026-12-05T04:56:44.794Z",
+  "bufferPostIds": {
+    "Instagram": "6b1396cb440ea314295f6438",
+    "X": "6b1396cda9e9f3efc000608b",
+    "Threads": "6b1396cfeaa13026b63cfeda"
+  },
+  "thumbnailSetOk": true,
+  "youtubeVideoId": "ABKs9aBBhiI",
+  "youtubeUrl": "https://youtube.com/watch?v=ABKs9aBBhiI",
+  "youtubeScheduledAt": "2026-12-05T04:57:06.631Z"
 }
