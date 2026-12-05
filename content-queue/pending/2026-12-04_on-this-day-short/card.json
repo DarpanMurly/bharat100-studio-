@@ -21,7 +21,7 @@
   "videoPath": "bharat100-studio/content-queue/pending/2026-12-04_on-this-day-short/video.mp4",
   "thumbnailFile": "thumbnail.jpg",
   "thumbnailFrame": 20,
-  "status": "pending",
+  "status": "scheduled",
   "platforms": [
     "Instagram",
     "YouTube",
@@ -30,5 +30,20 @@
     "Facebook",
     "Mastodon",
     "Bluesky"
-  ]
+  ],
+  "approvedAt": "2026-12-05T04:43:21.161Z",
+  "scheduledAt": "2026-12-05T04:55:21.510Z",
+  "bufferPostIds": {
+    "Instagram": "6b1396797dfe7571aa2b95d4",
+    "X": "6b13967b7dfe7571aa2b9688",
+    "Threads": "6b13967deaa13026b63ce663"
+  },
+  "thumbnailSetOk": true,
+  "youtubeVideoId": "9MhIyhueIpo",
+  "youtubeUrl": "https://youtube.com/watch?v=9MhIyhueIpo",
+  "youtubeScheduledAt": "2026-12-05T04:55:45.596Z",
+  "facebookPostId": "30022037880715308",
+  "facebookScheduledAt": "2026-12-05T04:56:13.193Z",
+  "mastodonStatusId": "298640",
+  "mastodonScheduledAt": "2026-12-05T04:56:18.541Z"
 }
