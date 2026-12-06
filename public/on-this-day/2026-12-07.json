@@ -1,0 +1,46 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "1949",
+      "headline": "Every December 7, the country has quietly funded a promise it made to its soldiers' families."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "What happened",
+      "headline": "India has observed December 7 as Armed Forces Flag Day since 1949, when a committee under the defence minister set it up to fund welfare for veterans and war widows.",
+      "body": "Small flags are distributed to the public each year in exchange for donations, feeding a welfare fund that has run continuously for over seven decades. In 1993, the government consolidated related funds into a single Armed Forces Flag Day Fund."
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "What it actually does",
+      "headline": "It's not a parade or a slogan - it's a welfare fund that has outlasted governments, wars, and decades of policy change.",
+      "body": "The money goes toward the resettlement, medical care, and family support of serving and former personnel - the quieter, less visible side of what it costs to maintain an armed forces."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "A country that wants to be developed by 2047 also has to keep its oldest institutional promises running.",
+      "body": "Seventy-seven years of continuous funding is its own kind of infrastructure - the kind nobody photographs."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "Scroll.in / general-knowledge history coverage - Armed Forces Flag Day, origins and 1949 committee decision",
+      "url": "https://scroll.in/"
+    },
+    {
+      "text": "MyGov.in / Free Press Journal - Armed Forces Flag Day Fund, 1993 consolidation",
+      "url": "https://www.mygov.in/"
+    }
+  ]
+}

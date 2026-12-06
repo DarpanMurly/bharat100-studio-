@@ -1,0 +1,46 @@
+{
+  "id": "adaniportsnov26",
+  "title": "A single port operator just moved 50 million tonnes of cargo in one month",
+  "pillar": "Sector Futures",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-12-07",
+  "sources": [
+    "Maritime Gateway, December 2026 - Adani Ports handles 50 million tonnes in November as liquids lead 22% cargo growth",
+    "PSU Connect, December 2026 - Adani Ports cargo jumps 22% in November; liquids, dry cargo lead"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "A single port operator just moved 50 million tonnes of cargo in one month.",
+      "sub": "That's a new record - and it's up 22% from a year ago."
+    },
+    {
+      "kind": "stat",
+      "text": "Adani Ports handled 50 million tonnes of cargo in November 2026, up 22% year-on-year, led by liquid cargo volumes.",
+      "stat": "+22%",
+      "statLabel": "YoY cargo volume growth, Adani Ports, November 2026",
+      "narration": "Adani Ports handled fifty million tonnes of cargo in November twenty twenty six, up twenty two percent year on year, led by liquid cargo volumes."
+    },
+    {
+      "kind": "point",
+      "text": "Cumulative cargo for the financial year so far - April through November - has hit 381 million tonnes, itself up 17% from the same period last year.",
+      "narration": "Cumulative cargo for the financial year so far - April through November - has hit three hundred eighty one million tonnes, itself up seventeen percent from the same period last year."
+    },
+    {
+      "kind": "point",
+      "text": "This is one company's ports - not the whole country's port system - handling cargo volumes on the scale of a mid-sized nation's entire trade."
+    },
+    {
+      "kind": "closer",
+      "text": "Export numbers get the headlines.",
+      "sub": "The ports that actually move that cargo rarely do - and they just posted their busiest month yet.",
+      "narration": "Export numbers get the headlines. The ports that actually move that cargo rarely do, and they just posted their busiest month yet."
+    }
+  ],
+  "outroCta": "Follow for the next sector breakdown",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next sector breakdown.",
+  "caption": "A single port operator just moved 50 million tonnes of cargo in one month. That's a new record - and it's up 22% from a year ago.\n\nAdani Ports handled 50 million tonnes of cargo in November 2026, up 22% year-on-year, led by liquid cargo volumes. Cumulative cargo for the financial year so far (April-November) has hit 381 million tonnes, up 17% from the same period last year.\n\nExport numbers get the headlines. The ports that actually move that cargo rarely do - and they just posted their busiest month yet.\n\nSources: Maritime Gateway, PSU Connect (December 2026)",
+  "hashtags": ["#Bharat100", "#IndiaEconomy", "#Ports", "#MakeInIndia", "#India2047", "#IndiaGrowth"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}

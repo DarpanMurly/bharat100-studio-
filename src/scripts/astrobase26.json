@@ -1,0 +1,46 @@
+{
+  "id": "astrobase26",
+  "title": "A crypto exchange founder just raised $75M to build reusable rockets",
+  "pillar": "Personal Growth",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-12-07",
+  "sources": [
+    "TechCrunch, November 29, 2026 - Astrobase Space Technologies raises $75M Series A",
+    "YourStory, November 2026 - Astrobase Space Technologies funding round coverage"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "Neeraj Khandelwal co-founded a crypto exchange.",
+      "sub": "Now he's building SpaceX-style reusable rockets - and just raised $75 million to do it."
+    },
+    {
+      "kind": "stat",
+      "text": "Astrobase Space Technologies raised a $75 million Series A led by Peak XV Partners, with ADIA's Stargazer Fund and All In Capital also participating.",
+      "stat": "$75 Million",
+      "statLabel": "Astrobase Space Technologies' Series A (Nov 2026)",
+      "narration": "Astrobase Space Technologies raised a seventy five million dollar Series A led by Peak X-V Partners, with A-D-I-A's Stargazer Fund and All In Capital also participating."
+    },
+    {
+      "kind": "point",
+      "text": "Co-founder Devakumar Thammisetty, a former ISRO rocket-propulsion scientist, is leading the engineering - the startup is targeting India's first orbital launch by a private reusable-rocket company, aimed for early 2029.",
+      "narration": "Co-founder Devakumar Thammisetty, a former ISRO rocket propulsion scientist, is leading the engineering. The startup is targeting India's first orbital launch by a private reusable rocket company, aimed for early twenty twenty nine."
+    },
+    {
+      "kind": "point",
+      "text": "The Bengaluru-based company, founded in 2024, is planning to grow from roughly 150 to 300 people as it moves toward its first full engine hot-fire test."
+    },
+    {
+      "kind": "closer",
+      "text": "No rocket has flown yet. No customer has signed on.",
+      "sub": "What's already real is a fintech founder and an ex-ISRO scientist betting their next decade on it - with $75 million behind them.",
+      "narration": "No rocket has flown yet. No customer has signed on. What's already real is a fintech founder and an ex ISRO scientist betting their next decade on it, with seventy five million dollars behind them."
+    }
+  ],
+  "outroCta": "Follow for the next builder story",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next builder story.",
+  "caption": "Neeraj Khandelwal co-founded a crypto exchange. Now he's building SpaceX-style reusable rockets, and just raised $75 million to do it.\n\nAstrobase Space Technologies raised a $75 million Series A led by Peak XV Partners, with ADIA's Stargazer Fund and All In Capital also participating. Co-founder Devakumar Thammisetty, a former ISRO rocket-propulsion scientist, is leading the engineering - the startup is targeting India's first orbital launch by a private reusable-rocket company, aimed for early 2029. The Bengaluru-based company, founded in 2024, is planning to grow from roughly 150 to 300 people.\n\nNo rocket has flown yet. No customer has signed on. What's already real is a fintech founder and an ex-ISRO scientist betting their next decade on it - with $75 million behind them.\n\nSources: TechCrunch, YourStory (November 2026)",
+  "hashtags": ["#Bharat100", "#Startup", "#SpaceTech", "#MakeInIndia", "#India2047", "#IndiaGrowth"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}

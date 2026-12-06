@@ -1,0 +1,77 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "Weekly Recap",
+      "headline": "This week in India's growth story."
+    },
+    {
+      "kind": "recap-list",
+      "eyebrow": "Monday, Nov 30",
+      "headline": "3 stories.",
+      "listItems": [
+        "Vrinda Kapoor left a government frontier-tech role to build chips. Investors just backed that bet with $24 million.",
+        "India's electronics exports didn't just grow this year. They grew nearly half again in six months.",
+        "A 50th-anniversary pageant in London crowned an Indian woman for the second year running."
+      ]
+    },
+    {
+      "kind": "recap-list",
+      "eyebrow": "Tuesday, Dec 1",
+      "headline": "2 stories.",
+      "listItems": [
+        "Ishendra Agarwal started GIVA in 2019, selling jewellery online. Investors just valued that bet at ₹975 crore of fresh capital.",
+        "A negotiated agreement, not a conflict, turned a hill region into India's 16th state."
+      ]
+    },
+    {
+      "kind": "recap-list",
+      "eyebrow": "Wednesday, Dec 2",
+      "headline": "1 story.",
+      "listItems": [
+        "Tarun Gupta bootstrapped Henfruit for 12 years before taking a single rupee of outside money. He just raised $15 million in one round."
+      ]
+    },
+    {
+      "kind": "recap-list",
+      "eyebrow": "Friday, Dec 4",
+      "headline": "3 stories.",
+      "listItems": [
+        "Dhruv Kohli started Boba Bhai as a bubble-tea stall three years ago. It just closed an $18 million round from the same investor behind Blank Street Coffee.",
+        "India's core infrastructure sectors just posted their fastest growth since the index was redesigned. And overall industrial output nearly doubled its pace in a single month.",
+        "A fleet of missile boats struck a harbor at night and the region's naval warfare changed."
+      ]
+    },
+    {
+      "kind": "recap-list",
+      "eyebrow": "Saturday, Dec 5",
+      "headline": "3 stories.",
+      "listItems": [
+        "Mukund and Madhav Jha are twin brothers who built the same company. One year after launch, it's worth $1.5 billion.",
+        "120 soldiers held a desert post overnight. At dawn, the Air Force finished what they'd started.",
+        "A month ago, India's factory activity hit a 6-month high. This month, it beat that too."
+      ]
+    },
+    {
+      "kind": "recap-list",
+      "eyebrow": "Sunday, Dec 6",
+      "headline": "3 stories.",
+      "listItems": [
+        "Electric car sales in India nearly doubled in a single month. Not a two-wheeler number this time - actual passenger cars.",
+        "One man chaired the committee that wrote India's rulebook. On December 6, the country marks his passing.",
+        "Investors doubted a small Bengaluru team could build its own AI model. It just closed $27 million to prove them wrong."
+      ]
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "Every week adds another piece.",
+      "body": "None of these stories are the whole picture on their own - the picture is what they add up to, one week at a time, for the next 20 years."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for next week's stories."
+    }
+  ]
+}
