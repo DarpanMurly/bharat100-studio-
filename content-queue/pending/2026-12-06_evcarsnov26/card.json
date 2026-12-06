@@ -22,7 +22,7 @@
   "videoPath": "bharat100-studio/content-queue/pending/2026-12-06_evcarsnov26/video.mp4",
   "thumbnailFile": "thumbnail.jpg",
   "thumbnailFrame": 186,
-  "status": "pending",
+  "status": "scheduled",
   "platforms": [
     "Instagram",
     "YouTube",
@@ -31,5 +31,20 @@
     "Facebook",
     "Mastodon",
     "Bluesky"
-  ]
+  ],
+  "approvedAt": "2026-12-06T20:06:49.702Z",
+  "scheduledAt": "2026-12-06T20:18:49.910Z",
+  "bufferPostIds": {
+    "Instagram": "6b15c05e0b3f568c37d94aaf",
+    "X": "6b15c060584d9bf481f5f2b4",
+    "Threads": "6b15c0620b3f568c37d94c53"
+  },
+  "thumbnailSetOk": true,
+  "youtubeVideoId": "29_GYtsuVKk",
+  "youtubeUrl": "https://youtube.com/watch?v=29_GYtsuVKk",
+  "youtubeScheduledAt": "2026-12-06T20:19:01.085Z",
+  "facebookPostId": "1826076761962983",
+  "facebookScheduledAt": "2026-12-06T20:19:14.255Z",
+  "mastodonStatusId": "299383",
+  "mastodonScheduledAt": "2026-12-06T20:19:20.342Z"
 }
