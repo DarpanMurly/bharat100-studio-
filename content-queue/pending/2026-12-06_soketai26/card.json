@@ -22,7 +22,7 @@
   "videoPath": "bharat100-studio/content-queue/pending/2026-12-06_soketai26/video.mp4",
   "thumbnailFile": "thumbnail.jpg",
   "thumbnailFrame": 202,
-  "status": "pending",
+  "status": "scheduled",
   "platforms": [
     "Instagram",
     "YouTube",
@@ -31,5 +31,20 @@
     "Facebook",
     "Mastodon",
     "Bluesky"
-  ]
+  ],
+  "approvedAt": "2026-12-06T20:07:34.496Z",
+  "scheduledAt": "2026-12-06T20:19:34.705Z",
+  "bufferPostIds": {
+    "Instagram": "6b15c08c0b3f568c37d9725a",
+    "X": "6b15c08e1c3199c0f2cbb3ad",
+    "Threads": "6b15c09053f3e69d92e9b392"
+  },
+  "thumbnailSetOk": true,
+  "youtubeVideoId": "fB3NHC-3ceI",
+  "youtubeUrl": "https://youtube.com/watch?v=fB3NHC-3ceI",
+  "youtubeScheduledAt": "2026-12-06T20:19:47.151Z",
+  "facebookPostId": "1479455470249502",
+  "facebookScheduledAt": "2026-12-06T20:19:59.842Z",
+  "mastodonStatusId": "299384",
+  "mastodonScheduledAt": "2026-12-06T20:20:05.949Z"
 }
