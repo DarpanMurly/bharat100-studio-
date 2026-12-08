@@ -31,6 +31,7 @@ import ashokkhade26 from "./scripts/ashokkhade26.json";
 import astrobase26 from "./scripts/astrobase26.json";
 import atlsaathi26 from "./scripts/atlsaathi26.json";
 import avinashgupta26 from "./scripts/avinashgupta26.json";
+import awayai26 from "./scripts/awayai26.json";
 import banaji26 from "./scripts/banaji26.json";
 import batteryStorage26 from "./scripts/battery-storage26.json";
 import berkeleyhindi26 from "./scripts/berkeleyhindi26.json";
@@ -162,6 +163,7 @@ import solar164gw26 from "./scripts/solar164gw26.json";
 import solardef26 from "./scripts/solardef26.json";
 import solarmfg26 from "./scripts/solarmfg26.json";
 import spacetech26 from "./scripts/spacetech26.json";
+import steelnov26 from "./scripts/steelnov26.json";
 import steeloutput26 from "./scripts/steeloutput26.json";
 import suri26 from "./scripts/suri26.json";
 import tandon26 from "./scripts/tandon26.json";
@@ -186,6 +188,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "astrobase26": astrobase26 as VideoScript,
   "atlsaathi26": atlsaathi26 as VideoScript,
   "avinashgupta26": avinashgupta26 as VideoScript,
+  "awayai26": awayai26 as VideoScript,
   "banaji26": banaji26 as VideoScript,
   "battery-storage26": batteryStorage26 as VideoScript,
   "berkeleyhindi26": berkeleyhindi26 as VideoScript,
@@ -317,6 +320,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "solardef26": solardef26 as VideoScript,
   "solarmfg26": solarmfg26 as VideoScript,
   "spacetech26": spacetech26 as VideoScript,
+  "steelnov26": steelnov26 as VideoScript,
   "steeloutput26": steeloutput26 as VideoScript,
   "suri26": suri26 as VideoScript,
   "tandon26": tandon26 as VideoScript,

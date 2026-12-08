@@ -1,0 +1,47 @@
+{
+  "id": "steelnov26",
+  "title": "India's steel demand is now outrunning its own record output",
+  "pillar": "Sector Futures",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-12-08",
+  "sources": [
+    "DD India, December 6, 2026 - India's steel production rises 2.8% to 113.5 MT in April-November 2026, consumption grows 7.6%",
+    "Asianet Newsable - India steel consumption rises 7.6 percent during April to November"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "India just made more steel than ever in November.",
+      "sub": "And still fell further behind its own demand."
+    },
+    {
+      "kind": "stat",
+      "text": "India's crude steel output rose 4.2% year-on-year to 14.3 million tonnes in November 2026, per Ministry of Steel data.",
+      "stat": "14.3M tonnes",
+      "statLabel": "India's crude steel output, November 2026, up 4.2% year-on-year, per Ministry of Steel data via DD India and Asianet Newsable",
+      "narration": "India's crude steel output rose four point two percent year-on-year to fourteen point three million tonnes in November twenty twenty-six, per Ministry of Steel data."
+    },
+    {
+      "kind": "point",
+      "text": "For April through November - eight months into FY27 - crude steel output reached 113.5 million tonnes, up 2.8%, while finished steel consumption grew nearly three times faster, up 7.6% to 113.4 million tonnes.",
+      "narration": "For April through November - eight months into F-Y twenty-seven - crude steel output reached one hundred thirteen point five million tonnes, up two point eight percent, while finished steel consumption grew nearly three times faster, up seven point six percent to one hundred thirteen point four million tonnes."
+    },
+    {
+      "kind": "point",
+      "text": "That gap is widening at the trade level too - November finished-steel imports jumped 72.5% year-on-year, while exports fell 59.5%, pushing India further into net-importer territory.",
+      "narration": "That gap is widening at the trade level too. November finished steel imports jumped seventy two point five percent year-on-year, while exports fell fifty nine point five percent, pushing India further into net importer territory."
+    },
+    {
+      "kind": "closer",
+      "text": "Output hit a new high. The gap it was supposed to close got wider instead.",
+      "sub": "That's the real test for India's 300-million-tonne 2030 capacity target - not whether production climbs, but whether it climbs fast enough.",
+      "narration": "Output hit a new high. The gap it was supposed to close got wider instead. That's the real test for India's three hundred million tonne twenty thirty capacity target - not whether production climbs, but whether it climbs fast enough."
+    }
+  ],
+  "outroCta": "Follow for the next sector breakdown",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next sector breakdown.",
+  "caption": "India just made more steel than ever in November. And still fell further behind its own demand.\n\nIndia's crude steel output rose 4.2% year-on-year to 14.3 million tonnes in November 2026, per Ministry of Steel data. For April-November FY27, output reached 113.5 million tonnes (up 2.8%), while finished steel consumption grew nearly three times faster - up 7.6% to 113.4 million tonnes. November finished-steel imports jumped 72.5% year-on-year while exports fell 59.5%, pushing India further into net-importer territory.\n\nOutput hit a new high. The gap it was supposed to close got wider instead.\n\nSources: DD India, Asianet Newsable, citing Ministry of Steel data (2026)",
+  "hashtags": ["#Bharat100", "#MakeInIndia", "#India2047", "#SteelIndustry"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}

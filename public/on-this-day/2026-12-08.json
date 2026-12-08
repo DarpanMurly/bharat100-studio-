@@ -1,0 +1,46 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "1875",
+      "headline": "Decades before independence, one lawyer was already drafting the rulebook India would eventually need."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "What happened",
+      "headline": "Sir Tej Bahadur Sapru, the constitutional lawyer and Liberal Party leader, was born in Aligarh on December 8, 1875.",
+      "body": "He went on to co-author the 1928 Nehru Report with Motilal Nehru, one of the first Indian documents to call for universal adult suffrage - and later chaired the 1945 Sapru Committee, which produced detailed recommendations on minority rights and constitutional design."
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "What he actually built",
+      "headline": "Neither document was law. Both became working drafts the Constituent Assembly could borrow from instead of starting blank.",
+      "body": "A country writing its first constitution under deadline pressure doesn't invent every idea from scratch - it inherits a backlog of arguments already fought over. Sapru's committees fought several of those arguments years in advance."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "Every constitutional milestone India points to in 2047 will still trace back to drafts written by people who never got to vote under the document they were designing.",
+      "body": "Institution-building usually starts with unglamorous committee work, long before anyone calls it history."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "Encyclopaedia Britannica - Sir Tej Bahadur Sapru",
+      "url": "https://www.britannica.com/biography/Tej-Bahadur-Sapru"
+    },
+    {
+      "text": "Wikipedia - Tej Bahadur Sapru (birth date, Nehru Report, 1945 Sapru Committee)",
+      "url": "https://en.wikipedia.org/wiki/Tej_Bahadur_Sapru"
+    }
+  ]
+}

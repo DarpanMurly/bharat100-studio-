@@ -1,0 +1,42 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "2026",
+      "headline": "She wrote about AI's thirst for water. The United Nations just gave her its global prize for it."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "What happened",
+      "headline": "Indian author and technology journalist Shweta Taneja won the UNCA & Italgas Global Prize for Digital Innovation and AI on December 3, 2026, at the New York Public Library.",
+      "body": "She's the first Indian to win the award, presented at the United Nations Correspondents Association gala for her Hindustan Times reporting on how much water AI data centres actually consume."
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "Her path there",
+      "headline": "Raised in Delhi and now based in Bangalore, she turned a largely invisible cost of the AI boom - water, not just electricity - into reporting serious enough for a UN prize jury to notice.",
+      "body": "AI's environmental footprint usually gets framed around power and chips. Her reporting pushed the conversation toward the resource India itself has the least room to spare."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "A country racing to host AI infrastructure needs its own journalists asking what that infrastructure actually costs.",
+      "body": "Taneja's prize is a reminder that the people building Viksit Bharat's AI ambitions responsibly aren't only engineers - they're the reporters keeping the engineers honest."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "Exchange4Media - Author and journalist Shweta Taneja wins UNCA Global Prize for AI and Digital Innovation",
+      "url": "https://www.exchange4media.com/industry-briefing-news/author-and-journalist-shweta-taneja-wins-unca-global-prize-for-ai-and-digital-innovation-161034.html"
+    },
+    {
+      "text": "CXOToday - Shweta Taneja Becomes First Indian to Win UNCA Global Prize for AI and Digital Innovation in New York",
+      "url": "https://cxotoday.com/media-coverage/shweta-taneja-becomes-first-indian-to-win-unca-global-prize-for-ai-and-digital-innovation-in-new-york/"
+    }
+  ]
+}
