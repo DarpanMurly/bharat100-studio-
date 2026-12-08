@@ -22,7 +22,7 @@
   "videoPath": "bharat100-studio/content-queue/pending/2026-12-07_nribonds26/video.mp4",
   "thumbnailFile": "thumbnail.jpg",
   "thumbnailFrame": 272,
-  "status": "pending",
+  "status": "scheduled",
   "platforms": [
     "Instagram",
     "YouTube",
@@ -31,5 +31,20 @@
     "Facebook",
     "Mastodon",
     "Bluesky"
-  ]
+  ],
+  "approvedAt": "2026-12-08T19:47:07.276Z",
+  "scheduledAt": "2026-12-08T19:59:07.571Z",
+  "bufferPostIds": {
+    "Instagram": "6b185ec148e88e8dcd93b6d4",
+    "X": "6b185ec2c7e961814e765491",
+    "Threads": "6b185ec41199022a16b5fe1b"
+  },
+  "thumbnailSetOk": true,
+  "youtubeVideoId": "CXz90mJRWoM",
+  "youtubeUrl": "https://youtube.com/watch?v=CXz90mJRWoM",
+  "youtubeScheduledAt": "2026-12-08T19:59:19.412Z",
+  "facebookPostId": "1532250568814061",
+  "facebookScheduledAt": "2026-12-08T19:59:33.600Z",
+  "mastodonStatusId": "300414",
+  "mastodonScheduledAt": "2026-12-08T19:59:40.763Z"
 }
