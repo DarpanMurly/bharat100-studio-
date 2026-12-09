@@ -21,7 +21,7 @@
   "videoPath": "bharat100-studio/content-queue/pending/2026-12-08_global-bharat/video.mp4",
   "thumbnailFile": "thumbnail.jpg",
   "thumbnailFrame": 20,
-  "status": "pending",
+  "status": "scheduled",
   "platforms": [
     "Instagram",
     "YouTube",
@@ -30,5 +30,20 @@
     "Facebook",
     "Mastodon",
     "Bluesky"
-  ]
+  ],
+  "approvedAt": "2026-12-09T20:52:07.274Z",
+  "scheduledAt": "2026-12-09T21:04:07.594Z",
+  "bufferPostIds": {
+    "Instagram": "6b19bf7ba7edc30928c44656",
+    "X": "6b19bf7d533368ab735746a9",
+    "Threads": "6b19bf7f0fc1e806a478e92e"
+  },
+  "thumbnailSetOk": true,
+  "youtubeVideoId": "5xXaYr3nLf4",
+  "youtubeUrl": "https://youtube.com/watch?v=5xXaYr3nLf4",
+  "youtubeScheduledAt": "2026-12-09T21:04:19.380Z",
+  "facebookPostId": "1455478484325398",
+  "facebookScheduledAt": "2026-12-09T21:04:32.954Z",
+  "mastodonStatusId": "300861",
+  "mastodonScheduledAt": "2026-12-09T21:04:38.713Z"
 }
