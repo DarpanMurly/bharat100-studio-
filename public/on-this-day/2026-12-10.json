@@ -1,0 +1,46 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "1998",
+      "headline": "He spent a career studying famine and poverty. On this day, Stockholm gave him its highest prize for it."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "What happened",
+      "headline": "Amartya Sen received the Nobel Prize in Economic Sciences at the Stockholm ceremony on December 10, 1998, for his contributions to welfare economics.",
+      "body": "The citation recognized his work on famine analysis, social choice theory, and how to actually measure poverty and welfare - not just output and growth numbers. Contemporaneous reports noted he drew the warmest applause of the laureates present that evening."
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "Why that work mattered",
+      "headline": "Sen's core insight was that famines aren't usually caused by a shortage of food - they're caused by a breakdown in who has access to it.",
+      "body": "That shift in framing - from counting GDP to measuring what people can actually do and have - later fed into the UN's Human Development Index, a tool still used to compare countries' real progress today."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "A country chasing developed status by 2047 needs more than a bigger GDP number - it needs the kind of measurement Sen spent his career building.",
+      "body": "Growth that doesn't reach people isn't growth by his definition. That's a harder, more honest bar to clear."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "Nobel Prize official site - Amartya Sen, Economic Sciences 1998, ceremony speech and press release",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1998/press-release/"
+    },
+    {
+      "text": "The Irish Times - Other laureates receive prizes (Dec 10, 1998 Stockholm ceremony coverage)",
+      "url": "https://www.irishtimes.com/news/other-laureates-receive-prizes-1.224391"
+    }
+  ]
+}

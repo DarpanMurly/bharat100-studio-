@@ -47,6 +47,7 @@ import chennaiport26 from "./scripts/chennaiport26.json";
 import chivukula26 from "./scripts/chivukula26.json";
 import coalrecord26 from "./scripts/coalrecord26.json";
 import coffeeexports26 from "./scripts/coffeeexports26.json";
+import connectheal26 from "./scripts/connectheal26.json";
 import criticalminerals26 from "./scripts/criticalminerals26.json";
 import cynlr26 from "./scripts/cynlr26.json";
 import defence26 from "./scripts/defence26.json";
@@ -207,6 +208,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "chivukula26": chivukula26 as VideoScript,
   "coalrecord26": coalrecord26 as VideoScript,
   "coffeeexports26": coffeeexports26 as VideoScript,
+  "connectheal26": connectheal26 as VideoScript,
   "criticalminerals26": criticalminerals26 as VideoScript,
   "cynlr26": cynlr26 as VideoScript,
   "defence26": defence26 as VideoScript,
