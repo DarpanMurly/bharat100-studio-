@@ -20,7 +20,7 @@
   "videoPath": "bharat100-studio/content-queue/pending/2026-12-08_steelnov26/video.mp4",
   "thumbnailFile": "thumbnail.jpg",
   "thumbnailFrame": 169,
-  "status": "pending",
+  "status": "scheduled",
   "platforms": [
     "Instagram",
     "YouTube",
@@ -29,5 +29,20 @@
     "Facebook",
     "Mastodon",
     "Bluesky"
-  ]
+  ],
+  "approvedAt": "2026-12-09T20:52:50.776Z",
+  "scheduledAt": "2026-12-09T21:04:51.127Z",
+  "bufferPostIds": {
+    "Instagram": "6b19bfa7b612582ec32124e1",
+    "X": "6b19bfa90fc1e806a478eea1",
+    "Threads": "6b19bfab0fc1e806a478eea5"
+  },
+  "thumbnailSetOk": true,
+  "youtubeVideoId": "g9NQHMzTylE",
+  "youtubeUrl": "https://youtube.com/watch?v=g9NQHMzTylE",
+  "youtubeScheduledAt": "2026-12-09T21:05:03.292Z",
+  "facebookPostId": "1912033339966693",
+  "facebookScheduledAt": "2026-12-09T21:05:23.455Z",
+  "mastodonStatusId": "300862",
+  "mastodonScheduledAt": "2026-12-09T21:05:36.271Z"
 }
