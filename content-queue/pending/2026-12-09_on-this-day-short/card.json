@@ -21,7 +21,7 @@
   "videoPath": "bharat100-studio/content-queue/pending/2026-12-09_on-this-day-short/video.mp4",
   "thumbnailFile": "thumbnail.jpg",
   "thumbnailFrame": 20,
-  "status": "pending",
+  "status": "scheduled",
   "platforms": [
     "Instagram",
     "YouTube",
@@ -30,5 +30,20 @@
     "Facebook",
     "Mastodon",
     "Bluesky"
-  ]
+  ],
+  "approvedAt": "2026-12-09T20:54:51.017Z",
+  "scheduledAt": "2026-12-09T21:06:51.204Z",
+  "bufferPostIds": {
+    "Instagram": "6b19c01fc4e74e9961ae5e23",
+    "X": "6b19c020b612582ec321372b",
+    "Threads": "6b19c022a7edc30928c46f8b"
+  },
+  "thumbnailSetOk": true,
+  "youtubeVideoId": "mlWnesFiaCY",
+  "youtubeUrl": "https://youtube.com/watch?v=mlWnesFiaCY",
+  "youtubeScheduledAt": "2026-12-09T21:07:01.998Z",
+  "facebookPostId": "1509104381129185",
+  "facebookScheduledAt": "2026-12-09T21:07:14.497Z",
+  "mastodonStatusId": "300864",
+  "mastodonScheduledAt": "2026-12-09T21:07:20.565Z"
 }
