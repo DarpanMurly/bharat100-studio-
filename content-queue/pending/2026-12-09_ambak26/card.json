@@ -21,7 +21,7 @@
   "videoPath": "bharat100-studio/content-queue/pending/2026-12-09_ambak26/video.mp4",
   "thumbnailFile": "thumbnail.jpg",
   "thumbnailFrame": 259,
-  "status": "pending",
+  "status": "scheduled",
   "platforms": [
     "Instagram",
     "YouTube",
@@ -30,5 +30,20 @@
     "Facebook",
     "Mastodon",
     "Bluesky"
-  ]
+  ],
+  "approvedAt": "2026-12-09T20:57:51.504Z",
+  "scheduledAt": "2026-12-09T21:09:51.731Z",
+  "bufferPostIds": {
+    "Instagram": "6b19c0d4a7edc30928c483b4",
+    "X": "6b19c0d6533368ab7357895d",
+    "Threads": "6b19c0d8b612582ec3216599"
+  },
+  "thumbnailSetOk": true,
+  "youtubeVideoId": "zVK4pE2xRO4",
+  "youtubeUrl": "https://youtube.com/watch?v=zVK4pE2xRO4",
+  "youtubeScheduledAt": "2026-12-09T21:10:03.821Z",
+  "facebookPostId": "2277809799431072",
+  "facebookScheduledAt": "2026-12-09T21:10:18.219Z",
+  "mastodonStatusId": "300868",
+  "mastodonScheduledAt": "2026-12-09T21:10:24.506Z"
 }
