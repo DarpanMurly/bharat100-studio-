@@ -48,5 +48,9 @@
   "mastodonStatusId": "300421",
   "mastodonScheduledAt": "2026-12-08T20:01:42.359Z",
   "blueskyPostUri": "at://did:plc:qpuxotrsnxru3ntu2qtpdunj/app.bsky.feed.post/3n46qmu4hqd23",
-  "blueskyPostedAt": "2026-12-08T21:01:32.471Z"
+  "blueskyPostedAt": "2026-12-08T21:01:32.471Z",
+  "bufferPostLinks": {
+    "Instagram": "https://www.instagram.com/reel/Dgs0uCHSh98/",
+    "Threads": "https://www.threads.com/@bharatat100/post/Dgs0qqatY26"
+  }
 }
