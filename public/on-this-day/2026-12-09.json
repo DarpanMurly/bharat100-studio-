@@ -1,0 +1,46 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "1946",
+      "headline": "On this morning, about 207 people sat down in a hall in Delhi to start writing a country's operating manual."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "What happened",
+      "headline": "The Constituent Assembly of India first convened on December 9, 1946, at 11 a.m. in Constitution Hall, New Delhi, with Sachchidananda Sinha presiding as temporary chairman.",
+      "body": "Around 207 members attended that first sitting - the Muslim League chose to boycott. Rajendra Prasad would be elected the Assembly's permanent chairman two days later, on December 11."
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "What actually got done that day",
+      "headline": "No speeches about ideology. No constitution drafted yet. Just the procedural first step of seating a body and opening a session.",
+      "body": "That unglamorous first sitting is why the next session could get straight to drafting. Institutions start with someone calling a meeting to order - the rest follows from there."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "Every constitutional amendment, every court ruling, every election India runs today traces back to a session that opened with attendance, not applause.",
+      "body": "The body that would spend nearly three years writing the Constitution began the same way any committee does - by showing up."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "Sansad (Lok Sabha official site) - Constituent Assembly of India, first sitting Dec 9, 1946",
+      "url": "https://sansad.in/ls/about/constituent-assembly"
+    },
+    {
+      "text": "Wikipedia - Constituent Assembly of India (convening date, attendance, Muslim League boycott)",
+      "url": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India"
+    }
+  ]
+}

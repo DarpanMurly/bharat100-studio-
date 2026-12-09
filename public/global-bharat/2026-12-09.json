@@ -1,0 +1,42 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "2026",
+      "headline": "He was born in Bombay. Decades later, America's literary establishment just gave him its highest lifetime honor."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "What happened",
+      "headline": "Salman Rushdie received the National Book Foundation's Medal for Distinguished Contribution to American Letters at the 77th National Book Awards in New York on November 18, 2026.",
+      "body": "He is the first Indian-born author to receive the honor - the 39th recipient since the medal's founding in 1988, and only the fourth foreign-born writer to win it, after Saul Bellow, Isabel Allende and Art Spiegelman."
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "His path there",
+      "headline": "Born in Bombay in 1947, an Indian citizen until 1964, Rushdie later held UK and then US citizenship - but the body of work that earned this medal started with a novel rooted in India's independence.",
+      "body": "Midnight's Children, his breakthrough 1981 novel, told India's own founding story through fiction. Four decades later, the country that shaped his first great book is still shaping how he's remembered."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "A Viksit Bharat isn't only measured in GDP or infrastructure - it's also measured in how far its writers travel into the institutions that define global culture.",
+      "body": "A Bombay-born novelist now holds the same lifetime honor as Toni Morrison and Philip Roth. That's its own kind of soft-power dividend."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "ThePrint - Salman Rushdie, first Indian-born author to receive US literary honour",
+      "url": "https://theprint.in/feature/salman-rushdie-first-indian-born-author-us-literary-honour/3103942/"
+    },
+    {
+      "text": "AP (via ABC News) - Salman Rushdie to receive National Book Award medal for lifetime achievement",
+      "url": "https://abcnews.com/Entertainment/wireStory/salman-rushdie-receive-national-book-award-medal-lifetime-136336543"
+    }
+  ]
+}

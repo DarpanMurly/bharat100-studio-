@@ -1,0 +1,46 @@
+{
+  "id": "sebikyc26",
+  "title": "NRIs no longer have to fly home just to open an Indian investment account",
+  "pillar": "Diaspora Dividend",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-12-09",
+  "sources": [
+    "Business Today, November 4, 2026 - SEBI eases KYC rules for NRIs, OCIs and foreign nationals; digital onboarding allowed from December 3",
+    "Legal500 India - No Flight Home Required: SEBI Opens Fully Digital KYC For NRIs, OCIs And Foreign Nationals"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "Until this month, opening an Indian investment account from abroad often meant one thing.",
+      "sub": "Booking a flight home just to prove who you are."
+    },
+    {
+      "kind": "stat",
+      "text": "Starting December 3, 2026, SEBI-registered intermediaries can complete KYC fully remotely for NRIs, OCI cardholders and foreign nationals via video verification - no physical presence in India required.",
+      "stat": "December 3, 2026",
+      "statLabel": "SEBI's fully digital KYC rule takes effect for NRIs, OCIs and foreign nationals",
+      "narration": "Starting December third, twenty twenty-six, SEBI registered intermediaries can complete K-Y-C fully remotely for N-R-Is, O-C-I cardholders and foreign nationals via video verification - no physical presence in India required."
+    },
+    {
+      "kind": "point",
+      "text": "The old rule, under SEBI's 2023 KYC Master Circular, required the client to be physically present in India for digital KYC - forcing many NRIs into a cumbersome paper and attestation process instead.",
+      "narration": "The old rule, under SEBI's twenty twenty-three K-Y-C Master Circular, required the client to be physically present in India for digital K-Y-C - forcing many N-R-Is into a cumbersome paper and attestation process instead."
+    },
+    {
+      "kind": "point",
+      "text": "The new process still requires PAN, passport and overseas address proof, and applies to residents of FATF-compliant countries - but it closes a gap right as RBI has been widening what NRIs can invest in."
+    },
+    {
+      "kind": "closer",
+      "text": "No flight. No notarized paperwork chain. Just a video call and the same market access any resident gets.",
+      "sub": "Two regulators, two different rules, now finally pointed the same direction for the diaspora.",
+      "narration": "No flight. No notarized paperwork chain. Just a video call and the same market access any resident gets. Two regulators, two different rules, now finally pointed the same direction for the diaspora."
+    }
+  ],
+  "outroCta": "Follow for tomorrow's story",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for tomorrow's story.",
+  "caption": "Until this month, opening an Indian investment account from abroad often meant booking a flight home just to prove who you are.\n\nStarting December 3, 2026, SEBI-registered intermediaries can complete KYC fully remotely for NRIs, OCI cardholders and foreign nationals via video verification - no physical presence in India required. The old rule required physical presence in India for digital KYC, forcing many NRIs into paper and attestation processes instead. The new process still requires PAN, passport and overseas address proof, and applies to FATF-compliant country residents - but it closes a gap right as RBI has been widening what NRIs can invest in.\n\nNo flight. No notarized paperwork chain. Just a video call and the same market access any resident gets.\n\nSources: Business Today, Legal500 India (November 2026)",
+  "hashtags": ["#Bharat100", "#NRI", "#DiasporaDividend", "#India2047", "#OCI"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}

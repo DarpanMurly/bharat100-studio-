@@ -1,0 +1,46 @@
+{
+  "id": "ambak26",
+  "title": "A home-loan startup just raised $15M to become India's full-stack lending OS",
+  "pillar": "Personal Growth",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-12-09",
+  "sources": [
+    "YourStory, December 2026 - Ambak raises $15M in Series A to digitise India's home loan journey",
+    "Entrackr - Exclusive: Ambak starts Series A round with Rs 69 Cr funding led by Peak XV and Z47"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "Getting a home loan in India usually means paperwork, branch visits, and weeks of waiting.",
+      "sub": "One Gurugram startup just raised $15 million to replace all three."
+    },
+    {
+      "kind": "stat",
+      "text": "Ambak raised a $15 million Series A co-led by Z47 and Quona Capital, with existing investors Peak XV Partners, AdvantEdge VC and DeVC also participating.",
+      "stat": "$15 Million",
+      "statLabel": "Ambak's Series A, co-led by Z47 and Quona Capital (Dec 2026)",
+      "narration": "Ambak raised a fifteen million dollar Series A co-led by Z-47 and Quona Capital, with existing investors Peak X-V Partners, AdvantEdge V-C and DeVC also participating."
+    },
+    {
+      "kind": "point",
+      "text": "Ambak started as a home-loan distribution platform, digitising the application and approval journey for borrowers. The new funding pushes it into construction finance and secured business loans.",
+      "narration": "Ambak started as a home loan distribution platform, digitising the application and approval journey for borrowers. The new funding pushes it into construction finance and secured business loans."
+    },
+    {
+      "kind": "point",
+      "text": "The company is also expanding into five new cities, aiming to become a full-stack lending platform for tier-2 and tier-3 borrowers who banks have historically underserved."
+    },
+    {
+      "kind": "closer",
+      "text": "A loan application used to be a stack of paper and a waiting game.",
+      "sub": "It's becoming a platform decision - and investors just put $15 million behind one team's bet on how to build it.",
+      "narration": "A loan application used to be a stack of paper and a waiting game. It's becoming a platform decision - and investors just put fifteen million dollars behind one team's bet on how to build it."
+    }
+  ],
+  "outroCta": "Follow for the next builder story",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next builder story.",
+  "caption": "Getting a home loan in India usually means paperwork, branch visits, and weeks of waiting. One Gurugram startup just raised $15 million to replace all three.\n\nAmbak raised a $15 million Series A co-led by Z47 and Quona Capital, with existing investors Peak XV Partners, AdvantEdge VC and DeVC also participating. It started as a home-loan distribution platform and is now expanding into construction finance, secured business loans, and five new cities - aiming to become a full-stack lending platform for tier-2 and tier-3 borrowers banks have historically underserved.\n\nA loan application used to be a stack of paper and a waiting game. It's becoming a platform decision - and investors just put $15 million behind one team's bet on how to build it.\n\nSources: YourStory, Entrackr (December 2026)",
+  "hashtags": ["#Bharat100", "#Startup", "#Fintech", "#MakeInIndia", "#India2047"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}

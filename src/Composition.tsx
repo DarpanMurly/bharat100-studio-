@@ -26,6 +26,7 @@ type Manifest = {
 import aaas26 from "./scripts/aaas26.json";
 import adaniportsnov26 from "./scripts/adaniportsnov26.json";
 import advaithischolarship26 from "./scripts/advaithischolarship26.json";
+import ambak26 from "./scripts/ambak26.json";
 import anoushka26 from "./scripts/anoushka26.json";
 import ashokkhade26 from "./scripts/ashokkhade26.json";
 import astrobase26 from "./scripts/astrobase26.json";
@@ -140,6 +141,7 @@ import pmrc26 from "./scripts/pmrc26.json";
 import portslogistics26 from "./scripts/portslogistics26.json";
 import punemetro26 from "./scripts/punemetro26.json";
 import punjabradiothon26 from "./scripts/punjabradiothon26.json";
+import pvnov26 from "./scripts/pvnov26.json";
 import railfreight26 from "./scripts/railfreight26.json";
 import rajasood26 from "./scripts/rajasood26.json";
 import ramanathan26 from "./scripts/ramanathan26.json";
@@ -151,6 +153,7 @@ import sagarmanthan26 from "./scripts/sagarmanthan26.json";
 import samarth26 from "./scripts/samarth26.json";
 import sanjeevarora26 from "./scripts/sanjeevarora26.json";
 import satsure26 from "./scripts/satsure26.json";
+import sebikyc26 from "./scripts/sebikyc26.json";
 import semicabinet26 from "./scripts/semicabinet26.json";
 import semicon2 from "./scripts/semicon2.json";
 import semiconductors from "./scripts/semiconductors.json";
@@ -183,6 +186,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "aaas26": aaas26 as VideoScript,
   "adaniportsnov26": adaniportsnov26 as VideoScript,
   "advaithischolarship26": advaithischolarship26 as VideoScript,
+  "ambak26": ambak26 as VideoScript,
   "anoushka26": anoushka26 as VideoScript,
   "ashokkhade26": ashokkhade26 as VideoScript,
   "astrobase26": astrobase26 as VideoScript,
@@ -297,6 +301,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "portslogistics26": portslogistics26 as VideoScript,
   "punemetro26": punemetro26 as VideoScript,
   "punjabradiothon26": punjabradiothon26 as VideoScript,
+  "pvnov26": pvnov26 as VideoScript,
   "railfreight26": railfreight26 as VideoScript,
   "rajasood26": rajasood26 as VideoScript,
   "ramanathan26": ramanathan26 as VideoScript,
@@ -308,6 +313,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "samarth26": samarth26 as VideoScript,
   "sanjeevarora26": sanjeevarora26 as VideoScript,
   "satsure26": satsure26 as VideoScript,
+  "sebikyc26": sebikyc26 as VideoScript,
   "semicabinet26": semicabinet26 as VideoScript,
   "semicon2": semicon2 as VideoScript,
   "semiconductors": semiconductors as VideoScript,

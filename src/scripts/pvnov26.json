@@ -1,0 +1,46 @@
+{
+  "id": "pvnov26",
+  "title": "India's car market just had its best November yet",
+  "pillar": "Sector Futures",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-12-09",
+  "sources": [
+    "Autocar India - November 2026 car sales: PV sales grow 10.5% YoY",
+    "Entrepreneur India - India auto sales grow 10.5% in November as festive demand cools"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "Festive season was supposed to be over by November.",
+      "sub": "India's car market didn't get the memo."
+    },
+    {
+      "kind": "stat",
+      "text": "India's passenger vehicle wholesales crossed 4.6 lakh units in November 2026, up 10.5% year-on-year, per automaker disclosures compiled by Autocar India and Entrepreneur India.",
+      "stat": "4.6 Lakh Units",
+      "statLabel": "India's passenger vehicle wholesales, November 2026, up 10.5% year-on-year",
+      "narration": "India's passenger vehicle wholesales crossed four point six lakh units in November twenty twenty-six, up ten point five percent year-on-year, per automaker disclosures."
+    },
+    {
+      "kind": "point",
+      "text": "Maruti Suzuki led with 1,89,123 units, followed by Tata Motors at 60,358 and Hyundai at 51,850 - a broad-based gain across nearly every major manufacturer, not one company's number alone.",
+      "narration": "Maruti Suzuki led with one lakh eighty nine thousand one hundred twenty three units, followed by Tata Motors at sixty thousand three hundred fifty eight and Hyundai at fifty one thousand eight hundred fifty - a broad based gain across nearly every major manufacturer, not one company's number alone."
+    },
+    {
+      "kind": "point",
+      "text": "Growth like this usually fades once the festive season ends in October. November's number means demand carried past the calendar that was supposed to slow it down."
+    },
+    {
+      "kind": "closer",
+      "text": "The festive bump was supposed to be a blip. It's turning into a trend line.",
+      "sub": "A car market growing double digits in its supposedly quiet month says something about where household spending is actually headed.",
+      "narration": "The festive bump was supposed to be a blip. It's turning into a trend line. A car market growing double digits in its supposedly quiet month says something about where household spending is actually headed."
+    }
+  ],
+  "outroCta": "Follow for the next sector breakdown",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next sector breakdown.",
+  "caption": "Festive season was supposed to be over by November. India's car market didn't get the memo.\n\nIndia's passenger vehicle wholesales crossed 4.6 lakh units in November 2026, up 10.5% year-on-year. Maruti Suzuki led with 1,89,123 units, followed by Tata Motors (60,358) and Hyundai (51,850) - a broad-based gain across nearly every major manufacturer. Growth like this usually fades once the festive season ends in October; November's number means demand carried past the calendar that was supposed to slow it down.\n\nThe festive bump was supposed to be a blip. It's turning into a trend line.\n\nSources: Autocar India, Entrepreneur India (November 2026)",
+  "hashtags": ["#Bharat100", "#MakeInIndia", "#India2047", "#AutoIndustry"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}
