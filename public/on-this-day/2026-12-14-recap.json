@@ -1,0 +1,91 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "Weekly Recap",
+      "headline": "This week in India's growth story."
+    },
+    {
+      "kind": "recap-list",
+      "eyebrow": "Monday, Dec 7",
+      "headline": "4 stories.",
+      "listItems": [
+        "A single port operator just moved 50 million tonnes of cargo in one month. That's a new record - and it's up 22% from a year ago.",
+        "Neeraj Khandelwal co-founded a crypto exchange. Now he's building SpaceX-style reusable rockets and just raised $75 million to do it.",
+        "RBI just removed a cap that used to limit how much NRIs could invest in Indian corporate bonds. No limit. No FPI registration needed.",
+        "Every December 7, the country has quietly funded a promise it made to its soldiers' families."
+      ]
+    },
+    {
+      "kind": "recap-list",
+      "eyebrow": "Tuesday, Dec 8",
+      "headline": "4 stories.",
+      "listItems": [
+        "Most travel apps just show you prices. This one argues with suppliers until the price changes.",
+        "She wrote about AI's thirst for water. The United Nations just gave her its global prize for it.",
+        "Decades before independence, one lawyer was already drafting the rulebook India would eventually need.",
+        "India just made more steel than ever in November. And still fell further behind its own demand."
+      ]
+    },
+    {
+      "kind": "recap-list",
+      "eyebrow": "Wednesday, Dec 9",
+      "headline": "5 stories.",
+      "listItems": [
+        "Getting a home loan in India usually means paperwork, branch visits and weeks of waiting. One Gurugram startup just raised $15 million to replace all three.",
+        "He was born in Bombay. Decades later, America's literary establishment just gave him its highest lifetime honor.",
+        "On this morning, about 207 people sat down in a hall in Delhi to start writing a country's operating manual.",
+        "Festive season was supposed to be over by November. India's car market didn't get the memo.",
+        "Until this month, opening an Indian investment account from abroad often meant booking a flight home just to prove who you are."
+      ]
+    },
+    {
+      "kind": "recap-list",
+      "eyebrow": "Thursday, Dec 10",
+      "headline": "2 stories.",
+      "listItems": [
+        "Most Indian startups chasing healthcare access start with an app. This one started with clinics - and just got $50 million to build more of them.",
+        "He spent a career studying famine and poverty. On this day, Stockholm gave him its highest prize for it."
+      ]
+    },
+    {
+      "kind": "recap-list",
+      "eyebrow": "Friday, Dec 11",
+      "headline": "3 stories.",
+      "listItems": [
+        "Uber's first employee in India left to build a kids' lunchbox brand. It just raised Rs 60 crore to become a lot more than lunchboxes.",
+        "India's GST refunds just doubled year-on-year. That's actually good news.",
+        "On this day, a kid was born in Tamil Nadu who'd become the first person from India to beat the whole world at chess."
+      ]
+    },
+    {
+      "kind": "recap-list",
+      "eyebrow": "Saturday, Dec 12",
+      "headline": "2 stories.",
+      "listItems": [
+        "On this day, someone announced where India's capital would be - and no Indian got a say in it.",
+        "A stock trading app built for Gen Z just raised $8 million. One of its investors is a comedian."
+      ]
+    },
+    {
+      "kind": "recap-list",
+      "eyebrow": "Sunday, Dec 13",
+      "headline": "2 stories.",
+      "listItems": [
+        "The man who ran India's central bank longer than anyone else died on this day.",
+        "A former Meesho executive built an AI that manages your loans for you. Eight months after its last raise, it just got $45 million more."
+      ]
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "Every week adds another piece.",
+      "body": "None of these stories are the whole picture on their own - the picture is what they add up to, one week at a time, for the next 20 years."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for next week's stories."
+    }
+  ]
+}
