@@ -1,0 +1,47 @@
+{
+  "id": "oolka26",
+  "title": "A Meesho exec left to build an AI that fixes your credit report - it's now worth $200M",
+  "pillar": "Personal Growth",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-12-13",
+  "sources": [
+    "StartupTalky, December 10, 2026 - Daily Indian Funding Roundup: Oolka raises $45M Series B",
+    "Dealroom / NewsKart citing Moneycontrol, December 2026 - Oolka raises $45M Series B led by Bessemer Venture Partners"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "A former Meesho executive built an AI that manages your loans for you.",
+      "sub": "Eight months after its last raise, it just got $45 million more.",
+      "narration": "A former Meesho executive built an A-I that manages your loans for you. Eight months after its last raise, it just got forty-five million dollars more."
+    },
+    {
+      "kind": "stat",
+      "text": "Oolka, founded by former Meesho chief business officer Utkrishta Kumar, raised a $45 million Series B led by Bessemer Venture Partners, with Prosus Ventures joining.",
+      "stat": "$45 Million",
+      "statLabel": "Oolka's Series B, led by Bessemer Venture Partners (Dec 2026)",
+      "narration": "Oolka, founded by former Meesho chief business officer Utkrishta Kumar, raised a forty-five million dollar Series B led by Bessemer Venture Partners, with Prosus Ventures joining."
+    },
+    {
+      "kind": "point",
+      "text": "The round values Oolka near $200 million, up from about $90 million just eight months earlier. Its AI agent, Dhruva, flags credit-report errors, manages repayments, and cancels unwanted subscriptions.",
+      "narration": "The round values Oolka near two hundred million dollars, up from about ninety million dollars just eight months earlier. Its A-I agent, Dhruva, flags credit report errors, manages repayments, and cancels unwanted subscriptions."
+    },
+    {
+      "kind": "point",
+      "text": "Oolka now has over 15 million registered users and partners with 30+ banks and NBFCs - and Meesho's own founders have personally backed it across every round."
+    },
+    {
+      "kind": "closer",
+      "text": "A $90 million company became a $200 million company in eight months.",
+      "sub": "Not because the product changed - because 15 million people decided they'd rather have an AI watch their credit report than do it themselves.",
+      "narration": "A ninety million dollar company became a two hundred million dollar company in eight months. Not because the product changed - because fifteen million people decided they'd rather have an A-I watch their credit report than do it themselves."
+    }
+  ],
+  "outroCta": "Follow for the next builder story",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next builder story.",
+  "caption": "A former Meesho executive built an AI that manages your loans for you. Eight months after its last raise, it just got $45 million more.\n\nOolka, founded by former Meesho chief business officer Utkrishta Kumar, raised a $45 million Series B led by Bessemer Venture Partners, with Prosus Ventures joining. The round values Oolka near $200 million, up from about $90 million just eight months earlier. Its AI agent, Dhruva, flags credit-report errors, manages repayments, and cancels unwanted subscriptions. Oolka now has 15M+ registered users and partners with 30+ banks and NBFCs - and Meesho's own founders have personally backed it across every round.\n\nA $90 million company became a $200 million company in eight months - because 15 million people decided they'd rather have an AI watch their credit report than do it themselves.\n\nSources: StartupTalky, Dealroom/NewsKart citing Moneycontrol (December 2026)",
+  "hashtags": ["#Bharat100", "#Startup", "#Fintech", "#AI", "#India2047"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}

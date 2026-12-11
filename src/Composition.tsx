@@ -132,6 +132,7 @@ import nfapunicorns26 from "./scripts/nfapunicorns26.json";
 import nidhipant26 from "./scripts/nidhipant26.json";
 import nori26 from "./scripts/nori26.json";
 import nribonds26 from "./scripts/nribonds26.json";
+import oolka26 from "./scripts/oolka26.json";
 import panchanathan26 from "./scripts/panchanathan26.json";
 import parassemi26 from "./scripts/parassemi26.json";
 import pfbr26 from "./scripts/pfbr26.json";
@@ -296,6 +297,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "nidhipant26": nidhipant26 as VideoScript,
   "nori26": nori26 as VideoScript,
   "nribonds26": nribonds26 as VideoScript,
+  "oolka26": oolka26 as VideoScript,
   "panchanathan26": panchanathan26 as VideoScript,
   "parassemi26": parassemi26 as VideoScript,
   "pfbr26": pfbr26 as VideoScript,

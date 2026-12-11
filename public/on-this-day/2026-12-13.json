@@ -1,0 +1,46 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "1969",
+      "headline": "The man who ran India's central bank longer than anyone else died on this day."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "What happened",
+      "headline": "Sir Benegal Rama Rau, the 4th Governor of the Reserve Bank of India, died on December 13, 1969, in Mumbai, at age 80.",
+      "body": "He led the RBI from July 1949 to January 1957 - nearly seven and a half years, the longest tenure of any Governor in the bank's history, before or since."
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "What he actually steered",
+      "headline": "He ran India's monetary policy through the hardest years imaginable: right after Partition, right after Independence, with a new currency and a new economy to stabilize at the same time.",
+      "body": "There was no playbook for running a central bank for a country that had just been split in two. He wrote one as he went."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "Every RBI policy call that steadies prices or protects the rupee today sits on a foundation someone had to build with no precedent to follow.",
+      "body": "A central bank's credibility isn't inherited. It's built once, by someone, and then defended by everyone who comes after."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "Wikipedia - Benegal Rama Rau (dates, 4th RBI Governor, tenure July 1949 - January 1957)",
+      "url": "https://en.wikipedia.org/wiki/Benegal_Rama_Rau"
+    },
+    {
+      "text": "Reserve Bank of India - Former Governors (tenure dates corroboration)",
+      "url": "https://www.rbi.org.in"
+    }
+  ]
+}
