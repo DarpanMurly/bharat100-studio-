@@ -20,7 +20,7 @@
   "videoPath": "bharat100-studio/content-queue/pending/2026-12-11_gstnov26/video.mp4",
   "thumbnailFile": "thumbnail.jpg",
   "thumbnailFrame": 239,
-  "status": "pending",
+  "status": "scheduled",
   "platforms": [
     "Instagram",
     "YouTube",
@@ -29,5 +29,20 @@
     "Facebook",
     "Mastodon",
     "Bluesky"
-  ]
+  ],
+  "approvedAt": "2026-12-11T20:06:54.352Z",
+  "scheduledAt": "2026-12-11T20:18:54.694Z",
+  "bufferPostIds": {
+    "Instagram": "6b1c57e8f0acc85baddf7d3b",
+    "X": "6b1c57eb493a6639d4924327",
+    "Threads": "6b1c57edf0acc85baddf7e56"
+  },
+  "thumbnailSetOk": true,
+  "youtubeVideoId": "VhrFz0zhio0",
+  "youtubeUrl": "https://youtube.com/watch?v=VhrFz0zhio0",
+  "youtubeScheduledAt": "2026-12-11T20:19:13.850Z",
+  "facebookPostId": "1852402312855872",
+  "facebookScheduledAt": "2026-12-11T20:19:32.450Z",
+  "mastodonStatusId": "301533",
+  "mastodonScheduledAt": "2026-12-11T20:19:40.947Z"
 }
