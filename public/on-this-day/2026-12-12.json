@@ -1,0 +1,46 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "1911",
+      "headline": "On this day, someone announced where India's capital would be - and no Indian got a say in it."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "What happened",
+      "headline": "At a ceremony in Delhi on December 12, 1911, the British colonial government announced it would move India's capital from Calcutta to a new city built near Delhi.",
+      "body": "The announcement stunned much of the country - Calcutta had been the seat of British power in India for over a century. Construction of what became New Delhi started the following year."
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "What it actually built",
+      "headline": "The city planned that day - streets, government buildings, the whole administrative core - is the same Delhi that became the capital of independent India in 1947.",
+      "body": "A decision made without a single Indian in the room still shapes where the Prime Minister's office sits, where Parliament meets, and where the Republic's institutions run today."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "India inherited this capital - then rebuilt what happens inside it.",
+      "body": "The buildings came from an empire planning its own convenience. Everything that now runs through them - elections, courts, a Parliament that answers to voters - is India's own addition."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "Wikipedia - Delhi Durbar (December 12, 1911 ceremony, announcement of capital transfer from Calcutta to Delhi)",
+      "url": "https://en.wikipedia.org/wiki/Delhi_Durbar"
+    },
+    {
+      "text": "The Quint - King George V's Announcement of Delhi as Capital Stunned Many",
+      "url": "https://www.thequint.com"
+    }
+  ]
+}
