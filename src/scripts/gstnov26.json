@@ -1,0 +1,48 @@
+{
+  "id": "gstnov26",
+  "title": "India's GST refunds just doubled - and that's actually good news",
+  "pillar": "Sector Futures",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-12-11",
+  "sources": [
+    "Deccan Herald - November GST revenue mop-up rises 27% to Rs 2.17 lakh crore",
+    "Moneylife - India's Gross GST Collection Rises 27.2% to Rs 2.16 Lakh Crore in November, Refunds More Than Double"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "India's GST refunds just doubled year-on-year.",
+      "sub": "That's actually good news.",
+      "narration": "India's G-S-T refunds just doubled year-on-year. That's actually good news."
+    },
+    {
+      "kind": "stat",
+      "text": "Gross GST collections rose 27.2% year-on-year to Rs 2.16 lakh crore in November 2026 - the fifth month this fiscal year gross collections crossed the Rs 2 lakh crore mark.",
+      "stat": "27.2%",
+      "statLabel": "year-on-year growth in gross GST collections, November 2026, per Deccan Herald and Moneylife citing government data",
+      "narration": "Gross G-S-T collections rose twenty-seven point two percent year-on-year to two point one six lakh crore rupees in November twenty twenty-six - the fifth month this fiscal year gross collections crossed the two lakh crore mark."
+    },
+    {
+      "kind": "point",
+      "text": "Refunds more than doubled year-on-year to Rs 38,865 crore, which pulled net growth down to a still-strong 16.8% - Rs 1.78 lakh crore net.",
+      "narration": "Refunds more than doubled year-on-year to thirty-eight thousand eight hundred sixty-five crore rupees, which pulled net growth down to a still-strong sixteen point eight percent - one point seven eight lakh crore rupees net."
+    },
+    {
+      "kind": "point",
+      "text": "Faster refunds mean businesses - especially exporters - are getting their money back quicker, not that the economy is slowing. Domestic GST grew 22.2%, import-linked GST grew 40.7%.",
+      "narration": "Faster refunds mean businesses - especially exporters - are getting their money back quicker, not that the economy is slowing. Domestic G-S-T grew twenty-two point two percent, import-linked G-S-T grew forty point seven percent."
+    },
+    {
+      "kind": "closer",
+      "text": "A refund surge sounds like a problem.",
+      "sub": "It's actually the tax system processing claims faster than it used to - the kind of plumbing fix that doesn't make headlines but makes compliance easier.",
+      "narration": "A refund surge sounds like a problem. It's actually the tax system processing claims faster than it used to - the kind of plumbing fix that doesn't make headlines but makes compliance easier."
+    }
+  ],
+  "outroCta": "Follow for the next sector breakdown",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next sector breakdown.",
+  "caption": "India's GST refunds just doubled year-on-year. That's actually good news.\n\nGross GST collections rose 27.2% year-on-year to Rs 2.16 lakh crore in November 2026 - the fifth month this fiscal year gross collections crossed Rs 2 lakh crore. Refunds more than doubled to Rs 38,865 crore, pulling net growth to a still-strong 16.8% (Rs 1.78 lakh crore net). Domestic GST grew 22.2%, import-linked GST grew 40.7%.\n\nFaster refunds mean businesses - especially exporters - are getting their money back quicker, not that the economy is slowing.\n\nSources: Deccan Herald, Moneylife, citing government data (2026)",
+  "hashtags": ["#Bharat100", "#IndiaEconomy", "#India2047", "#GST"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}

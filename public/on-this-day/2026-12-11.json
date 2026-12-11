@@ -1,0 +1,46 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "1969",
+      "headline": "On this day, a kid was born in Tamil Nadu who'd become the first person from India to beat the whole world at chess."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "What happened",
+      "headline": "Viswanathan Anand was born on December 11, 1969, in Mayiladuthurai, Tamil Nadu.",
+      "body": "He learned chess at six from his mother and grew up in Madras. By 1988, at 18, he became India's first-ever Grandmaster - a title no Indian had ever held before him."
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "What came after",
+      "headline": "Anand went on to become World Chess Champion five times, across two different championship formats, between 2000 and 2012.",
+      "body": "For two decades he was the lone Indian name at the top table of a game India hadn't produced a world-class player in before. He built the path other Indian players now walk."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "India now has more teenage chess Grandmasters than almost any country on earth - Gukesh, Praggnanandhaa, and a wave behind them.",
+      "body": "That boom traces back to one person deciding, alone, that an Indian could win at the highest level. One Grandmaster became a pipeline."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "Britannica - Viswanathan Anand (birth date, first Indian Grandmaster 1988)",
+      "url": "https://www.britannica.com/biography/Viswanathan-Anand"
+    },
+    {
+      "text": "Wikipedia - Viswanathan Anand (birth date, five-time World Chess Champion)",
+      "url": "https://en.wikipedia.org/wiki/Viswanathan_Anand"
+    }
+  ]
+}

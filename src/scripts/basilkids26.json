@@ -1,0 +1,47 @@
+{
+  "id": "basilkids26",
+  "title": "Uber's first employee in India just raised $6.5M - to sell steel lunchboxes",
+  "pillar": "Personal Growth",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-12-11",
+  "sources": [
+    "Inc42, December 9, 2026 - D2C lunchbox brand Basil raises Rs 60 Cr to expand into new categories",
+    "IndianStartupNews, December 9, 2026 - Kids' lifestyle brand Basil raises Rs 60 crore from Vertex Ventures, Prime Venture Partners"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "Uber's first employee in India left to build a kids' lunchbox brand.",
+      "sub": "It just raised Rs 60 crore to become a lot more than lunchboxes.",
+      "narration": "Uber's first employee in India left to build a kids lunchbox brand. It just raised sixty crore rupees to become a lot more than lunchboxes."
+    },
+    {
+      "kind": "stat",
+      "text": "Basil, a kids' lifestyle brand founded by Harini Rajagopalan and Mahesh Muraleedharan, raised a Rs 60 crore (about $6.5M) Series A led by Vertex Ventures SEA & India.",
+      "stat": "Rs 60 Crore",
+      "statLabel": "Basil's Series A, led by Vertex Ventures SEA & India (Dec 2026)",
+      "narration": "Basil, a kids lifestyle brand founded by Harini Rajagopalan and Mahesh Muraleedharan, raised a sixty crore rupee, about six point five million dollar, Series A led by Vertex Ventures S-E-A and India."
+    },
+    {
+      "kind": "point",
+      "text": "Rajagopalan came from Amazon and Flipkart; Muraleedharan was Uber's first employee in India, then OYO and Rapyd. They started with one product: a steel lunchbox, after talking to 900+ parents.",
+      "narration": "Rajagopalan came from Amazon and Flipkart; Muraleedharan was Uber's first employee in India, then OYO and Rapyd. They started with one product: a steel lunchbox, after talking to over nine hundred parents."
+    },
+    {
+      "kind": "point",
+      "text": "The company has grown 5x in a year and now runs at roughly Rs 80 crore in annualized revenue. The new funds expand into school bags, play, and room essentials - plus a US push."
+    },
+    {
+      "kind": "closer",
+      "text": "Two senior operators left stable careers to obsess over one lunchbox.",
+      "sub": "A year later, that single product is becoming a full kids' lifestyle brand - built on 900 parent conversations, not a pitch deck guess.",
+      "narration": "Two senior operators left stable careers to obsess over one lunchbox. A year later, that single product is becoming a full kids lifestyle brand - built on nine hundred parent conversations, not a pitch deck guess."
+    }
+  ],
+  "outroCta": "Follow for the next builder story",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next builder story.",
+  "caption": "Uber's first employee in India left to build a kids' lunchbox brand. It just raised Rs 60 crore to become a lot more than lunchboxes.\n\nBasil, founded by Harini Rajagopalan (ex-Amazon, ex-Flipkart) and Mahesh Muraleedharan (Uber's first employee in India, then OYO, Rapyd), raised a Rs 60 crore (~$6.5M) Series A led by Vertex Ventures SEA & India, with Prime Venture Partners participating. They started with one product - a steel lunchbox - after talking to 900+ parents. The company has grown 5x in a year to roughly Rs 80 crore in annualized revenue; new funds go toward school bags, play, room essentials, and a US push.\n\nTwo senior operators left stable careers to obsess over one lunchbox. A year later, that's becoming a full kids' lifestyle brand.\n\nSources: Inc42, IndianStartupNews (December 2026)",
+  "hashtags": ["#Bharat100", "#Startup", "#D2C", "#MakeInIndia", "#India2047"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}
