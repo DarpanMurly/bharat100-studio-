@@ -21,7 +21,7 @@
   "videoPath": "bharat100-studio/content-queue/pending/2026-12-13_oolka26/video.mp4",
   "thumbnailFile": "thumbnail.jpg",
   "thumbnailFrame": 399,
-  "status": "pending",
+  "status": "scheduled",
   "platforms": [
     "Instagram",
     "YouTube",
@@ -30,5 +30,20 @@
     "Facebook",
     "Mastodon",
     "Bluesky"
-  ]
+  ],
+  "approvedAt": "2026-12-11T20:48:07.097Z",
+  "scheduledAt": "2026-12-13T13:30:00.000Z",
+  "bufferPostIds": {
+    "Instagram": "6b1c618d2db604a508a02115",
+    "X": "6b1c618f8f298016c6606d5f",
+    "Threads": "6b1c61918f298016c6606d60"
+  },
+  "thumbnailSetOk": true,
+  "youtubeVideoId": "rRhDiLcHUUM",
+  "youtubeUrl": "https://youtube.com/watch?v=rRhDiLcHUUM",
+  "youtubeScheduledAt": "2026-12-13T13:30:00.000Z",
+  "facebookPostId": "2050013032362091",
+  "facebookScheduledAt": "2026-12-13T13:30:00.000Z",
+  "mastodonStatusId": "301549",
+  "mastodonScheduledAt": "2026-12-13T13:30:00.000Z"
 }
