@@ -103,6 +103,7 @@ import infraoct26 from "./scripts/infraoct26.json";
 import inssurya26 from "./scripts/inssurya26.json";
 import ipo125b26 from "./scripts/ipo125b26.json";
 import ironlady26 from "./scripts/ironlady26.json";
+import isomorph26 from "./scripts/isomorph26.json";
 import isrochip26 from "./scripts/isrochip26.json";
 import jainwolf26 from "./scripts/jainwolf26.json";
 import jaysehgal26 from "./scripts/jaysehgal26.json";
@@ -268,6 +269,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "inssurya26": inssurya26 as VideoScript,
   "ipo125b26": ipo125b26 as VideoScript,
   "ironlady26": ironlady26 as VideoScript,
+  "isomorph26": isomorph26 as VideoScript,
   "isrochip26": isrochip26 as VideoScript,
   "jainwolf26": jainwolf26 as VideoScript,
   "jaysehgal26": jaysehgal26 as VideoScript,

@@ -1,0 +1,46 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "1918",
+      "headline": "A sickly kid in Karnataka who almost died of tuberculosis ended up teaching the whole world how to breathe."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "What happened",
+      "headline": "B.K.S. Iyengar was born on December 14, 1918, in Bellur, Karnataka.",
+      "body": "He took up yoga as a teenager to recover from tuberculosis and malaria. What started as a personal survival practice became Iyengar Yoga - a precision, alignment-focused method built on props like blocks, straps and belts."
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "What he actually built",
+      "headline": "Over six decades, he trained millions of practitioners and teachers across the world - turning an indigenous Indian practice into a global industry.",
+      "body": "He didn't do it with state backing or institutional funding. He did it one studio, one student, one teacher-training course at a time."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "Every yoga studio from Los Angeles to Tokyo traces back to work one Indian teacher did with no marketing budget and no government mandate.",
+      "body": "Soft power doesn't always come from policy. Sometimes it comes from someone teaching one person how to do a pose correctly, for sixty years."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "Encyclopaedia Britannica - B.K.S. Iyengar (birth date, Bellur, Karnataka, role popularizing yoga globally)",
+      "url": "https://www.britannica.com/biography/B-K-S-Iyengar"
+    },
+    {
+      "text": "Wikipedia - B.K.S. Iyengar (birth date, family background, development of Iyengar Yoga)",
+      "url": "https://en.wikipedia.org/wiki/B._K._S._Iyengar"
+    }
+  ]
+}

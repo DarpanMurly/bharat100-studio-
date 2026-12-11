@@ -1,0 +1,47 @@
+{
+  "id": "isomorph26",
+  "title": "This startup turned 3 months old and raised $3.5M on the same week",
+  "pillar": "Personal Growth",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-12-14",
+  "sources": [
+    "YourStory, December 2026 - Isomorph raises $3.5M in seed round led by RTP Global",
+    "Entrackr, December 2026 - RTP Global leads $3.5 Mn seed round in enterprise technology startup Isomorph"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "Employees everywhere are now building their own AI apps without IT's permission.",
+      "sub": "A 3-month-old Bengaluru startup just raised $3.5 million to make that safe instead of banning it.",
+      "narration": "Employees everywhere are now building their own A-I apps without I-T's permission. A three month old Bengaluru startup just raised three point five million dollars to make that safe instead of banning it."
+    },
+    {
+      "kind": "stat",
+      "text": "Isomorph, founded by Saketh BSV and Pranay Reddy, raised a $3.5 million seed round led by RTP Global, with angel checks from Shaadi.com founder Anupam Mittal.",
+      "stat": "$3.5 Million",
+      "statLabel": "Isomorph's seed round, led by RTP Global (Dec 2026)",
+      "narration": "Isomorph, founded by Saketh B-S-V and Pranay Reddy, raised a three point five million dollar seed round led by R-T-P Global, with angel checks from Shaadi dot com founder Anupam Mittal."
+    },
+    {
+      "kind": "point",
+      "text": "The company was only founded in September 2026. Its product lets IT teams test and monitor the AI apps employees build themselves, inside the company's own cloud, instead of banning so-called 'shadow AI.'",
+      "narration": "The company was only founded in September twenty twenty-six. Its product lets I-T teams test and monitor the A-I apps employees build themselves, inside the company's own cloud, instead of banning so called shadow A-I."
+    },
+    {
+      "kind": "point",
+      "text": "Three months after founding, Isomorph already has about 10 enterprise customers in India - a fast build-to-traction timeline for an idea this new."
+    },
+    {
+      "kind": "closer",
+      "text": "Most companies spend their first year figuring out what to build.",
+      "sub": "This one spent three months building it, then raised money to go sell it - betting that the shadow-AI problem is already bigger than most IT departments realize.",
+      "narration": "Most companies spend their first year figuring out what to build. This one spent three months building it, then raised money to go sell it - betting that the shadow A-I problem is already bigger than most I-T departments realize."
+    }
+  ],
+  "outroCta": "Follow for the next builder story",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next builder story.",
+  "caption": "Employees everywhere are now building their own AI apps without IT's permission. A 3-month-old Bengaluru startup just raised $3.5 million to make that safe instead of banning it.\n\nIsomorph, founded by Saketh BSV and Pranay Reddy, raised a $3.5 million seed round led by RTP Global, with angel checks from Shaadi.com founder Anupam Mittal. Founded in September 2026, its product lets IT teams test and monitor the AI apps employees build themselves inside the company's own cloud, instead of banning so-called 'shadow AI.' Three months after founding, Isomorph already has about 10 enterprise customers in India.\n\nMost companies spend their first year figuring out what to build. This one spent three months building it, then raised money to go sell it.\n\nSources: YourStory, Entrackr (December 2026)",
+  "hashtags": ["#Bharat100", "#Startup", "#AI", "#MakeInIndia", "#India2047"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}
