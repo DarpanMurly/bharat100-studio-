@@ -12,7 +12,7 @@
   "videoPath": "bharat100-studio/content-queue/pending/2026-12-14_weekly-recap/video.mp4",
   "thumbnailFile": "thumbnail.jpg",
   "thumbnailFrame": 25,
-  "status": "pending",
+  "status": "scheduled",
   "platforms": [
     "Instagram",
     "YouTube",
@@ -45,5 +45,20 @@
     "2026-12-12_trackk26",
     "2026-12-13_on-this-day-short",
     "2026-12-13_oolka26"
-  ]
+  ],
+  "approvedAt": "2026-12-12T20:37:15.213Z",
+  "scheduledAt": "2026-12-14T15:30:00.000Z",
+  "bufferPostIds": {
+    "Instagram": "6b1db08a466ad54a078c92ab",
+    "X": "6b1db08c6424bceeb23903ea",
+    "Threads": "6b1db08ebc9ba00e3288b8cd"
+  },
+  "thumbnailSetOk": true,
+  "youtubeVideoId": "AeTMpxLN1e8",
+  "youtubeUrl": "https://youtube.com/watch?v=AeTMpxLN1e8",
+  "youtubeScheduledAt": "2026-12-14T15:30:00.000Z",
+  "facebookPostId": "4266129680351756",
+  "facebookScheduledAt": "2026-12-14T15:30:00.000Z",
+  "mastodonStatusId": "301815",
+  "mastodonScheduledAt": "2026-12-14T15:30:00.000Z"
 }
