@@ -48,5 +48,9 @@
   },
   "facebookFirstCommentId": "30004432602515366_4557404721175590",
   "blueskyPostUri": "at://did:plc:qpuxotrsnxru3ntu2qtpdunj/app.bsky.feed.post/3n4hg6avknc2y",
-  "blueskyPostedAt": "2026-12-12T07:48:22.771Z"
+  "blueskyPostedAt": "2026-12-12T07:48:22.771Z",
+  "bufferPostLinks": {
+    "Instagram": "https://www.instagram.com/reel/Dg1xXoxh8Z1/",
+    "Threads": "https://www.threads.com/@bharatat100/post/Dg1xV4vTS0X"
+  }
 }
