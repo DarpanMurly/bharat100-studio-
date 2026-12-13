@@ -1,0 +1,46 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "1950",
+      "headline": "The man who stitched 560 princely states into one country died on this day."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "What happened",
+      "headline": "Sardar Vallabhbhai Patel, India's first Deputy Prime Minister and Home Minister, died on December 15, 1950, in Bombay, at age 75, after a second major heart attack.",
+      "body": "Prime Minister Nehru announced the death to Parliament the same morning, saying it had happened \"a little over an hour ago, at 9.37 this morning, in Bombay City.\""
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "What he actually built",
+      "headline": "Between 1947 and 1949, Patel led the political integration of more than 560 princely states into the Indian Union - mostly through negotiation, not force.",
+      "body": "There was no map for the country he was trying to build. Hundreds of separately ruled territories had to choose to become one nation, state by state, agreement by agreement."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "Every policy that treats India as one market, one grid, one country today rests on a unification somebody had to negotiate first.",
+      "body": "The India of 2047 is only one country to plan for because Patel made sure, in 1947, that it actually was one."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "Wikipedia - Vallabhbhai Patel (death December 15, 1950, Bombay, age 75, Deputy PM/Home Minister, princely state integration)",
+      "url": "https://en.wikipedia.org/wiki/Vallabhbhai_Patel"
+    },
+    {
+      "text": "eparlib.nic.in - Lok Sabha/Constituent Assembly Debate record, December 15, 1950 (Nehru's announcement of Patel's death to Parliament)",
+      "url": "https://eparlib.nic.in/"
+    }
+  ]
+}

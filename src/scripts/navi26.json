@@ -1,0 +1,47 @@
+{
+  "id": "navi26",
+  "title": "Sachin Bansal's fintech just raised $100 million for the second time this year",
+  "pillar": "Personal Growth",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-12-15",
+  "sources": [
+    "YourStory, December 8, 2026 - Sachin Bansal-backed Navi raises additional $100M from Elevation Capital, Prosus",
+    "Inc42 - Sachin Bansal's Navi Bags $100 Mn From Elevation Capital, Prosus"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "Sachin Bansal's fintech just raised $100 million - for the second time this year.",
+      "sub": "A fresh institutional investor just joined its board."
+    },
+    {
+      "kind": "stat",
+      "text": "Navi Technologies raised an additional $100 million in a Series B round led by Elevation Capital, with existing backer Prosus also participating.",
+      "stat": "$100M",
+      "statLabel": "Navi's new funding round led by Elevation Capital, with Prosus participating, per YourStory and Inc42",
+      "narration": "Navi Technologies raised an additional one hundred million dollars in a series B round led by Elevation Capital, with existing backer Prosus also participating."
+    },
+    {
+      "kind": "point",
+      "text": "This follows Prosus's own $100 million investment in Navi in August 2026 - its first institutional round. Total disclosed institutional funding is now $200 million.",
+      "narration": "This follows Prosus's own one hundred million dollar investment in Navi in August twenty twenty-six - its first institutional round. Total disclosed institutional funding is now two hundred million dollars."
+    },
+    {
+      "kind": "point",
+      "text": "Navi runs lending, UPI payments, and insurance. Founder Sachin Bansal - who co-founded Flipkart - shelved a $440 million IPO in 2023 amid weak market conditions. Fresh capital now comes with renewed IPO speculation.",
+      "narration": "Navi runs lending, U-P-I payments, and insurance. Founder Sachin Bansal - who co-founded Flipkart - shelved a four hundred forty million dollar IPO in twenty twenty-three amid weak market conditions. Fresh capital now comes with renewed IPO speculation."
+    },
+    {
+      "kind": "closer",
+      "text": "Shelving an IPO isn't the end of a startup's story.",
+      "sub": "Sometimes it's the chapter where the company goes quiet, gets its numbers right, and comes back raising money instead of explaining a down round.",
+      "narration": "Shelving an IPO isn't the end of a startup's story. Sometimes it's the chapter where the company goes quiet, gets its numbers right, and comes back raising money instead of explaining a down round."
+    }
+  ],
+  "outroCta": "Follow for the next builder story",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next builder story.",
+  "caption": "Sachin Bansal's fintech just raised $100 million - for the second time this year. A fresh institutional investor just joined its board.\n\nNavi Technologies raised an additional $100M in a Series B led by Elevation Capital, with existing backer Prosus also participating - following Prosus's own $100M investment in August 2026. Total disclosed institutional funding: $200M. Navi runs lending, UPI payments, and insurance; founder Sachin Bansal shelved a $440M IPO in 2023 amid weak markets, and fresh capital now comes with renewed IPO speculation.\n\nShelving an IPO isn't the end of a startup's story. Sometimes it's the chapter before it comes back raising money instead of explaining a down round.\n\nSources: YourStory, Inc42 (December 2026)",
+  "hashtags": ["#Bharat100", "#StartupIndia", "#India2047", "#Fintech"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}

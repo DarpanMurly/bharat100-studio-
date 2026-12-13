@@ -129,6 +129,7 @@ import motwanijgu26 from "./scripts/motwanijgu26.json";
 import msftskill26 from "./scripts/msftskill26.json";
 import mumbaimetro26 from "./scripts/mumbaimetro26.json";
 import musunuru26 from "./scripts/musunuru26.json";
+import navi26 from "./scripts/navi26.json";
 import nfapunicorns26 from "./scripts/nfapunicorns26.json";
 import nidhipant26 from "./scripts/nidhipant26.json";
 import nori26 from "./scripts/nori26.json";
@@ -295,6 +296,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "msftskill26": msftskill26 as VideoScript,
   "mumbaimetro26": mumbaimetro26 as VideoScript,
   "musunuru26": musunuru26 as VideoScript,
+  "navi26": navi26 as VideoScript,
   "nfapunicorns26": nfapunicorns26 as VideoScript,
   "nidhipant26": nidhipant26 as VideoScript,
   "nori26": nori26 as VideoScript,

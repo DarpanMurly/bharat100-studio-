@@ -1,0 +1,42 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "2026",
+      "headline": "He left OpenAI at 22 to start a company. Palo Alto Networks just bought it for $4.5 billion."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "What happened",
+      "headline": "Yash Patil, 23, co-founder and CEO of AI infrastructure startup Applied Compute, saw his company acquired by Palo Alto Networks in an all-stock deal worth roughly $4.5 billion, announced in November 2026.",
+      "body": "Applied Compute had been valued at $3.25 billion just months earlier, in an April 2026 funding round. Patil is set to become Palo Alto Networks' Co-Chief AI Officer once the deal closes."
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "His path there",
+      "headline": "Born to Indian immigrant parents and raised in Austin, Texas, Patil took a leave from Stanford computer science to join OpenAI at 20, then left in 2025 to co-found Applied Compute with Rhythm Garg and Linden Li.",
+      "body": "From a leave of absence to a founder's exit worth billions, in under three years."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "The diaspora's next generation isn't just joining the companies building AI infrastructure - some of them are the reason those companies get bought.",
+      "body": "Patil's story is what it looks like when Indian-origin talent sits at the center of the deals shaping who controls AI infrastructure, not just at the edges of it."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "VarIndia - Indian-origin founder, 23, sells AI startup for $4.5 billion",
+      "url": "https://varindia.com/"
+    },
+    {
+      "text": "GlobalIndian - profile of Yash Patil, Applied Compute co-founder, Indian immigrant parents, Austin upbringing",
+      "url": "https://www.globalindian.com/"
+    }
+  ]
+}
