@@ -167,6 +167,7 @@ import servicespmioct26 from "./scripts/servicespmioct26.json";
 import shikharsingh26 from "./scripts/shikharsingh26.json";
 import shivangi26 from "./scripts/shivangi26.json";
 import skills2030 from "./scripts/skills2030.json";
+import slice26 from "./scripts/slice26.json";
 import soketai26 from "./scripts/soketai26.json";
 import solar164gw26 from "./scripts/solar164gw26.json";
 import solardef26 from "./scripts/solardef26.json";
@@ -334,6 +335,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "shikharsingh26": shikharsingh26 as VideoScript,
   "shivangi26": shivangi26 as VideoScript,
   "skills2030": skills2030 as VideoScript,
+  "slice26": slice26 as VideoScript,
   "soketai26": soketai26 as VideoScript,
   "solar164gw26": solar164gw26 as VideoScript,
   "solardef26": solardef26 as VideoScript,

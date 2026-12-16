@@ -1,0 +1,46 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "1903",
+      "headline": "India's first grand luxury hotel opened on this day - built by an Indian, for Indians."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "What happened",
+      "headline": "The Taj Mahal Palace Hotel opened in Bombay on December 16, 1903, commissioned by Jamsetji Tata, founder of the Tata Group.",
+      "body": "It was the first property of what became Taj Hotels, and is widely considered India's first grand luxury hotel - built overlooking the Arabian Sea, two decades before the Gateway of India rose beside it."
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "What made it remarkable",
+      "headline": "It was among the first buildings in India to have electricity, alongside American fans, German elevators and Turkish baths - at a time when that kind of infrastructure barely existed anywhere in the country.",
+      "body": "An Indian industrialist built a world-class hotel in his own city, to a standard nobody else in India had attempted yet."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "Every Indian brand that competes on the world stage today follows a template Tata wrote in 1903: build it here, to the highest standard, for anyone who walks in.",
+      "body": "A grand hotel isn't just a building. It's a bet that India could build something the world would want to visit."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "Wikipedia - Taj Mahal Palace Hotel (opened December 16, 1903, commissioned by Jamsetji Tata, first Taj property)",
+      "url": "https://en.wikipedia.org/wiki/Taj_Mahal_Palace_Hotel"
+    },
+    {
+      "text": "Tata Group - 120 Years of the Taj Mahal Palace (first guests arrived December 16, 1903)",
+      "url": "https://www.tata.com/newsroom"
+    }
+  ]
+}
