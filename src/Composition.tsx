@@ -77,6 +77,7 @@ import evgrowth26 from "./scripts/evgrowth26.json";
 import evsept26 from "./scripts/evsept26.json";
 import evtwowheeler26 from "./scripts/evtwowheeler26.json";
 import exports1trillion26 from "./scripts/exports1trillion26.json";
+import exportsnov26 from "./scripts/exportsnov26.json";
 import exportsrecord26 from "./scripts/exportsrecord26.json";
 import exportssep26 from "./scripts/exportssep26.json";
 import fpirecord26 from "./scripts/fpirecord26.json";
@@ -154,6 +155,7 @@ import ramanathan26 from "./scripts/ramanathan26.json";
 import renewables26 from "./scripts/renewables26.json";
 import repm26 from "./scripts/repm26.json";
 import rewachurhat26 from "./scripts/rewachurhat26.json";
+import ripik26 from "./scripts/ripik26.json";
 import saahaszerowaste26 from "./scripts/saahaszerowaste26.json";
 import sagarmanthan26 from "./scripts/sagarmanthan26.json";
 import samarth26 from "./scripts/samarth26.json";
@@ -245,6 +247,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "evsept26": evsept26 as VideoScript,
   "evtwowheeler26": evtwowheeler26 as VideoScript,
   "exports1trillion26": exports1trillion26 as VideoScript,
+  "exportsnov26": exportsnov26 as VideoScript,
   "exportsrecord26": exportsrecord26 as VideoScript,
   "exportssep26": exportssep26 as VideoScript,
   "fpirecord26": fpirecord26 as VideoScript,
@@ -322,6 +325,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "renewables26": renewables26 as VideoScript,
   "repm26": repm26 as VideoScript,
   "rewachurhat26": rewachurhat26 as VideoScript,
+  "ripik26": ripik26 as VideoScript,
   "saahaszerowaste26": saahaszerowaste26 as VideoScript,
   "sagarmanthan26": sagarmanthan26 as VideoScript,
   "samarth26": samarth26 as VideoScript,

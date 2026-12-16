@@ -1,0 +1,46 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "1905",
+      "headline": "He's the only person in India's history to hold three of its highest constitutional offices."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "What happened",
+      "headline": "Mohammad Hidayatullah, born December 17, 1905, became Chief Justice of India, then the 6th Vice President of India, and twice served as Acting President during vacancies.",
+      "body": "No one else in independent India's history has held all three roles - the country's top judicial office and two of its top constitutional offices."
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "Why that's remarkable",
+      "headline": "He served as Chief Justice from 1968, then as Vice President from 1979 to 1984 - stepping in as Acting President in both 1969 and 1982, whenever the office stood empty.",
+      "body": "A legal career built on being trusted with the country's highest offices, again and again, across three different decades."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "A republic runs on people willing to step into its highest offices when called, without ever needing to campaign for them.",
+      "body": "Hidayatullah's career is a reminder that India's constitutional machinery has always depended on individuals who simply did the job when it was needed."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "Supreme Court of India - Judge profile, Mohammad Hidayatullah (b. Dec. 17, 1905)",
+      "url": "https://www.sci.gov.in/"
+    },
+    {
+      "text": "Wikipedia - Mohammad Hidayatullah (born 17 December 1905, Chief Justice of India, 6th Vice President, twice Acting President)",
+      "url": "https://en.wikipedia.org/wiki/Mohammad_Hidayatullah"
+    }
+  ]
+}

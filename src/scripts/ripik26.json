@@ -1,0 +1,47 @@
+{
+  "id": "ripik26",
+  "title": "His startup teaches factories to see. It just raised $14 million",
+  "pillar": "Personal Growth",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-12-17",
+  "sources": [
+    "Inc42 - Ripik.ai Raises $14 Mn To Bring AI Intelligence To Factory Floors",
+    "YourStory - Physical AI startup Ripik.ai raises $14M led by Gaja Capital"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "His startup teaches factories to see.",
+      "sub": "It just raised $14 million to teach them more."
+    },
+    {
+      "kind": "stat",
+      "text": "Ripik.ai, founded by Pinak Dattaray, raised a $14 million Series B led by Gaja Capital, with existing investors Accel and Force Ventures also participating.",
+      "stat": "$14M",
+      "statLabel": "Ripik.ai's Series B round led by Gaja Capital, per Inc42 and YourStory",
+      "narration": "Ripik dot A-I, founded by Pinak Dattaray, raised a fourteen million dollar series B led by Gaja Capital, with existing investors Accel and Force Ventures also participating."
+    },
+    {
+      "kind": "point",
+      "text": "Ripik.ai builds Vision AI for factory floors - computer vision systems that watch industrial processes the way a human inspector would, but constantly.",
+      "narration": "Ripik dot A-I builds Vision A-I for factory floors - computer vision systems that watch industrial processes the way a human inspector would, but constantly."
+    },
+    {
+      "kind": "point",
+      "text": "The new funding expands beyond vision into a full 'Asset Command Center' - spanning digital twins and robotics for manufacturing plants.",
+      "narration": "The new funding expands beyond vision into a full asset command center - spanning digital twins and robotics for manufacturing plants."
+    },
+    {
+      "kind": "closer",
+      "text": "Make in India needs more than factories.",
+      "sub": "It needs factories that can watch themselves work - and catch what a human eye would miss.",
+      "narration": "Make in India needs more than factories. It needs factories that can watch themselves work - and catch what a human eye would miss."
+    }
+  ],
+  "outroCta": "Follow for the next builder story",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next builder story.",
+  "caption": "His startup teaches factories to see. It just raised $14 million to teach them more.\n\nRipik.ai, founded by Pinak Dattaray, raised a $14M Series B led by Gaja Capital, with existing investors Accel and Force Ventures also participating. The startup builds Vision AI for factory floors - computer vision that watches industrial processes constantly - and is now expanding into a full 'Asset Command Center' spanning digital twins and robotics.\n\nMake in India needs more than factories. It needs factories that can watch themselves work.\n\nSources: Inc42, YourStory (November-December 2026)",
+  "hashtags": ["#Bharat100", "#StartupIndia", "#India2047", "#MakeInIndia"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}

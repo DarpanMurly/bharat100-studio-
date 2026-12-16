@@ -1,0 +1,47 @@
+{
+  "id": "exportsnov26",
+  "title": "India's exports grew double digits in November - despite steep US tariffs",
+  "pillar": "Sector Futures",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-12-17",
+  "sources": [
+    "News On AIR - India's total exports rise over 10% to $79.44 billion in November",
+    "The Hans India - India's total exports reach $79.48 billion in November with 10.22% growth"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "India's exports grew double digits in November.",
+      "sub": "Despite steep US tariffs on some of its goods."
+    },
+    {
+      "kind": "stat",
+      "text": "India's merchandise exports hit $42.08 billion in November 2026, up 11.2% year-on-year, per the Commerce Ministry.",
+      "stat": "$42.08B",
+      "statLabel": "India's merchandise exports, November 2026, up 11.2% YoY, per the Commerce Ministry via News On AIR and The Hans India",
+      "narration": "India's merchandise exports hit forty two point oh eight billion dollars in November twenty twenty-six, up eleven point two percent year on year, per the Commerce Ministry."
+    },
+    {
+      "kind": "point",
+      "text": "Including services, total exports reached $79.48 billion, up 10.22% year-on-year. Growth was led by petroleum products, electronic goods, rice, and meat, dairy and poultry.",
+      "narration": "Including services, total exports reached seventy nine point four eight billion dollars, up ten point two two percent year on year. Growth was led by petroleum products, electronic goods, rice, and meat, dairy and poultry."
+    },
+    {
+      "kind": "point",
+      "text": "For April to November this fiscal year, cumulative merchandise exports reached $350.85 billion, up 20.47% year-on-year - a seven-month trend, not a one-off.",
+      "narration": "For April to November this fiscal year, cumulative merchandise exports reached three hundred fifty point eight five billion dollars, up twenty point four seven percent year on year - a seven month trend, not a one off."
+    },
+    {
+      "kind": "closer",
+      "text": "Fifty percent tariffs on some exports were supposed to slow this down.",
+      "sub": "Instead, the growth kept compounding - a sign of how many other markets Indian exporters have already built.",
+      "narration": "Fifty percent tariffs on some exports were supposed to slow this down. Instead, the growth kept compounding - a sign of how many other markets Indian exporters have already built."
+    }
+  ],
+  "outroCta": "Follow for the next sector breakdown",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next sector breakdown.",
+  "caption": "India's exports grew double digits in November - despite steep US tariffs on some of its goods.\n\nIndia's merchandise exports hit $42.08 billion in November 2026, up 11.2% YoY, per the Commerce Ministry. Including services, total exports reached $79.48 billion, up 10.22% YoY, led by petroleum products, electronics, rice, and meat/dairy/poultry. Cumulative April-November exports reached $350.85 billion, up 20.47% YoY - a seven-month trend.\n\n50% tariffs on some exports were supposed to slow this down. Instead, the growth kept compounding.\n\nSources: Commerce Ministry via News On AIR, The Hans India (December 2026)",
+  "hashtags": ["#Bharat100", "#MakeInIndia", "#India2047", "#IndiaExports"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}

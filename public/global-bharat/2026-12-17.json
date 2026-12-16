@@ -1,0 +1,42 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "2026",
+      "headline": "He grew up in Mumbai. He now runs the biggest region at one of the world's largest consulting firms - for the second time."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "What happened",
+      "headline": "Accenture named Manish Sharma CEO of its Americas business on December 7, 2026, after the previous CEO's exit over an undisclosed workplace relationship.",
+      "body": "The Americas is Accenture's largest region by far - about 49% of total revenue, roughly $36.5 billion over the trailing twelve months."
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "His path there",
+      "headline": "Mumbai-born, educated at the University of Mumbai, Sharma started his career at A.F. Ferguson & Co. in India before building a long career at Accenture - including an earlier stint as Americas CEO.",
+      "body": "He's returning to run the same region he once led before, now at a moment the company needed someone it had already trusted with the job."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "An Indian executive trusted twice with the largest region of a Fortune 500 company is proof that Indian leadership talent isn't a one-time bet for global firms.",
+      "body": "Sharma's return to the role is the kind of vote of confidence that doesn't happen by accident."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "American Bazaar - Indian American Manish Sharma Returns as Accenture Americas CEO After John Walsh's Exit",
+      "url": "https://americanbazaaronline.com/2026/12/07/indian-american-manish-sharma-returns-as-accenture-americas-ceo-after-john-walshs-exit/"
+    },
+    {
+      "text": "Free Press Journal - Who Is Manish Sharma? Mumbai-Born Executive Returns As Accenture Americas CEO",
+      "url": "https://freepressjournal.in/tech/who-is-manish-sharma-mumbai-born-executive-returns-as-accenture-americas-ceo-after-john-walshs-exit"
+    }
+  ]
+}
