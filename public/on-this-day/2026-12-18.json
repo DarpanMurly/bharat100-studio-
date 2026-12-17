@@ -1,0 +1,46 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "2004",
+      "headline": "The man who captained India to its first-ever Test series win died on this day."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "What happened",
+      "headline": "Vijay Hazare, one of India's first great post-independence batsmen, died on December 18, 2004, in Vadodara, at age 89.",
+      "body": "He captained India to its first-ever Test series win, against England in 1951-52 - a milestone that came less than five years after independence."
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "Why his name still shows up every year",
+      "headline": "India's premier domestic one-day cricket tournament, the Vijay Hazare Trophy, is named after him and is still played annually today.",
+      "body": "A player's technique and leadership from the 1940s and 50s still shapes how young Indian cricketers are discovered, decades after he last played."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "A newly independent country needed proof it could win on its own terms, not just participate.",
+      "body": "Hazare's captaincy gave India that proof on a cricket field - the same instinct that now shows up in boardrooms, labs, and factories across the country."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "ESPNcricinfo - Vijay Hazare dies at 89 (death December 18, 2004, Vadodara, prolonged illness)",
+      "url": "https://www.espncricinfo.com/player/vijay-hazare-29290"
+    },
+    {
+      "text": "Wikipedia - Vijay Hazare (death December 18, 2004, age 89, captained India's first Test series win vs England 1951-52)",
+      "url": "https://en.wikipedia.org/wiki/Vijay_Hazare"
+    }
+  ]
+}

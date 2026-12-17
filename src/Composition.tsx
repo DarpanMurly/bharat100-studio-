@@ -98,6 +98,7 @@ import h2train26 from "./scripts/h2train26.json";
 import h2vessel26 from "./scripts/h2vessel26.json";
 import henfruit26 from "./scripts/henfruit26.json";
 import horticulture26 from "./scripts/horticulture26.json";
+import humanizetech26 from "./scripts/humanizetech26.json";
 import icgsajit26 from "./scripts/icgsajit26.json";
 import indoremetro26 from "./scripts/indoremetro26.json";
 import infraoct26 from "./scripts/infraoct26.json";
@@ -268,6 +269,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "h2vessel26": h2vessel26 as VideoScript,
   "henfruit26": henfruit26 as VideoScript,
   "horticulture26": horticulture26 as VideoScript,
+  "humanizetech26": humanizetech26 as VideoScript,
   "icgsajit26": icgsajit26 as VideoScript,
   "indoremetro26": indoremetro26 as VideoScript,
   "infraoct26": infraoct26 as VideoScript,

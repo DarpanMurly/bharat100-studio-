@@ -1,0 +1,47 @@
+{
+  "id": "humanizetech26",
+  "title": "Two Tech Mahindra executives quit to build their own AI company. It just raised Rs 25 crore",
+  "pillar": "Personal Growth",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-12-18",
+  "sources": [
+    "Inc42 - Ex-Tech Mahindra Execs' AI Venture humanizetech.ai Bags Rs 25 Cr",
+    "Entrackr - IAN Alpha Fund invests Rs 25 Cr in enterprise AI startup humanizetech.ai"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "Two Tech Mahindra executives quit to build their own AI company.",
+      "sub": "It just raised Rs 25 crore in its first funding round."
+    },
+    {
+      "kind": "stat",
+      "text": "humanizetech.ai, founded by Jagdish Mitra and Raja Roy, raised Rs 25 crore led by IAN Alpha Fund, with IAN Angel Fund also participating.",
+      "stat": "Rs 25 Cr",
+      "statLabel": "humanizetech.ai's first institutional funding round, led by IAN Alpha Fund, per Inc42 and Entrackr",
+      "narration": "Humanize tech dot A-I, founded by Jagdish Mitra and Raja Roy, raised rupees twenty five crore led by I-A-N Alpha Fund, with I-A-N Angel Fund also participating."
+    },
+    {
+      "kind": "point",
+      "text": "Mitra and Roy were both senior executives at Tech Mahindra before leaving to found the company in August 2024 - trading an established corporate ladder for a startup.",
+      "narration": "Mitra and Roy were both senior executives at Tech Mahindra before leaving to found the company in August twenty twenty-four - trading an established corporate ladder for a startup."
+    },
+    {
+      "kind": "point",
+      "text": "humanizetech.ai builds enterprise AI software, and plans to use the new funding to strengthen its AI capabilities and expand into international markets.",
+      "narration": "Humanize tech dot A-I builds enterprise A-I software, and plans to use the new funding to strengthen its A-I capabilities and expand into international markets."
+    },
+    {
+      "kind": "closer",
+      "text": "Plenty of executives complain about the systems they work inside.",
+      "sub": "Mitra and Roy just left to go build a different one.",
+      "narration": "Plenty of executives complain about the systems they work inside. Mitra and Roy just left to go build a different one."
+    }
+  ],
+  "outroCta": "Follow for the next builder story",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next builder story.",
+  "caption": "Two Tech Mahindra executives quit to build their own AI company. It just raised Rs 25 crore in its first funding round.\n\nhumanizetech.ai, founded by Jagdish Mitra and Raja Roy, raised Rs 25 crore led by IAN Alpha Fund, with IAN Angel Fund also participating. Both founders were senior Tech Mahindra executives before leaving to found the company in August 2024. humanizetech.ai builds enterprise AI software, and plans to use the funding to strengthen its AI capabilities and expand internationally.\n\nPlenty of executives complain about the systems they work inside. Mitra and Roy just left to go build a different one.\n\nSources: Inc42, Entrackr (December 2026)",
+  "hashtags": ["#Bharat100", "#StartupIndia", "#India2047", "#MakeInIndia"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}
