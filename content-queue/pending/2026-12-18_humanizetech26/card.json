@@ -20,7 +20,7 @@
   "videoPath": "bharat100-studio/content-queue/pending/2026-12-18_humanizetech26/video.mp4",
   "thumbnailFile": "thumbnail.jpg",
   "thumbnailFrame": 193,
-  "status": "pending",
+  "status": "scheduled",
   "platforms": [
     "Instagram",
     "YouTube",
@@ -29,5 +29,20 @@
     "Facebook",
     "Mastodon",
     "Bluesky"
-  ]
+  ],
+  "approvedAt": "2026-12-17T19:48:23.938Z",
+  "scheduledAt": "2026-12-18T13:30:00.000Z",
+  "bufferPostIds": {
+    "Instagram": "6b243c9014222dcac6276cd2",
+    "X": "6b243c9292cfc3eb97a53205",
+    "Threads": "6b243c9422e2ae60a1852326"
+  },
+  "thumbnailSetOk": true,
+  "youtubeVideoId": "1wbcHV8YkLk",
+  "youtubeUrl": "https://youtube.com/watch?v=1wbcHV8YkLk",
+  "youtubeScheduledAt": "2026-12-18T13:30:00.000Z",
+  "facebookPostId": "1671230691168633",
+  "facebookScheduledAt": "2026-12-18T13:30:00.000Z",
+  "mastodonStatusId": "303946",
+  "mastodonScheduledAt": "2026-12-18T13:30:00.000Z"
 }
