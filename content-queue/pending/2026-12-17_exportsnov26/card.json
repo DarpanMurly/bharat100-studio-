@@ -44,5 +44,6 @@
   "mastodonStatusId": "303625",
   "mastodonScheduledAt": "2026-12-17T13:30:00.000Z",
   "facebookPostId": "2277486916445176",
-  "facebookScheduledAt": "2026-12-17T13:30:00.000Z"
+  "facebookScheduledAt": "2026-12-17T13:30:00.000Z",
+  "facebookFirstCommentId": "2277486916445176_1723422982465021"
 }
