@@ -1,0 +1,46 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "1961",
+      "headline": "451 years of colonial rule in India ended on this day - not in 1947, but 14 years later."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "What happened",
+      "headline": "On December 19, 1961, Portuguese Governor-General Manuel Antonio Vassalo e Silva formally surrendered, ending 451 years of Portuguese colonial rule over Goa, Daman and Diu.",
+      "body": "Goa wasn't part of British India, so its independence didn't come with the rest of the country in 1947 - it took a separate operation, 14 years later, to bring it into the Indian Union."
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "Why it's still marked today",
+      "headline": "December 19 is observed every year as Goa Liberation Day - a state holiday marking the integration of Goa, Daman and Diu into India.",
+      "body": "It's a reminder that 'independence' wasn't a single date for every part of the country - some regions were still waiting, years after 1947, for their colonial chapter to close."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "A map isn't finished just because a flag goes up once.",
+      "body": "India's unification was a years-long process of bringing in territory by territory - and Goa's liberation is one more piece of how the country became whole."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "Incredible India (Government of India) - Liberation Day, Goa",
+      "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/liberation-day"
+    },
+    {
+      "text": "Deccan Herald - All you need to know about Goa Liberation Day",
+      "url": "https://www.deccanherald.com/india/all-you-need-to-know-about-goa-liberation-day-786923.html"
+    }
+  ]
+}

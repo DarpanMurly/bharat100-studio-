@@ -173,6 +173,7 @@ import skills2030 from "./scripts/skills2030.json";
 import slice26 from "./scripts/slice26.json";
 import soketai26 from "./scripts/soketai26.json";
 import solar164gw26 from "./scripts/solar164gw26.json";
+import solar180gw26 from "./scripts/solar180gw26.json";
 import solardef26 from "./scripts/solardef26.json";
 import solarmfg26 from "./scripts/solarmfg26.json";
 import spacetech26 from "./scripts/spacetech26.json";
@@ -344,6 +345,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "slice26": slice26 as VideoScript,
   "soketai26": soketai26 as VideoScript,
   "solar164gw26": solar164gw26 as VideoScript,
+  "solar180gw26": solar180gw26 as VideoScript,
   "solardef26": solardef26 as VideoScript,
   "solarmfg26": solarmfg26 as VideoScript,
   "spacetech26": spacetech26 as VideoScript,

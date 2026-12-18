@@ -1,0 +1,46 @@
+{
+  "id": "solar180gw26",
+  "title": "India's solar capacity just crossed 180 gigawatts",
+  "pillar": "Sector Futures",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-12-19",
+  "sources": [
+    "SolarQuarter - India's solar capacity crosses 180 GW in November 2026, adding around 44 GW during January-November",
+    "JMK Research - Monthly RE Update, November 2026"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "India's solar capacity just crossed 180 gigawatts.",
+      "sub": "Nearly 45 gigawatts added in eleven months alone."
+    },
+    {
+      "kind": "stat",
+      "text": "India's cumulative installed solar capacity crossed 180 gigawatts by the end of November 2026, per Ministry of New and Renewable Energy data.",
+      "stat": "180 GW",
+      "statLabel": "India's cumulative installed solar capacity, November 2026, per MNRE data via SolarQuarter and JMK Research",
+      "narration": "India's cumulative installed solar capacity crossed one hundred eighty gigawatts by the end of November twenty twenty-six, per Ministry of New and Renewable Energy data."
+    },
+    {
+      "kind": "point",
+      "text": "About 6 gigawatts were added in November alone. For the full January-to-November period, India added nearly 45 gigawatts - up almost 36% year-on-year.",
+      "narration": "About six gigawatts were added in November alone. For the full January to November period, India added nearly forty five gigawatts - up almost thirty six percent year on year."
+    },
+    {
+      "kind": "point",
+      "text": "Rooftop solar alone crossed 38.5 gigawatts for the year - a sign the growth isn't just from giant solar parks, but from rooftops across the country."
+    },
+    {
+      "kind": "closer",
+      "text": "A decade ago, India's solar capacity barely registered globally.",
+      "sub": "Now it's crossing new double-digit milestones every few months - and rooftops are doing more of the work than ever.",
+      "narration": "A decade ago, India's solar capacity barely registered globally. Now it's crossing new double digit milestones every few months - and rooftops are doing more of the work than ever."
+    }
+  ],
+  "outroCta": "Follow for the next sector breakdown",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next sector breakdown.",
+  "caption": "India's solar capacity just crossed 180 gigawatts. Nearly 45 gigawatts added in eleven months alone.\n\nIndia's cumulative installed solar capacity crossed 180 GW by the end of November 2026, per MNRE data. About 6 GW were added in November alone; for the full Jan-Nov period, India added nearly 45 GW, up almost 36% YoY. Rooftop solar alone crossed 38.5 GW for the year.\n\nA decade ago, India's solar capacity barely registered globally. Now it's crossing new milestones every few months.\n\nSources: MNRE via SolarQuarter, JMK Research (December 2026)",
+  "hashtags": ["#Bharat100", "#CleanEnergy", "#MakeInIndia", "#India2047"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}
