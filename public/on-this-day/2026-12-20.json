@@ -1,0 +1,46 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "2012",
+      "headline": "He won four Olympic hockey medals for India. He died on this day."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "What happened",
+      "headline": "Leslie Claudius, one of India's greatest hockey players, died on December 20, 2012, in Kolkata, at age 85.",
+      "body": "He won Olympic gold with India in 1948, 1952 and 1956, and silver in 1960, where he captained the side - four Olympic medals across four straight Games."
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "Why that record still stands out",
+      "headline": "He was the first Indian hockey player to compete in four Olympics and earn over 100 international caps, and one of only a handful of players in history to win four Olympic field hockey medals.",
+      "body": "India's hockey dominance in that era wasn't an accident - it was built by players who showed up, Games after Games, for over a decade."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "A nation's reputation on the world stage gets built one consistent performer at a time, not one lucky result.",
+      "body": "Claudius's four medals across four Olympics are a reminder that lasting excellence takes showing up again and again, not just once."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "Wikipedia - Leslie Claudius (death December 20, 2012, Kolkata, age 85; Olympic gold 1948/1952/1956, silver 1960)",
+      "url": "https://en.wikipedia.org/wiki/Leslie_Claudius"
+    },
+    {
+      "text": "Sportskeeda - Hockey legend Leslie Claudius passes away",
+      "url": "https://www.sportskeeda.com/"
+    }
+  ]
+}

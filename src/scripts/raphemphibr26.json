@@ -1,0 +1,47 @@
+{
+  "id": "raphemphibr26",
+  "title": "Three founders spent eight years quietly building drones. Their company just became India's first defence-tech unicorn",
+  "pillar": "Personal Growth",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-12-20",
+  "sources": [
+    "Inc42 - Raphe mPhibr Becomes India's First Defence Tech Unicorn At $2.25 Bn Valuation",
+    "Entrackr - Weekly funding roundup, Dec 7-12 2026"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "Three founders spent eight years quietly building drones.",
+      "sub": "Their company just became India's first defence-tech unicorn."
+    },
+    {
+      "kind": "stat",
+      "text": "Raphe mPhibr, founded by Vikash Mishra, Vivek Mishra and Nitin Katiyar in 2017, closed a Series C round at a valuation of roughly $2.25 billion.",
+      "stat": "$2.25B",
+      "statLabel": "Raphe mPhibr's valuation after its Series C round, making it India's first defence-tech unicorn, per Inc42",
+      "narration": "Raphe m-Phibr, founded by Vikash Mishra, Vivek Mishra and Nitin Katiyar in twenty seventeen, closed a series C round at a valuation of roughly two point two five billion dollars."
+    },
+    {
+      "kind": "point",
+      "text": "General Catalyst, which led the company's $100 million Series B in June 2025, continued backing it in this round - roughly two and a half times the valuation in about eighteen months.",
+      "narration": "General Catalyst, which led the company's one hundred million dollar series B in June twenty twenty-five, continued backing it in this round - roughly two and a half times the valuation in about eighteen months."
+    },
+    {
+      "kind": "point",
+      "text": "The company builds long-endurance surveillance drones, high-altitude logistics drones, maritime systems and drone-swarm technology - some of it deployed during Operation Sindoor.",
+      "narration": "The company builds long endurance surveillance drones, high altitude logistics drones, maritime systems and drone swarm technology - some of it deployed during Operation Sindoor."
+    },
+    {
+      "kind": "closer",
+      "text": "Most unicorns get built loudly, with headlines at every round.",
+      "sub": "This one spent eight years building quietly, in a sector where that's exactly the point.",
+      "narration": "Most unicorns get built loudly, with headlines at every round. This one spent eight years building quietly, in a sector where that's exactly the point."
+    }
+  ],
+  "outroCta": "Follow for the next builder story",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next builder story.",
+  "caption": "Three founders spent eight years quietly building drones. Their company just became India's first defence-tech unicorn.\n\nRaphe mPhibr, founded by Vikash Mishra, Vivek Mishra and Nitin Katiyar in 2017, closed a Series C round at a valuation of roughly $2.25 billion. General Catalyst, which led its $100M Series B in June 2025, continued backing it - about 2.5x the valuation in 18 months. The company builds long-endurance surveillance drones, logistics drones, maritime systems and drone-swarm tech, some deployed during Operation Sindoor.\n\nMost unicorns get built loudly. This one spent eight years building quietly - in a sector where that's exactly the point.\n\nSources: Inc42, Entrackr (December 2026)",
+  "hashtags": ["#Bharat100", "#StartupIndia", "#India2047", "#MakeInIndia", "#DefenceIndigenization"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}
