@@ -1,0 +1,47 @@
+{
+  "id": "prozo26",
+  "title": "A fulfillment-tech startup just raised Rs 330 crore to fix India's warehousing mess",
+  "pillar": "Personal Growth",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-12-21",
+  "sources": [
+    "YourStory, December 2026 - Prozo raises Rs 330 crore Series C led by L Catterton",
+    "Entrackr, December 2026 - Supply chain startup Prozo bags $35.7 Mn in Series C round"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "A startup that fixes India's messy warehouses just raised Rs 330 crore.",
+      "sub": "Its backers think supply chains are the next big bet.",
+      "narration": "A startup that fixes India's messy warehouses just raised three hundred thirty crore rupees. Its backers think supply chains are the next big bet."
+    },
+    {
+      "kind": "stat",
+      "text": "Prozo, a Gurugram-based supply chain and fulfillment-tech company, raised a Rs 330 crore (about $35.7 million) Series C led by L Catterton, with Oister Global also participating.",
+      "stat": "Rs 330 Cr",
+      "statLabel": "Prozo's Series C, led by L Catterton (Dec 2026)",
+      "narration": "Prozo, a Gurugram based supply chain and fulfillment tech company, raised a three hundred thirty crore rupee, about thirty five point seven million dollar, Series C led by L Catterton, with Oister Global also participating."
+    },
+    {
+      "kind": "point",
+      "text": "Prozo runs a network of warehouses and fulfillment centers that help e-commerce and D2C brands store, pack, and ship orders without building their own logistics from scratch.",
+      "narration": "Prozo runs a network of warehouses and fulfillment centers that help e-commerce and D2C brands store, pack, and ship orders without building their own logistics from scratch."
+    },
+    {
+      "kind": "point",
+      "text": "The company was founded by Ashvini Jakhar, and this new round will go toward expanding its warehouse network and technology as India's D2C and quick-commerce boom keeps straining supply chains."
+    },
+    {
+      "kind": "closer",
+      "text": "Every fast delivery you take for granted is a warehouse problem someone had to solve first.",
+      "sub": "Prozo's bet is that the boring middle of e-commerce - storage, packing, shipping - is where the next big Indian infrastructure company gets built.",
+      "narration": "Every fast delivery you take for granted is a warehouse problem someone had to solve first. Prozo's bet is that the boring middle of e-commerce - storage, packing, shipping - is where the next big Indian infrastructure company gets built."
+    }
+  ],
+  "outroCta": "Follow for the next builder story",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next builder story.",
+  "caption": "A startup that fixes India's messy warehouses just raised Rs 330 crore. Its backers think supply chains are the next big bet.\n\nProzo, a Gurugram-based supply chain and fulfillment-tech company, raised a Rs 330 crore (~$35.7M) Series C led by L Catterton, with Oister Global also participating. Prozo runs a network of warehouses and fulfillment centers that help e-commerce and D2C brands store, pack, and ship orders without building their own logistics from scratch. Founded by Ashvini Jakhar, the new round will fund warehouse network and tech expansion as India's D2C and quick-commerce boom keeps straining supply chains.\n\nEvery fast delivery you take for granted is a warehouse problem someone had to solve first.\n\nSources: YourStory, Entrackr (December 2026)",
+  "hashtags": ["#Bharat100", "#Startup", "#SupplyChain", "#India2047"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}

@@ -1,0 +1,46 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "1959",
+      "headline": "He top-scored in the final that won India its first World Cup."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "What happened",
+      "headline": "Krishnamachari Srikkanth, the swashbuckling opener who top-scored in the 1983 World Cup final, was born on December 21, 1959, in Madras.",
+      "body": "Srikkanth made 38 runs in India's chase in the 1983 final against the West Indies at Lord's - the top score of the innings - as India won the title that changed Indian cricket forever."
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "What came after",
+      "headline": "He went on to captain India in 1989 and later became chairman of the national selection committee.",
+      "body": "Srikkanth's aggressive, fearless batting at the top of the order was ahead of its time, and it shaped how Indian openers approached the game for years after he retired."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "1983 didn't just win India a trophy - it proved the country could compete with, and beat, the best in the world.",
+      "body": "That belief - that India doesn't have to just participate, it can win - is the same one now driving its ambitions in technology, manufacturing, and science."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "ESPNcricinfo - Kris Srikkanth player profile (born December 21, 1959, Madras; 38 runs in 1983 World Cup final; India captain 1989)",
+      "url": "https://www.espncricinfo.com/cricketers/krishnamachari-srikkanth-32144"
+    },
+    {
+      "text": "Wikipedia - Kris Srikkanth (birth date/place, 1983 World Cup final top score, later national selection committee chairman)",
+      "url": "https://en.wikipedia.org/wiki/Krishnamachari_Srikkanth"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "navic26",
+  "title": "India's own GPS just got its standalone power back",
+  "pillar": "Sector Futures",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-12-21",
+  "sources": [
+    "Business Standard, December 4, 2026 - ISRO's NVS-03 satellite restores NavIC's standalone positioning capability",
+    "Swarajya Mag - NavIC back to full strength as NVS-03 becomes operational"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "India's own satellite navigation system just got its full power back.",
+      "sub": "A new satellite just crossed the threshold that matters.",
+      "narration": "India's own satellite navigation system just got its full power back. A new satellite just crossed the threshold that matters."
+    },
+    {
+      "kind": "stat",
+      "text": "ISRO's NVS-03 satellite became operational on December 3, 2026, restoring NavIC to the four-satellite minimum required for standalone positioning, not just timing.",
+      "stat": "4 satellites",
+      "statLabel": "minimum needed for standalone positioning - NavIC just hit it again with NVS-03",
+      "narration": "ISRO's N-V-S-zero-three satellite became operational on December third, twenty twenty-six, restoring NavIC to the four satellite minimum required for standalone positioning, not just timing."
+    },
+    {
+      "kind": "point",
+      "text": "Before NVS-03, NavIC had dropped below that threshold and could only offer timing services - not full position fixes - after some of its older satellites aged out.",
+      "narration": "Before N-V-S-zero-three, NavIC had dropped below that threshold and could only offer timing services, not full position fixes, after some of its older satellites aged out."
+    },
+    {
+      "kind": "point",
+      "text": "NavIC is India's answer to GPS - built so the country isn't dependent on foreign satellite systems for navigation, especially for strategic and defense uses."
+    },
+    {
+      "kind": "closer",
+      "text": "A navigation system that works without asking anyone else's satellites for permission.",
+      "sub": "That's not a small technical detail - it's the difference between depending on the world and being able to find your own way.",
+      "narration": "A navigation system that works without asking anyone else's satellites for permission. That's not a small technical detail - it's the difference between depending on the world and being able to find your own way."
+    }
+  ],
+  "outroCta": "Follow for the next sector breakdown",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next sector breakdown.",
+  "caption": "India's own satellite navigation system just got its full power back. A new satellite just crossed the threshold that matters.\n\nISRO's NVS-03 satellite became operational on December 3, 2026, restoring NavIC to the four-satellite minimum required for standalone positioning, not just timing services. NavIC is India's answer to GPS, built so the country isn't dependent on foreign satellite systems for navigation, especially for strategic and defense uses.\n\nA navigation system that works without asking anyone else's satellites for permission.\n\nSources: Business Standard, Swarajya Mag (December 2026)",
+  "hashtags": ["#Bharat100", "#ISRO", "#NavIC", "#MakeInIndia", "#India2047"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}

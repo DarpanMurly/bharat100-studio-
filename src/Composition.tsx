@@ -132,6 +132,7 @@ import msftskill26 from "./scripts/msftskill26.json";
 import mumbaimetro26 from "./scripts/mumbaimetro26.json";
 import musunuru26 from "./scripts/musunuru26.json";
 import navi26 from "./scripts/navi26.json";
+import navic26 from "./scripts/navic26.json";
 import nfapunicorns26 from "./scripts/nfapunicorns26.json";
 import nidhipant26 from "./scripts/nidhipant26.json";
 import nori26 from "./scripts/nori26.json";
@@ -147,6 +148,7 @@ import pminov26 from "./scripts/pminov26.json";
 import pmioct26 from "./scripts/pmioct26.json";
 import pmrc26 from "./scripts/pmrc26.json";
 import portslogistics26 from "./scripts/portslogistics26.json";
+import prozo26 from "./scripts/prozo26.json";
 import punemetro26 from "./scripts/punemetro26.json";
 import punjabradiothon26 from "./scripts/punjabradiothon26.json";
 import pvnov26 from "./scripts/pvnov26.json";
@@ -305,6 +307,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "mumbaimetro26": mumbaimetro26 as VideoScript,
   "musunuru26": musunuru26 as VideoScript,
   "navi26": navi26 as VideoScript,
+  "navic26": navic26 as VideoScript,
   "nfapunicorns26": nfapunicorns26 as VideoScript,
   "nidhipant26": nidhipant26 as VideoScript,
   "nori26": nori26 as VideoScript,
@@ -320,6 +323,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "pmioct26": pmioct26 as VideoScript,
   "pmrc26": pmrc26 as VideoScript,
   "portslogistics26": portslogistics26 as VideoScript,
+  "prozo26": prozo26 as VideoScript,
   "punemetro26": punemetro26 as VideoScript,
   "punjabradiothon26": punjabradiothon26 as VideoScript,
   "pvnov26": pvnov26 as VideoScript,
