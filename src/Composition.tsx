@@ -114,6 +114,7 @@ import kalpanasaroj26 from "./scripts/kalpanasaroj26.json";
 import kandla100mmt26 from "./scripts/kandla100mmt26.json";
 import kavach26 from "./scripts/kavach26.json";
 import kaynessemicon26 from "./scripts/kaynessemicon26.json";
+import kello26 from "./scripts/kello26.json";
 import kewalramani26 from "./scripts/kewalramani26.json";
 import kochhar26 from "./scripts/kochhar26.json";
 import lakhpatimilestone26 from "./scripts/lakhpatimilestone26.json";
@@ -153,6 +154,7 @@ import punemetro26 from "./scripts/punemetro26.json";
 import punjabradiothon26 from "./scripts/punjabradiothon26.json";
 import pvnov26 from "./scripts/pvnov26.json";
 import railfreight26 from "./scripts/railfreight26.json";
+import railfreightnov26 from "./scripts/railfreightnov26.json";
 import rajasood26 from "./scripts/rajasood26.json";
 import ramanathan26 from "./scripts/ramanathan26.json";
 import raphemphibr26 from "./scripts/raphemphibr26.json";
@@ -289,6 +291,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "kandla100mmt26": kandla100mmt26 as VideoScript,
   "kavach26": kavach26 as VideoScript,
   "kaynessemicon26": kaynessemicon26 as VideoScript,
+  "kello26": kello26 as VideoScript,
   "kewalramani26": kewalramani26 as VideoScript,
   "kochhar26": kochhar26 as VideoScript,
   "lakhpatimilestone26": lakhpatimilestone26 as VideoScript,
@@ -328,6 +331,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "punjabradiothon26": punjabradiothon26 as VideoScript,
   "pvnov26": pvnov26 as VideoScript,
   "railfreight26": railfreight26 as VideoScript,
+  "railfreightnov26": railfreightnov26 as VideoScript,
   "rajasood26": rajasood26 as VideoScript,
   "ramanathan26": ramanathan26 as VideoScript,
   "raphemphibr26": raphemphibr26 as VideoScript,

@@ -1,0 +1,46 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "1887",
+      "headline": "He had almost no formal training. India now celebrates his birthday as National Mathematics Day."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "What happened",
+      "headline": "Srinivasa Ramanujan, the self-taught mathematician whose work reshaped number theory, was born on December 22, 1887, in Erode, in the Madras Presidency.",
+      "body": "With almost no formal training, Ramanujan produced thousands of original results in number theory, infinite series, and continued fractions - many of which mathematicians are still finding new uses for today."
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "Why December 22 matters every year",
+      "headline": "The Government of India declared December 22 National Mathematics Day in 2011, on his 125th birth anniversary.",
+      "body": "The announcement was made by then Prime Minister Manmohan Singh at the University of Madras - formally tying the date to a push for mathematics education across the country."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "A country that produced Ramanujan with almost no resources is now trying to make sure the next one doesn't go unnoticed.",
+      "body": "Celebrating his birthday as a national day isn't nostalgia - it's a bet that India's next mathematical genius is already out there, and deserves to be found faster than he was."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "MacTutor History of Mathematics Archive, University of St Andrews - Srinivasa Ramanujan (born December 22, 1887, Erode)",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Ramanujan/"
+    },
+    {
+      "text": "Biography.com - Srinivasa Ramanujan (birth date and birthplace, National Mathematics Day)",
+      "url": "https://www.biography.com/scientists/srinivasa-ramanujan"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "kello26",
+  "title": "Airbnb's first female engineer just built an AI that searches 850 million resumes in plain English",
+  "pillar": "Personal Growth",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-12-22",
+  "sources": [
+    "Entrackr, December 2026 - Peak XV leads $3.71 Mn seed round in AI recruiting startup Kello",
+    "Inc42, December 2026 - Kello Nets $3.7 Mn To Build An AI-Powered Recruitment Platform"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "An AI recruiting startup just raised $3.71 million.",
+      "sub": "One of its founders was Airbnb's first female engineer.",
+      "narration": "An AI recruiting startup just raised three point seven one million dollars. One of its founders was Airbnb's first female engineer."
+    },
+    {
+      "kind": "stat",
+      "text": "Kello, a Bengaluru-based AI recruiting search engine, raised a $3.71 million seed round led by Peak XV Partners, with Kunal Shah and Day Zero Ventures also participating.",
+      "stat": "$3.71 Million",
+      "statLabel": "Kello's seed round, led by Peak XV Partners (Dec 2026)",
+      "narration": "Kello, a Bengaluru based AI recruiting search engine, raised a three point seven one million dollar seed round led by Peak X-V Partners, with Kunal Shah and Day Zero Ventures also participating."
+    },
+    {
+      "kind": "point",
+      "text": "Kello lets recruiters search over 850 million professional profiles using plain-language queries instead of keyword filters - no more guessing the exact job title someone used five years ago.",
+      "narration": "Kello lets recruiters search over eight hundred fifty million professional profiles using plain language queries instead of keyword filters - no more guessing the exact job title someone used five years ago."
+    },
+    {
+      "kind": "point",
+      "text": "It was founded by Mona Gandhi, Airbnb's first female engineer, and Subramanya Jingade, co-founder of AmbitionBox - and emerged from stealth with this round."
+    },
+    {
+      "kind": "closer",
+      "text": "Recruiting has run on keyword guesswork for two decades.",
+      "sub": "Kello's bet is that searching for talent should work the way you'd actually describe a person, not the way a database wants you to.",
+      "narration": "Recruiting has run on keyword guesswork for two decades. Kello's bet is that searching for talent should work the way you'd actually describe a person, not the way a database wants you to."
+    }
+  ],
+  "outroCta": "Follow for the next builder story",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next builder story.",
+  "caption": "An AI recruiting startup just raised $3.71 million. One of its founders was Airbnb's first female engineer.\n\nKello, a Bengaluru-based AI recruiting search engine, raised a $3.71 million seed round led by Peak XV Partners, with Kunal Shah and Day Zero Ventures also participating. Kello lets recruiters search over 850 million professional profiles using plain-language queries instead of keyword filters. Founded by Mona Gandhi (Airbnb's first female engineer) and Subramanya Jingade (AmbitionBox co-founder), Kello emerged from stealth with this round.\n\nRecruiting has run on keyword guesswork for two decades. Kello's bet is that searching for talent should work the way you'd actually describe a person.\n\nSources: Entrackr, Inc42 (December 2026)",
+  "hashtags": ["#Bharat100", "#Startup", "#AI", "#India2047"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}

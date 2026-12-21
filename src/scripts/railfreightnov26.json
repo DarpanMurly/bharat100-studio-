@@ -1,0 +1,47 @@
+{
+  "id": "railfreightnov26",
+  "title": "Indian Railways just crossed 1,119 million tonnes of freight this year, with four months still to go",
+  "pillar": "Sector Futures",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-12-22",
+  "sources": [
+    "News On Air (newsonair.gov.in), December 2026 - Indian Railways Freight Loading Grows 4% in November, citing Ministry of Railways data",
+    "Maritime Gateway, December 2026 - Indian Railways loads 140.63 million tonnes in November as steel inputs lead growth"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "Indian Railways just moved 140 million tonnes of freight in a single month.",
+      "sub": "And the full-year number is already past 1,100 million tonnes - with four months still to go.",
+      "narration": "Indian Railways just moved one hundred forty million tonnes of freight in a single month. And the full year number is already past one thousand one hundred million tonnes, with four months still to go."
+    },
+    {
+      "kind": "stat",
+      "text": "Indian Railways loaded 140.63 million tonnes of freight in November 2026, up 3.63% from 135.70 million tonnes in November 2025, per the Ministry of Railways.",
+      "stat": "140.63 MT",
+      "statLabel": "freight loaded by Indian Railways in November 2026, up 3.63% YoY",
+      "narration": "Indian Railways loaded one hundred forty point six three million tonnes of freight in November twenty twenty-six, up three point six three percent from one hundred thirty-five point seven million tonnes in November twenty twenty-five."
+    },
+    {
+      "kind": "point",
+      "text": "Cumulative freight loading for April through November 2026 reached 1,119.41 million tonnes, up 4.54% over the same period last year - industrial raw materials, domestic coal and containerised cargo led the growth.",
+      "narration": "Cumulative freight loading for April through November twenty twenty-six reached one thousand one hundred nineteen point four one million tonnes, up four point five four percent over the same period last year - industrial raw materials, domestic coal and containerised cargo led the growth."
+    },
+    {
+      "kind": "point",
+      "text": "Daily coal rake supply to power plants averaged 544.8 rakes, up 9.9% year-on-year, while steel, iron ore and fertiliser movement also boosted November's loading."
+    },
+    {
+      "kind": "closer",
+      "text": "A railway network moving more cargo every single month isn't a headline - it's the floor everything else gets built on.",
+      "sub": "Factories, power plants and ports only run as fast as the freight that reaches them.",
+      "narration": "A railway network moving more cargo every single month isn't a headline - it's the floor everything else gets built on. Factories, power plants and ports only run as fast as the freight that reaches them."
+    }
+  ],
+  "outroCta": "Follow for the next sector breakdown",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next sector breakdown.",
+  "caption": "Indian Railways just moved 140 million tonnes of freight in a single month. And the full-year number is already past 1,100 million tonnes, with four months still to go.\n\nIndian Railways loaded 140.63 million tonnes of freight in November 2026, up 3.63% year-on-year. Cumulative April-November loading reached 1,119.41 million tonnes, up 4.54%, led by industrial raw materials, domestic coal and containerised cargo. Daily coal rake supply to power plants averaged 544.8 rakes, up 9.9%, while steel, iron ore and fertiliser movement also boosted November's numbers.\n\nA railway network moving more cargo every month isn't a headline - it's the floor everything else gets built on.\n\nSources: News On Air, Maritime Gateway, citing Ministry of Railways data (December 2026)",
+  "hashtags": ["#Bharat100", "#MakeInIndia", "#India2047", "#Railways"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}
