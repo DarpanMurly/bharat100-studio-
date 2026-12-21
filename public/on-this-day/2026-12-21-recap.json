@@ -1,0 +1,86 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "Weekly Recap",
+      "headline": "This week in India's growth story."
+    },
+    {
+      "kind": "recap-list",
+      "eyebrow": "Monday, Dec 14",
+      "headline": "2 stories.",
+      "listItems": [
+        "Employees everywhere are now building their own AI apps without IT's permission. A 3-month-old Bengaluru startup just raised $3.5 million to make that safe instead of banning it.",
+        "A sickly kid in Karnataka who almost died of tuberculosis ended up teaching the whole world how to breathe."
+      ]
+    },
+    {
+      "kind": "recap-list",
+      "eyebrow": "Tuesday, Dec 15",
+      "headline": "3 stories.",
+      "listItems": [
+        "He left OpenAI at 22 to start a company. Palo Alto Networks just bought it for $4.5 billion.",
+        "Sachin Bansal's fintech just raised $100 million - for the second time this year. A fresh institutional investor just joined its board.",
+        "The man who stitched 560 princely states into one country died on this day."
+      ]
+    },
+    {
+      "kind": "recap-list",
+      "eyebrow": "Wednesday, Dec 16",
+      "headline": "2 stories.",
+      "listItems": [
+        "India's first grand luxury hotel opened on this day - built by an Indian, for Indians.",
+        "He turned a BNPL startup into India's first fintech-to-bank conversion. It just raised $100 million to expand."
+      ]
+    },
+    {
+      "kind": "recap-list",
+      "eyebrow": "Thursday, Dec 17",
+      "headline": "4 stories.",
+      "listItems": [
+        "India's exports grew double digits in November - despite steep US tariffs on some of its goods.",
+        "He grew up in Mumbai. He now runs the biggest region at one of the world's largest consulting firms - for the second time.",
+        "He's the only person in India's history to hold three of its highest constitutional offices.",
+        "His startup teaches factories to see. It just raised $14 million to teach them more."
+      ]
+    },
+    {
+      "kind": "recap-list",
+      "eyebrow": "Friday, Dec 18",
+      "headline": "2 stories.",
+      "listItems": [
+        "Two Tech Mahindra executives quit to build their own AI company. It just raised Rs 25 crore in its first funding round.",
+        "The man who captained India to its first-ever Test series win died on this day."
+      ]
+    },
+    {
+      "kind": "recap-list",
+      "eyebrow": "Saturday, Dec 19",
+      "headline": "2 stories.",
+      "listItems": [
+        "451 years of colonial rule in India ended on this day - not in 1947, but 14 years later.",
+        "India's solar capacity just crossed 180 gigawatts. Nearly 45 gigawatts added in eleven months alone."
+      ]
+    },
+    {
+      "kind": "recap-list",
+      "eyebrow": "Sunday, Dec 20",
+      "headline": "2 stories.",
+      "listItems": [
+        "He won four Olympic hockey medals for India. He died on this day.",
+        "Three founders spent eight years quietly building drones. Their company just became India's first defence-tech unicorn."
+      ]
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "Every week adds another piece.",
+      "body": "None of these stories are the whole picture on their own - the picture is what they add up to, one week at a time, for the next 20 years."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for next week's stories."
+    }
+  ]
+}
