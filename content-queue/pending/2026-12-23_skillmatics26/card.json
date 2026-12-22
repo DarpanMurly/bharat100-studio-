@@ -19,7 +19,7 @@
   "videoPath": "bharat100-studio/content-queue/pending/2026-12-23_skillmatics26/video.mp4",
   "thumbnailFile": "thumbnail.jpg",
   "thumbnailFrame": 323,
-  "status": "pending",
+  "status": "scheduled",
   "platforms": [
     "Instagram",
     "YouTube",
@@ -28,5 +28,20 @@
     "Facebook",
     "Mastodon",
     "Bluesky"
-  ]
+  ],
+  "approvedAt": "2026-12-22T16:22:00.280Z",
+  "scheduledAt": "2026-12-23T13:30:00.000Z",
+  "bufferPostIds": {
+    "Instagram": "6b2aa3b00b256ed3ab5bffbc",
+    "X": "6b2aa3b2c2400027f5e602d7",
+    "Threads": "6b2aa3b4c2400027f5e602e0"
+  },
+  "thumbnailSetOk": true,
+  "youtubeVideoId": "KgZEbYtyHDk",
+  "youtubeUrl": "https://youtube.com/watch?v=KgZEbYtyHDk",
+  "youtubeScheduledAt": "2026-12-23T13:30:00.000Z",
+  "facebookPostId": "1487293986843400",
+  "facebookScheduledAt": "2026-12-23T13:30:00.000Z",
+  "mastodonStatusId": "307264",
+  "mastodonScheduledAt": "2026-12-23T13:30:00.000Z"
 }
