@@ -174,6 +174,7 @@ import semiconductors from "./scripts/semiconductors.json";
 import servicespmioct26 from "./scripts/servicespmioct26.json";
 import shikharsingh26 from "./scripts/shikharsingh26.json";
 import shivangi26 from "./scripts/shivangi26.json";
+import skillmatics26 from "./scripts/skillmatics26.json";
 import skills2030 from "./scripts/skills2030.json";
 import slice26 from "./scripts/slice26.json";
 import soketai26 from "./scripts/soketai26.json";
@@ -191,6 +192,7 @@ import thakorpatel26 from "./scripts/thakorpatel26.json";
 import trackk26 from "./scripts/trackk26.json";
 import upi31lakhcr26 from "./scripts/upi31lakhcr26.json";
 import upi800m26 from "./scripts/upi800m26.json";
+import upinov26 from "./scripts/upinov26.json";
 import vijaygupta26 from "./scripts/vijaygupta26.json";
 import vizhinjam26 from "./scripts/vizhinjam26.json";
 import vosap26 from "./scripts/vosap26.json";
@@ -351,6 +353,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "servicespmioct26": servicespmioct26 as VideoScript,
   "shikharsingh26": shikharsingh26 as VideoScript,
   "shivangi26": shivangi26 as VideoScript,
+  "skillmatics26": skillmatics26 as VideoScript,
   "skills2030": skills2030 as VideoScript,
   "slice26": slice26 as VideoScript,
   "soketai26": soketai26 as VideoScript,
@@ -368,6 +371,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "trackk26": trackk26 as VideoScript,
   "upi31lakhcr26": upi31lakhcr26 as VideoScript,
   "upi800m26": upi800m26 as VideoScript,
+  "upinov26": upinov26 as VideoScript,
   "vijaygupta26": vijaygupta26 as VideoScript,
   "vizhinjam26": vizhinjam26 as VideoScript,
   "vosap26": vosap26 as VideoScript,

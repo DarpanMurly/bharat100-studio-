@@ -1,0 +1,46 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "1902",
+      "headline": "He freed peasants from moneylender debt before India was even independent. The country marks his birthday as Farmers' Day."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "What happened",
+      "headline": "Chaudhary Charan Singh, India's 5th Prime Minister, was born on December 23, 1902, in Noorpur village, Meerut district, Uttar Pradesh.",
+      "body": "He served as Prime Minister from July 1979 to January 1980 and twice as Chief Minister of Uttar Pradesh. India has observed December 23 as Kisan Diwas - National Farmers' Day - in his honor since 2001."
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "Why farmers remember him",
+      "headline": "As early as 1939, he drafted the Debt Redemption Bill that freed peasants from crushing moneylender debt - years before independence.",
+      "body": "He went on to push through the UP Zamindari Abolition and Land Reforms Act and the Consolidation of Holdings Act, and later advocated for Minimum Support Price for crops - policies that still shape how Indian agriculture works today."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "A Viksit Bharat still needs farmers who can plan a season without fearing a moneylender or a bad harvest.",
+      "body": "Singh's life's work was making the rural economy answerable to the people working it - the same question India is still solving on the way to 2047."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "Drishti IAS - Birth Anniversary of Chaudhary Charan Singh and National Farmers' Day",
+      "url": "https://www.drishtiias.com/"
+    },
+    {
+      "text": "The Quint - National Farmers' Day: Theme, History and Significance",
+      "url": "https://www.thequint.com/"
+    }
+  ]
+}

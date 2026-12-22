@@ -1,0 +1,47 @@
+{
+  "id": "skillmatics26",
+  "title": "A toys and games brand just raised Rs 600 crore - and its revenue grew 34% last year alone",
+  "pillar": "Personal Growth",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-12-23",
+  "sources": [
+    "YourStory, December 2026 - Toys and games brand Skillmatics raises Rs 600 Cr in funding round led by Premji Invest",
+    "Inc42, December 2026 - Toy Maker Skillmatics Raises Rs 600 Cr From Premji Invest, Sofina"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "A toys and games brand just raised Rs 600 crore.",
+      "sub": "Its revenue grew 34% last year alone.",
+      "narration": "A toys and games brand just raised six hundred crore rupees. Its revenue grew thirty-four percent last year alone."
+    },
+    {
+      "kind": "stat",
+      "text": "Skillmatics, a Mumbai-based toys, games and learning products brand, raised Rs 600 crore (about $65 million) led by Premji Invest, with existing investors Asiana Fund and Sofina also participating.",
+      "stat": "Rs 600 Cr",
+      "statLabel": "Skillmatics' funding round, led by Premji Invest (Dec 2026)",
+      "narration": "Skillmatics, a Mumbai based toys, games and learning products brand, raised six hundred crore rupees, about sixty-five million dollars, led by Premji Invest, with existing investors Asiana Fund and Sofina also participating."
+    },
+    {
+      "kind": "point",
+      "text": "Skillmatics' revenue grew 34.5% to Rs 659 crore in FY26 - the company plans to use the fresh capital for expansion in the US, India and UK.",
+      "narration": "Skillmatics's revenue grew thirty-four point five percent to six hundred fifty-nine crore rupees in F-Y twenty-six - the company plans to use the fresh capital for expansion in the US, India and UK."
+    },
+    {
+      "kind": "point",
+      "text": "The company started with an $1.8 million seed round in 2019, then raised a $6 million Series A led by Sequoia India in 2021 and a $16 million Series B led by Sofina in 2022 - this round mixes fresh capital with a partial exit for early investors."
+    },
+    {
+      "kind": "closer",
+      "text": "A learning-through-play company just proved that growing up doesn't mean growing out of the market.",
+      "sub": "Skillmatics scaled a toy box into a Rs 659 crore business without losing sight of why kids - and their parents - keep coming back.",
+      "narration": "A learning through play company just proved that growing up doesn't mean growing out of the market. Skillmatics scaled a toy box into a six hundred fifty-nine crore rupee business without losing sight of why kids, and their parents, keep coming back."
+    }
+  ],
+  "outroCta": "Follow for the next builder story",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next builder story.",
+  "caption": "A toys and games brand just raised Rs 600 crore. Its revenue grew 34% last year alone.\n\nSkillmatics, a Mumbai-based toys, games and learning products brand, raised Rs 600 crore (~$65M) led by Premji Invest, with existing investors Asiana Fund and Sofina also participating. Revenue grew 34.5% to Rs 659 crore in FY26, and the company plans to use the capital for expansion in the US, India and UK. Skillmatics started with a $1.8M seed in 2019, then a $6M Series A (2021) and $16M Series B (2022) - this round mixes fresh capital with a partial exit for early investors.\n\nA learning-through-play company just proved that growing up doesn't mean growing out of the market.\n\nSources: YourStory, Inc42 (December 2026)",
+  "hashtags": ["#Bharat100", "#Startup", "#India2047"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}

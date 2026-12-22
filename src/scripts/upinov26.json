@@ -1,0 +1,47 @@
+{
+  "id": "upinov26",
+  "title": "India's UPI just hit a record 824 million transactions in a single day",
+  "pillar": "Sector Futures",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-12-23",
+  "sources": [
+    "Inc42, December 2026 - UPI Transactions Fall 2.9% MoM To 24.72 Bn In November, citing NPCI data",
+    "Free Press Journal, December 2026 - UPI Hits Record 824 Million Daily Transactions In November"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "India's UPI just processed 9,500 payments every second, on average.",
+      "sub": "That works out to a record 824 million transactions in a single day.",
+      "narration": "India's U-P-I just processed nine thousand five hundred payments every second, on average. That works out to a record eight hundred twenty-four million transactions in a single day."
+    },
+    {
+      "kind": "stat",
+      "text": "UPI processed 24.72 billion transactions worth Rs 31.13 lakh crore in November 2026 - up 21% in volume and 18% in value year-on-year, with a record daily average of 824 million transactions.",
+      "stat": "824M/day",
+      "statLabel": "record daily average UPI transactions, November 2026, per Inc42 and Free Press Journal citing NPCI data",
+      "narration": "U-P-I processed twenty-four point seven two billion transactions worth thirty-one point one three lakh crore rupees in November twenty twenty-six - up twenty-one percent in volume and eighteen percent in value year on year, with a record daily average of eight hundred twenty-four million transactions."
+    },
+    {
+      "kind": "point",
+      "text": "The monthly total actually dipped slightly from October's 25.47 billion - but that's just November having one less day than October, not a slowdown.",
+      "narration": "The monthly total actually dipped slightly from October's twenty-five point four seven billion - but that's just November having one less day than October, not a slowdown."
+    },
+    {
+      "kind": "point",
+      "text": "PhonePe led with 11.1 billion transactions, followed by Google Pay at 7.76 billion and Paytm at 1.94 billion - three apps now routing the bulk of India's daily payments."
+    },
+    {
+      "kind": "closer",
+      "text": "9,500 payments a second, every second, all day long.",
+      "sub": "A cash economy didn't get replaced overnight - it got replaced one record month at a time.",
+      "narration": "Nine thousand five hundred payments a second, every second, all day long. A cash economy didn't get replaced overnight - it got replaced one record month at a time."
+    }
+  ],
+  "outroCta": "Follow for the next sector breakdown",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next sector breakdown.",
+  "caption": "India's UPI just processed 9,500 payments every second, on average. That works out to a record 824 million transactions in a single day.\n\nUPI processed 24.72 billion transactions worth Rs 31.13 lakh crore in November 2026, up 21% in volume and 18% in value year-on-year, with a record daily average of 824 million transactions. The monthly total dipped slightly from October's 25.47 billion, but that's just a day-count effect, not a slowdown. PhonePe led with 11.1 billion transactions, followed by Google Pay (7.76 billion) and Paytm (1.94 billion).\n\n9,500 payments a second, every second, all day long.\n\nSources: Inc42, Free Press Journal, citing NPCI data (December 2026)",
+  "hashtags": ["#Bharat100", "#DigitalIndia", "#India2047", "#UPI"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}
