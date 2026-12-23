@@ -19,7 +19,7 @@
   "videoPath": "bharat100-studio/content-queue/pending/2026-12-24_countrydelight26/video.mp4",
   "thumbnailFile": "thumbnail.jpg",
   "thumbnailFrame": 381,
-  "status": "pending",
+  "status": "scheduled",
   "platforms": [
     "Instagram",
     "YouTube",
@@ -28,5 +28,20 @@
     "Facebook",
     "Mastodon",
     "Bluesky"
-  ]
+  ],
+  "approvedAt": "2026-12-23T18:03:38.772Z",
+  "scheduledAt": "2026-12-24T13:30:00.000Z",
+  "bufferPostIds": {
+    "Instagram": "6b2c0d0166616fbece8deb7e",
+    "X": "6b2c0d030f88d7acd628ef2f",
+    "Threads": "6b2c0d054b424460a1dd6a66"
+  },
+  "thumbnailSetOk": true,
+  "youtubeVideoId": "6D304H_vMIs",
+  "youtubeUrl": "https://youtube.com/watch?v=6D304H_vMIs",
+  "youtubeScheduledAt": "2026-12-24T13:30:00.000Z",
+  "facebookPostId": "2010343819943638",
+  "facebookScheduledAt": "2026-12-24T13:30:00.000Z",
+  "mastodonStatusId": "307760",
+  "mastodonScheduledAt": "2026-12-24T13:30:00.000Z"
 }
