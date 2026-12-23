@@ -1,0 +1,47 @@
+{
+  "id": "countrydelight26",
+  "title": "A milk delivery startup just got its fourth check from the same investor - $125 million and counting",
+  "pillar": "Personal Growth",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-12-24",
+  "sources": [
+    "YourStory, December 2026 - Country Delight raises $25M from existing investor Temasek",
+    "Inc42, December 2026 - Country Delight Bags $25 Mn From Temasek To Scale High-Protein Dairy Business"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "A milk delivery startup just got its fourth check from the same investor.",
+      "sub": "That investor has now put in $125 million total.",
+      "narration": "A milk delivery startup just got its fourth check from the same investor. That investor has now put in one hundred twenty-five million dollars total."
+    },
+    {
+      "kind": "stat",
+      "text": "Country Delight, a Gurugram-based D2C dairy and grocery startup, raised $25 million (about Rs 230 crore) in a convertible round from existing investor Temasek, bringing Temasek's cumulative stake to $125 million.",
+      "stat": "$25 Million",
+      "statLabel": "Country Delight's latest round, from existing investor Temasek",
+      "narration": "Country Delight, a Gurugram based D2C dairy and grocery startup, raised twenty-five million dollars, about two hundred thirty crore rupees, in a convertible round from existing investor Temasek, bringing Temasek's cumulative stake to one hundred twenty-five million dollars."
+    },
+    {
+      "kind": "point",
+      "text": "The fresh capital will go toward expanding beyond milk into high-protein dairy products and scaling up the company's processing and supply chain capacity.",
+      "narration": "The fresh capital will go toward expanding beyond milk into high protein dairy products and scaling up the company's processing and supply chain capacity."
+    },
+    {
+      "kind": "point",
+      "text": "Temasek, Singapore's sovereign wealth fund, has now backed Country Delight across multiple rounds since 2022 - a sovereign investor returning again and again is a different kind of vote of confidence than a new logo chasing a hot sector."
+    },
+    {
+      "kind": "closer",
+      "text": "Everyone chases the investor who's never written a check before.",
+      "sub": "Country Delight's bet paid off by making the same investor want to write a fourth one.",
+      "narration": "Everyone chases the investor who's never written a check before. Country Delight's bet paid off by making the same investor want to write a fourth one."
+    }
+  ],
+  "outroCta": "Follow for the next builder story",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next builder story.",
+  "caption": "A milk delivery startup just got its fourth check from the same investor. That investor has now put in $125 million total.\n\nCountry Delight, a Gurugram-based D2C dairy and grocery startup, raised $25 million (~Rs 230 crore) in a convertible round from existing investor Temasek, bringing Temasek's cumulative stake to $125 million. The capital will fund expansion into high-protein dairy products and scale up processing and supply chain capacity. Temasek has now backed Country Delight across multiple rounds since 2022.\n\nEveryone chases the investor who's never written a check before. Country Delight made the same investor want to write a fourth one.\n\nSources: YourStory, Inc42 (December 2026)",
+  "hashtags": ["#Bharat100", "#Startup", "#India2047"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}

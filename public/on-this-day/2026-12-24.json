@@ -1,0 +1,46 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "2002",
+      "headline": "India's first modern metro took its first run on this day - six stations, one Prime Minister on board."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "What happened",
+      "headline": "Prime Minister Atal Bihari Vajpayee flagged off the Delhi Metro's inaugural run on the Shahdara-Tis Hazari corridor on December 24, 2002.",
+      "body": "Vajpayee rode the train from Kashmere Gate to Seelampur before flagging it onward toward Shahdara. Regular passenger service began the very next day, making Delhi the first Indian city with a modern metro rail system."
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "What it started",
+      "headline": "That first six-station stretch has grown into one of the largest metro networks in the world.",
+      "body": "What began as a single corridor in northeast Delhi is now a network spanning hundreds of kilometres across the capital region - the template every other Indian city's metro project has followed since."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "A Viksit Bharat moves on rails as much as it moves on ambition.",
+      "body": "Delhi Metro proved Indian cities could build and run world-class mass transit - a lesson a dozen other cities have since put to work."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "Press Information Bureau (Government of India) - PM flags off Delhi Metro's inaugural run, December 24, 2002",
+      "url": "https://archive.pib.gov.in/release02/lyr2002/rdec2002/24122002/r241220027.html"
+    },
+    {
+      "text": "The Tribune - Delhi Metro's first run, Shahdara-Tis Hazari corridor",
+      "url": "https://www.tribuneindia.com/2002/20021225/main3.htm"
+    }
+  ]
+}

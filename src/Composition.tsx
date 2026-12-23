@@ -49,6 +49,7 @@ import chivukula26 from "./scripts/chivukula26.json";
 import coalrecord26 from "./scripts/coalrecord26.json";
 import coffeeexports26 from "./scripts/coffeeexports26.json";
 import connectheal26 from "./scripts/connectheal26.json";
+import countrydelight26 from "./scripts/countrydelight26.json";
 import criticalminerals26 from "./scripts/criticalminerals26.json";
 import cynlr26 from "./scripts/cynlr26.json";
 import defence26 from "./scripts/defence26.json";
@@ -185,6 +186,7 @@ import solarmfg26 from "./scripts/solarmfg26.json";
 import spacetech26 from "./scripts/spacetech26.json";
 import steelnov26 from "./scripts/steelnov26.json";
 import steeloutput26 from "./scripts/steeloutput26.json";
+import storagevgf26 from "./scripts/storagevgf26.json";
 import suri26 from "./scripts/suri26.json";
 import tandon26 from "./scripts/tandon26.json";
 import tehripsp26 from "./scripts/tehripsp26.json";
@@ -228,6 +230,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "coalrecord26": coalrecord26 as VideoScript,
   "coffeeexports26": coffeeexports26 as VideoScript,
   "connectheal26": connectheal26 as VideoScript,
+  "countrydelight26": countrydelight26 as VideoScript,
   "criticalminerals26": criticalminerals26 as VideoScript,
   "cynlr26": cynlr26 as VideoScript,
   "defence26": defence26 as VideoScript,
@@ -364,6 +367,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "spacetech26": spacetech26 as VideoScript,
   "steelnov26": steelnov26 as VideoScript,
   "steeloutput26": steeloutput26 as VideoScript,
+  "storagevgf26": storagevgf26 as VideoScript,
   "suri26": suri26 as VideoScript,
   "tandon26": tandon26 as VideoScript,
   "tehripsp26": tehripsp26 as VideoScript,

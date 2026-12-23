@@ -1,0 +1,47 @@
+{
+  "id": "storagevgf26",
+  "title": "India just approved Rs 14,500 crore to build the batteries its solar and wind power actually need",
+  "pillar": "Sector Futures",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-12-24",
+  "sources": [
+    "Mercom India, November 2026 - Cabinet Approves Rs 14,500 Crore Viability Gap Funding for 92 GWh Energy Storage",
+    "PSU Watch, November 2026 - Cabinet approves Rs 14,500 cr viability gap funding for 92 GWh grid-scale energy storage"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "India just approved Rs 14,500 crore for something most solar panels don't have: a way to store power after sunset.",
+      "sub": "Enough storage capacity to back up 92 gigawatt-hours of electricity.",
+      "narration": "India just approved fourteen thousand five hundred crore rupees for something most solar panels don't have: a way to store power after sunset. Enough storage capacity to back up ninety-two gigawatt hours of electricity."
+    },
+    {
+      "kind": "stat",
+      "text": "The Union Cabinet approved Rs 14,500 crore in viability gap funding for 92 GWh of grid-scale energy storage - 60 GWh pumped hydro, 30 GWh battery storage, and 2 GWh of emerging technologies - backing a total project investment of Rs 97,600 crore.",
+      "stat": "Rs 14,500 Cr",
+      "statLabel": "viability gap funding for 92 GWh of grid-scale energy storage, approved by the Union Cabinet",
+      "narration": "The Union Cabinet approved fourteen thousand five hundred crore rupees in viability gap funding for ninety-two gigawatt hours of grid scale energy storage - sixty gigawatt hours pumped hydro, thirty gigawatt hours battery storage, and two gigawatt hours of emerging technologies - backing a total project investment of ninety-seven thousand six hundred crore rupees."
+    },
+    {
+      "kind": "point",
+      "text": "The scheme runs from FY2026-27 through FY2030-31, working toward a national target of 411 GWh of grid storage by 2031-32 - battery projects must use at least 40% domestic content.",
+      "narration": "The scheme runs through twenty thirty-one, working toward a national target of four hundred eleven gigawatt hours of grid storage by twenty thirty-two - battery projects must use at least forty percent domestic content."
+    },
+    {
+      "kind": "point",
+      "text": "This supplements two earlier Power Ministry schemes that already cover 43.8 GWh of battery storage with Rs 9,160 crore in combined support."
+    },
+    {
+      "kind": "closer",
+      "text": "Solar and wind only solve half the problem - the other half is keeping the lights on when the sun isn't out.",
+      "sub": "India just put real money behind the half everyone forgets to ask about.",
+      "narration": "Solar and wind only solve half the problem - the other half is keeping the lights on when the sun isn't out. India just put real money behind the half everyone forgets to ask about."
+    }
+  ],
+  "outroCta": "Follow for the next sector breakdown",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next sector breakdown.",
+  "caption": "India just approved Rs 14,500 crore for something most solar panels don't have: a way to store power after sunset. Enough storage capacity to back up 92 gigawatt-hours of electricity.\n\nThe Union Cabinet approved Rs 14,500 crore in viability gap funding for 92 GWh of grid-scale energy storage - 60 GWh pumped hydro, 30 GWh battery storage, 2 GWh emerging technologies - backing Rs 97,600 crore in total project investment. The scheme runs through FY2030-31, targeting 411 GWh of grid storage by 2031-32, with battery projects requiring 40% domestic content.\n\nSolar and wind only solve half the problem. India just put real money behind the other half.\n\nSources: Mercom India, PSU Watch (November 2026)",
+  "hashtags": ["#Bharat100", "#CleanEnergy", "#MakeInIndia", "#India2047"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}
