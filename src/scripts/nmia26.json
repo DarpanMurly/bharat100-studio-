@@ -1,0 +1,47 @@
+{
+  "id": "nmia26",
+  "title": "A brand-new airport just crossed 4 million passengers in its first year",
+  "pillar": "Sector Futures",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-12-25",
+  "sources": [
+    "National Herald India, December 2026 - Navi Mumbai airport handles 4.1 million passengers as airlines contest flight shift",
+    "Business Today, December 2026 - Four million passengers, 44 destinations: Navi Mumbai airport's first year in numbers"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "A year ago, this airport didn't exist.",
+      "sub": "It just crossed 4 million passengers.",
+      "narration": "A year ago, this airport didn't exist. It just crossed four million passengers."
+    },
+    {
+      "kind": "stat",
+      "text": "Navi Mumbai International Airport handled 4.1 million passengers - 4.09 million domestic and about 12,500 international - in its first year of commercial operations since opening December 25, 2025.",
+      "stat": "4.1 Million",
+      "statLabel": "passengers handled by Navi Mumbai International Airport in its first year",
+      "narration": "Navi Mumbai International Airport handled four point one million passengers - four point zero nine million domestic and about twelve thousand five hundred international - in its first year of commercial operations since opening December twenty-fifth, twenty twenty-five."
+    },
+    {
+      "kind": "point",
+      "text": "The airport's flight network has already grown to 44 destinations, with its busiest single day - November 19, 2026 - seeing over 27,000 passengers and 211 aircraft movements.",
+      "narration": "The airport's flight network has already grown to forty-four destinations, with its busiest single day - November nineteenth, twenty twenty-six - seeing over twenty-seven thousand passengers and two hundred eleven aircraft movements."
+    },
+    {
+      "kind": "point",
+      "text": "The airport's first phase is designed for 20 million passengers a year, scaling up to 90 million at full build-out - this first year is just the opening chapter."
+    },
+    {
+      "kind": "closer",
+      "text": "Most airports take years to find their footing.",
+      "sub": "This one crossed 4 million passengers before its first birthday.",
+      "narration": "Most airports take years to find their footing. This one crossed four million passengers before its first birthday."
+    }
+  ],
+  "outroCta": "Follow for the next sector breakdown",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next sector breakdown.",
+  "caption": "A year ago, this airport didn't exist. It just crossed 4 million passengers.\n\nNavi Mumbai International Airport handled 4.1 million passengers (4.09M domestic, ~12,500 international) in its first year of commercial operations since opening December 25, 2025. Its network has grown to 44 destinations, with its busiest day (Nov 19, 2026) seeing over 27,000 passengers and 211 aircraft movements. First-phase capacity is 20 million passengers a year, scaling to 90 million at full build-out.\n\nMost airports take years to find their footing. This one crossed 4 million passengers before its first birthday.\n\nSources: National Herald India, Business Today (December 2026)",
+  "hashtags": ["#Bharat100", "#MakeInIndia", "#India2047", "#Aviation"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}

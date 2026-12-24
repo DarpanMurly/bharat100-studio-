@@ -1,0 +1,47 @@
+{
+  "id": "vyomic26",
+  "title": "A startup just raised $11.5 million to build India's own GPS - from scratch, in orbit",
+  "pillar": "Personal Growth",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-12-25",
+  "sources": [
+    "YourStory, December 2026 - Satellite navigation startup VyomIC bags $11.5M in funding round led by Rainmatter",
+    "Entrackr, December 2026 - Exclusive: VyomIC set to raise Rs 106 Cr led by Rainmatter at Rs 560 Cr valuation"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "A startup just raised $11.5 million to build India's own GPS.",
+      "sub": "Not a better app - an entirely new satellite network.",
+      "narration": "A startup just raised eleven point five million dollars to build India's own GPS. Not a better app - an entirely new satellite network."
+    },
+    {
+      "kind": "stat",
+      "text": "VyomIC, a Bengaluru-based space-tech startup, raised $11.5 million (about Rs 106.5 crore) led by Zerodha's Rainmatter, with existing investors Speciale Invest, BYT Capital and DeVC also participating.",
+      "stat": "$11.5 Million",
+      "statLabel": "VyomIC's funding round, led by Rainmatter (Dec 2026)",
+      "narration": "VyomIC, a Bengaluru based space tech startup, raised eleven point five million dollars, about one hundred six point five crore rupees, led by Zerodha's Rainmatter, with existing investors Speciale Invest, B-Y-T Capital and De-V-C also participating."
+    },
+    {
+      "kind": "point",
+      "text": "The company is building a jamming-resistant satellite navigation network in low Earth orbit - a sovereign alternative to GPS - with its first satellite planned for 2027 and a 250-satellite constellation targeted by 2033.",
+      "narration": "The company is building a jamming resistant satellite navigation network in low Earth orbit - a sovereign alternative to GPS - with its first satellite planned for twenty twenty-seven and a two hundred fifty satellite constellation targeted by twenty thirty-three."
+    },
+    {
+      "kind": "point",
+      "text": "This builds on an earlier $1.6 million pre-seed round led by Speciale Invest in 2025 - VyomIC has now raised roughly $13 million total toward a problem most people never think about until their GPS stops working."
+    },
+    {
+      "kind": "closer",
+      "text": "GPS feels like a utility, like electricity.",
+      "sub": "VyomIC is betting India shouldn't have to depend on anyone else's satellites to keep that utility running.",
+      "narration": "GPS feels like a utility, like electricity. VyomIC is betting India shouldn't have to depend on anyone else's satellites to keep that utility running."
+    }
+  ],
+  "outroCta": "Follow for the next builder story",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next builder story.",
+  "caption": "A startup just raised $11.5 million to build India's own GPS. Not a better app - an entirely new satellite network.\n\nVyomIC, a Bengaluru-based space-tech startup, raised $11.5 million (~Rs 106.5 crore) led by Zerodha's Rainmatter, with Speciale Invest, BYT Capital and DeVC also participating. The company is building a jamming-resistant satellite navigation network in low Earth orbit - a sovereign alternative to GPS - targeting its first satellite in 2027 and a 250-satellite constellation by 2033.\n\nGPS feels like a utility, like electricity. VyomIC is betting India shouldn't have to depend on anyone else's satellites to keep it running.\n\nSources: YourStory, Entrackr (December 2026)",
+  "hashtags": ["#Bharat100", "#Startup", "#SpaceTech", "#India2047"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}

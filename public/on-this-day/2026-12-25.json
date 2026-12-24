@@ -1,0 +1,46 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "1924",
+      "headline": "India marks his birthday every year by asking how well its own government is actually working."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "What happened",
+      "headline": "Atal Bihari Vajpayee, who served as India's Prime Minister across three terms, was born on December 25, 1924, in Gwalior.",
+      "body": "Vajpayee led India through some of its most consequential years, from the 1998 Pokhran nuclear tests to the Golden Quadrilateral highway project, before his death on August 16, 2018. He was awarded the Bharat Ratna, India's highest civilian honour, in December 2014."
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "Why December 25 is marked every year",
+      "headline": "The Government of India has observed December 25 as Good Governance Day since 2014, tying his birthday to a day for reviewing how government actually delivers for citizens.",
+      "body": "It's a government-designated observance, not a neutral historical fact - but the idea behind it, holding administration accountable to results, cuts across party lines."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "A Viksit Bharat isn't just about growth - it's about governance that can actually deliver that growth to people.",
+      "body": "Naming a day after the question 'is government working well' is a small but telling signal of what the next two decades are supposed to be about."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "CNN - Atal Bihari Vajpayee Fast Facts (born December 25, 1924, Gwalior)",
+      "url": "https://amp.cnn.com/cnn/2013/08/20/world/asia/atal-bihari-vajpayee-fast-facts"
+    },
+    {
+      "text": "Gulf News/AFP - Profile: Atal Bihari Vajpayee (birth date, birthplace, career)",
+      "url": "https://gulfnews.com/world/asia/india/profile-atal-bihari-vajpayee-1.1431548"
+    }
+  ]
+}

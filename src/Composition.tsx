@@ -137,6 +137,7 @@ import navi26 from "./scripts/navi26.json";
 import navic26 from "./scripts/navic26.json";
 import nfapunicorns26 from "./scripts/nfapunicorns26.json";
 import nidhipant26 from "./scripts/nidhipant26.json";
+import nmia26 from "./scripts/nmia26.json";
 import nori26 from "./scripts/nori26.json";
 import nribonds26 from "./scripts/nribonds26.json";
 import oolka26 from "./scripts/oolka26.json";
@@ -198,6 +199,7 @@ import upinov26 from "./scripts/upinov26.json";
 import vijaygupta26 from "./scripts/vijaygupta26.json";
 import vizhinjam26 from "./scripts/vizhinjam26.json";
 import vosap26 from "./scripts/vosap26.json";
+import vyomic26 from "./scripts/vyomic26.json";
 import windenergy26 from "./scripts/windenergy26.json";
 import yardi26 from "./scripts/yardi26.json";
 // REGISTRY-IMPORTS-END
@@ -318,6 +320,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "navic26": navic26 as VideoScript,
   "nfapunicorns26": nfapunicorns26 as VideoScript,
   "nidhipant26": nidhipant26 as VideoScript,
+  "nmia26": nmia26 as VideoScript,
   "nori26": nori26 as VideoScript,
   "nribonds26": nribonds26 as VideoScript,
   "oolka26": oolka26 as VideoScript,
@@ -379,6 +382,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "vijaygupta26": vijaygupta26 as VideoScript,
   "vizhinjam26": vizhinjam26 as VideoScript,
   "vosap26": vosap26 as VideoScript,
+  "vyomic26": vyomic26 as VideoScript,
   "windenergy26": windenergy26 as VideoScript,
   "yardi26": yardi26 as VideoScript,
 };
