@@ -49,5 +49,7 @@
   "bufferPostLinks": {
     "Instagram": "https://www.instagram.com/reel/DhX4-WFBmwr/",
     "Threads": "https://www.threads.com/@bharatat100/post/DhX4_xwzSny"
-  }
+  },
+  "blueskyPostUri": "at://did:plc:qpuxotrsnxru3ntu2qtpdunj/app.bsky.feed.post/3n5iugvlzay2y",
+  "blueskyPostedAt": "2026-12-25T15:01:36.664Z"
 }
