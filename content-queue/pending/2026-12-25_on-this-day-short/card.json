@@ -47,5 +47,9 @@
   "youtubeUrl": "https://youtube.com/watch?v=CswHPR_nh4o",
   "youtubeScheduledAt": "2026-12-25T07:30:00.000Z",
   "blueskyPostUri": "at://did:plc:qpuxotrsnxru3ntu2qtpdunj/app.bsky.feed.post/3n5i3ebsaiy2z",
-  "blueskyPostedAt": "2026-12-25T07:32:45.230Z"
+  "blueskyPostedAt": "2026-12-25T07:32:45.230Z",
+  "bufferPostLinks": {
+    "Instagram": "https://www.instagram.com/reel/DhXPtPqzedq/",
+    "Threads": "https://www.threads.com/@bharatat100/post/DhXPsG5oLem"
+  }
 }
