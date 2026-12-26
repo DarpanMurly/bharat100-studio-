@@ -20,7 +20,7 @@
   "videoPath": "bharat100-studio/content-queue/pending/2026-12-26_coresectornov26/video.mp4",
   "thumbnailFile": "thumbnail.jpg",
   "thumbnailFrame": 350,
-  "status": "pending",
+  "status": "scheduled",
   "platforms": [
     "Instagram",
     "YouTube",
@@ -29,5 +29,20 @@
     "Facebook",
     "Mastodon",
     "Bluesky"
-  ]
+  ],
+  "approvedAt": "2026-12-26T13:47:58.799Z",
+  "scheduledAt": "2026-12-26T13:59:59.166Z",
+  "bufferPostIds": {
+    "Instagram": "6b2fc5969150bd720ab39c90",
+    "X": "6b2fc598b240e18b87f57aab",
+    "Threads": "6b2fc59a2b0a87107446ca34"
+  },
+  "thumbnailSetOk": true,
+  "youtubeVideoId": "8BIf9l5fSt0",
+  "youtubeUrl": "https://youtube.com/watch?v=8BIf9l5fSt0",
+  "youtubeScheduledAt": "2026-12-26T14:00:13.668Z",
+  "facebookPostId": "951149674654873",
+  "facebookScheduledAt": "2026-12-26T14:00:28.053Z",
+  "mastodonStatusId": "308885",
+  "mastodonScheduledAt": "2026-12-26T14:00:32.947Z"
 }
