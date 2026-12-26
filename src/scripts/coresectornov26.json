@@ -1,0 +1,47 @@
+{
+  "id": "coresectornov26",
+  "title": "India's core industries just cooled off hard - and four of them are shrinking",
+  "pillar": "Sector Futures",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-12-26",
+  "sources": [
+    "Free Press Journal, December 2026 - India's Core Sector Growth Slows To 4.5% In November, Electricity & Iron Ore Production Lead Expansion",
+    "Asianet Newsable (ANI), December 2026 - India infrastructure output growth slows to 4.5 percent in November 2026"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "A month ago, India's core industries posted their fastest growth on record.",
+      "sub": "This month, that growth cut by more than half.",
+      "narration": "A month ago, India's core industries posted their fastest growth on record. This month, that growth cut by more than half."
+    },
+    {
+      "kind": "stat",
+      "text": "India's core sector output grew just 4.5% year-on-year in November 2026, down sharply from October's 11.6%.",
+      "stat": "4.5%",
+      "statLabel": "core sector output growth, November 2026 (y/y), per Office of the Economic Adviser data",
+      "narration": "India's core sector output grew just four point five percent year on year in November twenty twenty-six, down sharply from October's eleven point six percent."
+    },
+    {
+      "kind": "point",
+      "text": "Electricity generation, iron ore, steel, coal and refinery products all still grew - up 12.1%, 5.3%, 4.6%, 5.1% and 5% respectively.",
+      "narration": "Electricity generation, iron ore, steel, coal and refinery products all still grew - up twelve point one percent, five point three percent, four point six percent, five point one percent and five percent respectively."
+    },
+    {
+      "kind": "point",
+      "text": "But fertiliser output fell 20.5%, natural gas fell 11%, crude oil fell 4.3%, and cement fell 3.2% - four of the core sectors now shrinking."
+    },
+    {
+      "kind": "closer",
+      "text": "A single slow month isn't a crisis.",
+      "sub": "But a third of industrial output losing more than half its pace in one month is worth watching, not waving away.",
+      "narration": "A single slow month isn't a crisis. But a third of industrial output losing more than half its pace in one month is worth watching, not waving away."
+    }
+  ],
+  "outroCta": "Follow for the next sector breakdown",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next sector breakdown.",
+  "caption": "A month ago, India's core industries posted their fastest growth on record. This month, that growth cut by more than half.\n\nIndia's core sector output grew just 4.5% year-on-year in November 2026, down sharply from October's 11.6%. Electricity generation, iron ore, steel, coal and refinery products all still grew (up 12.1%, 5.3%, 4.6%, 5.1% and 5% respectively), but fertiliser output fell 20.5%, natural gas fell 11%, crude oil fell 4.3%, and cement fell 3.2% - four of the core sectors now shrinking.\n\nA single slow month isn't a crisis. But a third of industrial output losing more than half its pace in one month is worth watching, not waving away.\n\nSources: Free Press Journal, Asianet Newsable/ANI, citing Office of the Economic Adviser data (December 2026)",
+  "hashtags": ["#Bharat100", "#IndiaEconomy", "#Infrastructure", "#India2047"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}

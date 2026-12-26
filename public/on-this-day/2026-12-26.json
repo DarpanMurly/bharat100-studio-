@@ -1,0 +1,46 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "1914",
+      "headline": "He gave up a lucrative law practice to build a self-sufficient town for people everyone else refused to touch."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "What happened",
+      "headline": "Murlidhar Devidas \"Baba\" Amte was born on December 26, 1914, in Hinganghat, in what is now Maharashtra.",
+      "body": "After a successful career as a lawyer, Amte turned to working with leprosy patients at a time when the disease carried deep social stigma and most sufferers were abandoned by their own families."
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "What he built",
+      "headline": "In 1949, Amte founded Anandwan, a community in Maharashtra where leprosy patients could live, farm, and work with dignity instead of charity.",
+      "body": "Anandwan grew into a self-sufficient township with its own farms, workshops, schools, a university and hospitals, now home to thousands of residents and still running today."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "A Viksit Bharat has to include the people its growth usually skips past.",
+      "body": "Amte's bet was that dignity and self-reliance, not charity, was what actually rebuilt lives - a model worth remembering as India plans who gets to be part of its next 20 years of growth."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "Wikipedia - Baba Amte (birth date Dec 26, 1914, Hinganghat; founding of Anandwan, Aug 15, 1949)",
+      "url": "https://en.wikipedia.org/wiki/Baba_Amte"
+    },
+    {
+      "text": "The Tribune - Baba Amte: The crusader for humanity (birth date, Anandwan, self-reliance model)",
+      "url": "https://www.tribuneindia.com/news/anniversary/baba-amte-the-crusader-for-humanity"
+    }
+  ]
+}

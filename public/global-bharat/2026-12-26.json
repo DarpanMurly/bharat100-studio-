@@ -1,0 +1,42 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "2026",
+      "headline": "She trained at IIT Kharagpur. Arizona State just created an endowed professorship and gave her the first one."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "What happened",
+      "headline": "Arizona State University named Chaitali Chakrabarti its inaugural Joseph and Sandra Palais Endowed Professor of Electrical Engineering, announced December 7, 2026.",
+      "body": "The honor recognizes her research and teaching in electrical engineering - she's been an IEEE Fellow since 2012, for her work on low-power embedded systems and VLSI architectures for signal processing."
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "Her path there",
+      "headline": "Chakrabarti earned her B.Tech in electronics and electrical communication engineering from IIT Kharagpur in 1984, then her M.S. and Ph.D. from the University of Maryland before joining ASU's faculty in 1990.",
+      "body": "She's been teaching and researching there for over three decades - this endowed chair is recognition for a career, not a single paper."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "A 36-year career that started with an IIT degree and ended up naming a university chair isn't a one-off story - it's what IIT's export has looked like for decades.",
+      "body": "Every Indian engineer who becomes the reason a global university creates a new title is proof the pipeline out of India keeps paying off, long after graduation."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "Global Indian - Indian-origin electrical engineering professor Chaitali Chakrabarti named inaugural Palais Endowed Professor at ASU",
+      "url": "https://www.globalindian.com/story/cover-story/indian-origin-iit-alumni-endowed-professors-us-universities/"
+    },
+    {
+      "text": "American Bazaar - Arizona State Names Chaitali Chakrabarti as Endowed Professor",
+      "url": "https://americanbazaaronline.com/2026/12/16/arizona-state-names-chaitali-chakrabarti-as-endowed-professor-494648/"
+    }
+  ]
+}

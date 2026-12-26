@@ -36,6 +36,7 @@ import awayai26 from "./scripts/awayai26.json";
 import banaji26 from "./scripts/banaji26.json";
 import basilkids26 from "./scripts/basilkids26.json";
 import batteryStorage26 from "./scripts/battery-storage26.json";
+import bergner26 from "./scripts/bergner26.json";
 import berkeleyhindi26 from "./scripts/berkeleyhindi26.json";
 import bharatsemi26 from "./scripts/bharatsemi26.json";
 import bobabhai26 from "./scripts/bobabhai26.json";
@@ -49,6 +50,7 @@ import chivukula26 from "./scripts/chivukula26.json";
 import coalrecord26 from "./scripts/coalrecord26.json";
 import coffeeexports26 from "./scripts/coffeeexports26.json";
 import connectheal26 from "./scripts/connectheal26.json";
+import coresectornov26 from "./scripts/coresectornov26.json";
 import countrydelight26 from "./scripts/countrydelight26.json";
 import criticalminerals26 from "./scripts/criticalminerals26.json";
 import cynlr26 from "./scripts/cynlr26.json";
@@ -219,6 +221,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "banaji26": banaji26 as VideoScript,
   "basilkids26": basilkids26 as VideoScript,
   "battery-storage26": batteryStorage26 as VideoScript,
+  "bergner26": bergner26 as VideoScript,
   "berkeleyhindi26": berkeleyhindi26 as VideoScript,
   "bharatsemi26": bharatsemi26 as VideoScript,
   "bobabhai26": bobabhai26 as VideoScript,
@@ -232,6 +235,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "coalrecord26": coalrecord26 as VideoScript,
   "coffeeexports26": coffeeexports26 as VideoScript,
   "connectheal26": connectheal26 as VideoScript,
+  "coresectornov26": coresectornov26 as VideoScript,
   "countrydelight26": countrydelight26 as VideoScript,
   "criticalminerals26": criticalminerals26 as VideoScript,
   "cynlr26": cynlr26 as VideoScript,
