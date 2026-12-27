@@ -10,7 +10,6 @@ import { promisify } from "node:util";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { parseFile } from "music-metadata";
 import { normalizeForSpeech } from "./normalize.mjs";
 import { buildXCaption, buildThreadsCaption } from "./x-caption.mjs";
 import { DISCLAIMER, CROSS_PLATFORM_CTA_FROM_INSTAGRAM, CROSS_PLATFORM_CTA_FROM_YOUTUBE } from "./disclaimer.mjs";
@@ -18,6 +17,7 @@ import { applyStyleRules } from "./style.mjs";
 import { assertSafeToOverwrite } from "./guard-overwrite.mjs";
 import { extractThumbnail } from "./extract-thumbnail.mjs";
 import { cleanupOutFile, cleanupAudioScratch } from "./cleanup-render-artifacts.mjs";
+import { narrate } from "./narrate.mjs";
 
 const execFileAsync = promisify(execFile);
 const execAsync = promisify(exec);
@@ -54,13 +54,7 @@ async function main() {
   console.log(`\n=== Motivational Short: ${date} ===`);
   console.log(`Narrating: "${narrationText.slice(0, 70)}..."`);
 
-  await execFileAsync("python", [
-    "-m", "edge_tts", "--voice", "en-IN-NeerjaExpressiveNeural",
-    "--text", narrationText, "--write-media", audioPath,
-  ]);
-
-  const meta = await parseFile(audioPath);
-  const durationSec = meta.format.duration ?? 15;
+  const durationSec = await narrate(narrationText, audioPath);
   const totalDurationInFrames = Math.round((durationSec + TAIL_SEC) * FPS);
 
   const manifest = {

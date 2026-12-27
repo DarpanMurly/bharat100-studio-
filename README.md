@@ -17,6 +17,27 @@ Independent, non-government-affiliated daily content project about India's growt
 
 Slot times live in `pipeline/slots.mjs` (`SLOT_HOURS_IST`) — the single source of truth every publish script reads from. **Global Bharat's 5:00 IST slot crosses the UTC midnight boundary** (= 23:30 UTC the *previous* day) — this bit a real bug once (see `bluesky-slot-runner.mjs`'s header comment), so any script computing "today's folder date" for this pillar must account for it, not assume `new Date().toISOString().slice(0,10)`.
 
+### Diaspora Dividend sourcing: a widened freshness window
+
+Diaspora Dividend has the worst skip rate of all five pillars (over 50% of days, and a multi-week skip streak as of Dec 2026). A full audit of past skip-commit messages showed the cause is not the 2-source verification bar itself — it's that this pillar's subject matter (remittances, FCNR/NRI deposits, GIFT City activity, diaspora philanthropy) genuinely doesn't generate a brand-new, same-day story every day. The recurring failure modes were:
+
+1. **Stale story recycled** — the same remittance/FCNR/philanthropy figure gets reported again weeks after it first ran, duplicating an already-published piece.
+2. **Conflicting figures across outlets** for the same reporting period (2 sources exist but disagree on the number), failing verification not for lack of sources but for lack of agreement.
+3. **Genuinely no new release that day** — official data (RBI remittance report, FCNR/NRI deposit data, GIFT City stats) drops periodically, not daily.
+
+**The fix is a wider freshness window, not a lower bar.** When briefing the Diaspora Dividend research agent, periodic official data releases (RBI monthly/quarterly remittance figures, FCNR/NRI deposit data, GIFT City quarterly reports, diaspora philanthropy announcements) are eligible candidates for up to **10-14 days after release**, not just same-day. The 2-independent-source rule and the duplicate-check-via-grep step stay exactly as strict — the agent must still confirm the SPECIFIC data point/release hasn't already been used (check by release date + figure, not just by subject), and 2 sources must still agree on the number. This only widens *when* a real, not-yet-covered data point becomes eligible; it does not relax what counts as verified.
+
+### Global Bharat skipping: a research-freshness problem, not a sourcing-bar problem
+
+Global Bharat has the second-worst skip rate (around a third of days). A skip-commit audit (2026-12-27) showed a different cause from Diaspora Dividend: the dominant failure mode is the research agent re-surfacing a person who's **already been published**, sometimes months earlier — Anil Chakravarthy/Adobe (Sept 21), Nithya Raman (Nov 9), Ramanathan (Sept 22), Panchanathan (Sept 18), Jay Chaudhry (Sept 24) each resurfaced as an apparently-fresh candidate in a later cycle before being caught. The second recurring cause is the explicit India-upbringing bar correctly rejecting candidates who are Indian-origin by heritage/surname but didn't actually grow up in India (e.g. raised in the US/UK from infancy) — that bar is working as intended, not a flaw to fix.
+
+**The fix is a stronger do-not-repeat briefing, not a different verification standard.** When briefing the Global Bharat research agent each cycle:
+- Supply the do-not-repeat list as explicit **named people with their publish dates**, not just subject keywords — a generic "don't repeat recent topics" instruction is what let the same names resurface.
+- The independent grep-verification step (`grep -ril` over `public/global-bharat/*.json` and `src/scripts/*.json`) must search **by the candidate's full name specifically**, not just by a company/keyword, since a repeat candidate's company or achievement angle often differs slightly from their first appearance even though the person is the same.
+- Keep the explicit India-upbringing/origin-confirmation bar exactly as strict — it is correctly filtering out weak candidates, and loosening it would trade a skip for a misleading claim.
+
+No actual duplicate has ever reached publish (the grep-verification step has caught every one before drafting) — this is a cost of the research agent's own search being noisy, not a gap in the pipeline's safety net. The fix reduces wasted research cycles and honest skips, not a correctness bug.
+
 ## Daily cycle
 
 1. **Generate** — run the render script for each pillar due that day. Output lands in `content-queue/pending/<date>_<id>/` with a `card.json` (status: `pending`).

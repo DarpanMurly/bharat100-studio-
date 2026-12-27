@@ -10,7 +10,6 @@ import { promisify } from "node:util";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { parseFile } from "music-metadata";
 import { normalizeForSpeech } from "./normalize.mjs";
 import { buildXCaption, buildThreadsCaption } from "./x-caption.mjs";
 import { DISCLAIMER, CROSS_PLATFORM_CTA_FROM_INSTAGRAM, CROSS_PLATFORM_CTA_FROM_YOUTUBE } from "./disclaimer.mjs";
@@ -18,6 +17,7 @@ import { applyStyleRules } from "./style.mjs";
 import { assertSafeToOverwrite } from "./guard-overwrite.mjs";
 import { extractThumbnail, ENTRANCE_OFFSET } from "./extract-thumbnail.mjs";
 import { cleanupOutFile, cleanupAudioScratch } from "./cleanup-render-artifacts.mjs";
+import { narrate } from "./narrate.mjs";
 
 const execFileAsync = promisify(execFile);
 const execAsync = promisify(exec);
@@ -26,15 +26,6 @@ const ROOT = path.resolve(__dirname, "..");
 const FPS = 30;
 const SLIDE_PAUSE_SEC = 0.4;
 const TAIL_SEC = 1.5;
-
-async function narrate(text, outPath) {
-  await execFileAsync("python", [
-    "-m", "edge_tts", "--voice", "en-IN-NeerjaExpressiveNeural",
-    "--text", text, "--write-media", outPath,
-  ]);
-  const meta = await parseFile(outPath);
-  return meta.format.duration ?? 3;
-}
 
 async function main() {
   const date = process.argv[2];
