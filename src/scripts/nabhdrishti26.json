@@ -1,0 +1,48 @@
+{
+  "id": "nabhdrishti26",
+  "title": "A startup just raised Rs 77 crore to build India's first indigenous jet engine",
+  "pillar": "Personal Growth",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-12-27",
+  "sources": [
+    "YourStory, December 2026 - Nabhdrishti Aerospace bags Rs 77 Cr to scale indigenous jet engine manufacturing",
+    "Entrackr, December 2026 - Nabhdrishti Aerospace raises Rs 77 Cr from 35North, Ronnie Screwvala and others"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "A startup just raised Rs 77 crore.",
+      "sub": "To build India's first indigenous jet engine.",
+      "narration": "A startup just raised seventy-seven crore rupees. To build India's first indigenous jet engine."
+    },
+    {
+      "kind": "stat",
+      "text": "Nabhdrishti Aerospace, a Bengaluru deep-tech startup incubated at IISc, raised Rs 77 crore led by 35North Ventures, with Ronnie Screwvala personally investing Rs 20 crore and existing investors Navam Capital, Accel and IIMA Ventures also participating.",
+      "stat": "Rs 77 Cr",
+      "statLabel": "Nabhdrishti Aerospace's pre-Series A round, led by 35North Ventures (Dec 2026)",
+      "narration": "Nabhdrishti Aerospace, a Bengaluru deep tech startup incubated at I-I-S-C, raised seventy-seven crore rupees led by thirty-five North Ventures, with Ronnie Screwvala personally investing twenty crore rupees and existing investors Navam Capital, Accel and I-I-M-A Ventures also participating."
+    },
+    {
+      "kind": "point",
+      "text": "The company builds the ND400, a 400 newton turbojet engine for unmanned aircraft, with company-owned IP across every subsystem and over 100 ground tests completed.",
+      "narration": "The company builds the N-D-four-hundred, a four hundred newton turbojet engine for unmanned aircraft, with company owned I-P across every subsystem and over one hundred ground tests completed."
+    },
+    {
+      "kind": "point",
+      "text": "Nabhdrishti has also won an Indian Navy contract to indigenise the FADEC control system for the MiG-29K fighter jet's engine - the funds will build an 85,000 square foot manufacturing facility near Bengaluru airport.",
+      "narration": "Nabhdrishti has also won an Indian Navy contract to indigenise the FADEC control system for the MiG twenty-nine K fighter jet's engine - the funds will build an eighty-five thousand square foot manufacturing facility near Bengaluru airport."
+    },
+    {
+      "kind": "closer",
+      "text": "Jet engines are one of the hardest things a country can learn to build on its own.",
+      "sub": "A startup going from pre-seed to a Navy contract in under three years is proof it's not out of reach.",
+      "narration": "Jet engines are one of the hardest things a country can learn to build on its own. A startup going from pre-seed to a Navy contract in under three years is proof it's not out of reach."
+    }
+  ],
+  "outroCta": "Follow for the next builder story",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next builder story.",
+  "caption": "A startup just raised Rs 77 crore. To build India's first indigenous jet engine.\n\nNabhdrishti Aerospace, a Bengaluru deep-tech startup incubated at IISc, raised Rs 77 crore led by 35North Ventures, with Ronnie Screwvala personally investing Rs 20 crore and existing investors Navam Capital, Accel and IIMA Ventures also participating. The company builds the ND400, a 400 newton turbojet engine for unmanned aircraft, with company-owned IP across every subsystem and over 100 ground tests completed. It's also won an Indian Navy contract to indigenise the FADEC control system for the MiG-29K fighter jet's engine - the funds will build an 85,000 sq ft manufacturing facility near Bengaluru airport.\n\nJet engines are one of the hardest things a country can learn to build on its own. A startup going from pre-seed to a Navy contract in under three years is proof it's not out of reach.\n\nSources: YourStory, Entrackr (December 2026)",
+  "hashtags": ["#Bharat100", "#Startup", "#AtmanirbharBharat", "#India2047"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}

@@ -1,0 +1,46 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "1942",
+      "headline": "He charged an enemy machine-gun bunker alone, wounded, and didn't stop until the position fell."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "What happened",
+      "headline": "Lance Naik Albert Ekka was born on December 27, 1942, in Jari village, in what is now Jharkhand.",
+      "body": "During the 1971 Indo-Pakistan war's Eastern sector, at the Battle of Gangasagar near Agartala, he single-handedly charged and destroyed enemy machine-gun bunkers despite being hit multiple times, letting his unit take the objective. He died of his wounds."
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "What it's remembered for",
+      "headline": "Ekka was posthumously awarded the Param Vir Chakra, India's highest gallantry award - the only one given for the Eastern theatre of that war.",
+      "body": "A statue honours him at the National War Memorial's Param Yodha Sthal, and India issued a commemorative stamp in his name in 2000."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "An Adivasi soldier from one of Jharkhand's most underserved districts gave India's highest wartime sacrifice at 29.",
+      "body": "Viksit Bharat's story of inclusive nation-building runs through tribal India's own contribution to defending it, not just its metros."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "Wikipedia - Albert Ekka (birth date Dec 27, 1942, Jharkhand origin, 1971 war action, PVC award)",
+      "url": "https://en.wikipedia.org/wiki/Albert_Ekka"
+    },
+    {
+      "text": "The Tribune - Albert Ekka: Braveheart from Jharkhand",
+      "url": "https://www.tribuneindia.com/news/features/albert-ekka-braveheart-from-jharkhand-212006"
+    }
+  ]
+}

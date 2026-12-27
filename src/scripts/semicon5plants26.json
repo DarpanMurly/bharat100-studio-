@@ -1,0 +1,47 @@
+{
+  "id": "semicon5plants26",
+  "title": "India's chip mission just crossed its first real milestone - five plants actually shipping",
+  "pillar": "Sector Futures",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-12-27",
+  "sources": [
+    "Tribune India, July 2026 - Five semiconductor plants to be operational by end of 2026, says Vaishnaw",
+    "Analytics India Magazine, December 2026 - What India Actually Shipped in 2026: 13 Semiconductor Milestones"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "A year ago, India's semiconductor mission was mostly groundbreaking ceremonies.",
+      "sub": "This year, five of those plants actually started shipping chips.",
+      "narration": "A year ago, India's semiconductor mission was mostly groundbreaking ceremonies. This year, five of those plants actually started shipping chips."
+    },
+    {
+      "kind": "stat",
+      "text": "By December 2026, five units under the India Semiconductor Mission had entered commercial production, per Union IT Minister Ashwini Vaishnaw.",
+      "stat": "5 plants",
+      "statLabel": "India Semiconductor Mission units in commercial production, per Analytics India Magazine, December 2026",
+      "narration": "By December twenty twenty-six, five units under the India Semiconductor Mission had entered commercial production, per Union I-T Minister Ashwini Vaishnaw."
+    },
+    {
+      "kind": "point",
+      "text": "Micron's Sanand plant and Kaynes Semicon both went commercial earlier in the year, and CG Semi's Sanand facility followed on July 4 - PM Modi called it the country's third plant to reach that stage.",
+      "narration": "Micron's Sanand plant and Kaynes Semicon both went commercial earlier in the year, and CG Semi's Sanand facility followed on July fourth - P-M Modi called it the country's third plant to reach that stage."
+    },
+    {
+      "kind": "point",
+      "text": "CDIL in Mohali started commercial production September 17, and Suchi Semicon in Surat is already shipping chip packages to customers in Asia, the US and Japan."
+    },
+    {
+      "kind": "closer",
+      "text": "Two or three more plants are expected to follow next, out of 12 projects approved under the mission.",
+      "sub": "A fab isn't a chip until it ships one - and this year, five of them finally did.",
+      "narration": "Two or three more plants are expected to follow next, out of twelve projects approved under the mission. A fab isn't a chip until it ships one, and this year, five of them finally did."
+    }
+  ],
+  "outroCta": "Follow for the next sector breakdown",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next sector breakdown.",
+  "caption": "A year ago, India's semiconductor mission was mostly groundbreaking ceremonies. This year, five of those plants actually started shipping chips.\n\nBy December 2026, five units under the India Semiconductor Mission had entered commercial production, per Union IT Minister Ashwini Vaishnaw. Micron's Sanand plant and Kaynes Semicon both went commercial earlier in the year, CG Semi's Sanand facility followed on July 4, CDIL in Mohali started commercial production September 17, and Suchi Semicon in Surat is already shipping chip packages to customers in Asia, the US and Japan.\n\nTwo or three more plants are expected to follow next, out of 12 projects approved under the mission. A fab isn't a chip until it ships one, and this year, five of them finally did.\n\nSources: Tribune India, Analytics India Magazine (2026)",
+  "hashtags": ["#Bharat100", "#MakeInIndia", "#India2047", "#Semiconductors"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}

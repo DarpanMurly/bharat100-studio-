@@ -135,6 +135,7 @@ import motwanijgu26 from "./scripts/motwanijgu26.json";
 import msftskill26 from "./scripts/msftskill26.json";
 import mumbaimetro26 from "./scripts/mumbaimetro26.json";
 import musunuru26 from "./scripts/musunuru26.json";
+import nabhdrishti26 from "./scripts/nabhdrishti26.json";
 import navi26 from "./scripts/navi26.json";
 import navic26 from "./scripts/navic26.json";
 import nfapunicorns26 from "./scripts/nfapunicorns26.json";
@@ -174,6 +175,7 @@ import satsure26 from "./scripts/satsure26.json";
 import sebikyc26 from "./scripts/sebikyc26.json";
 import semicabinet26 from "./scripts/semicabinet26.json";
 import semicon2 from "./scripts/semicon2.json";
+import semicon5plants26 from "./scripts/semicon5plants26.json";
 import semiconductors from "./scripts/semiconductors.json";
 import servicespmioct26 from "./scripts/servicespmioct26.json";
 import shikharsingh26 from "./scripts/shikharsingh26.json";
@@ -320,6 +322,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "msftskill26": msftskill26 as VideoScript,
   "mumbaimetro26": mumbaimetro26 as VideoScript,
   "musunuru26": musunuru26 as VideoScript,
+  "nabhdrishti26": nabhdrishti26 as VideoScript,
   "navi26": navi26 as VideoScript,
   "navic26": navic26 as VideoScript,
   "nfapunicorns26": nfapunicorns26 as VideoScript,
@@ -359,6 +362,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "sebikyc26": sebikyc26 as VideoScript,
   "semicabinet26": semicabinet26 as VideoScript,
   "semicon2": semicon2 as VideoScript,
+  "semicon5plants26": semicon5plants26 as VideoScript,
   "semiconductors": semiconductors as VideoScript,
   "servicespmioct26": servicespmioct26 as VideoScript,
   "shikharsingh26": shikharsingh26 as VideoScript,
