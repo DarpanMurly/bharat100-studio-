@@ -497,11 +497,50 @@ async function buildPillarLookup() {
       // skip
     }
   }
+
+  // Social-promo posts for the daily/weekly WordPress digest get their
+  // Instagram/Buffer caption from the article's own multi-story `title`
+  // (e.g. "A social reformer's birthday, an IIT grad's endowed chair...,
+  // and a cookware brand...") — that text never appears in any single
+  // card.json, so it always fell through to pillar: null (confirmed
+  // 2026-12-27: 74 of 560 Instagram posts, ~13%, were these digest
+  // promos reporting a misleading near-zero "unattributed" bucket in
+  // pillar breakdowns). They genuinely aren't any one pillar, so label
+  // them as their own category instead of leaving them unattributed.
+  const wpDir = path.join(ROOT, "public", "wordpress");
+  try {
+    const wpFiles = await fs.readdir(wpDir);
+    for (const file of wpFiles) {
+      if (!file.endsWith(".json")) continue;
+      try {
+        const article = JSON.parse(await fs.readFile(path.join(wpDir, file), "utf-8"));
+        if (article.title) lookup.push({ headline: article.title, pillar: "WordPress Digest" });
+      } catch {
+        // skip
+      }
+    }
+  } catch {
+    // no wordpress dir yet
+  }
+
   return lookup;
 }
 
+// Straight quotes/apostrophes in source JSON (title, caption) can come
+// back as curly ones in the actually-posted Buffer text — confirmed
+// 2026-12-27 on the WordPress digest's social-promo posts specifically,
+// likely some platform-side "smart quote" auto-formatting outside this
+// pipeline's control. A literal startsWith comparison silently fails on
+// that single-character mismatch, so normalize both sides the same way
+// before comparing instead of assuming the two strings use identical
+// quote characters.
+function normalizeQuotes(s) {
+  return s.replace(/[\u2018\u2019]/g, "'").replace(/[\u201C\u201D]/g, '"');
+}
+
 function pillarForText(text, lookup) {
-  const match = lookup.find((l) => text.startsWith(l.headline.slice(0, 40)));
+  const normalizedText = normalizeQuotes(text);
+  const match = lookup.find((l) => normalizedText.startsWith(normalizeQuotes(l.headline).slice(0, 40)));
   return match?.pillar ?? null;
 }
 
