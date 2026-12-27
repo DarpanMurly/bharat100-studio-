@@ -102,5 +102,57 @@
       "engagement": 71,
       "zeroReach": 8
     }
+  },
+  {
+    "date": "2026-12-27",
+    "fetchedAt": "2026-12-27T16:11:37.897Z",
+    "instagram": {
+      "posts": 560,
+      "reach": 15133,
+      "engagement": 90,
+      "zeroReach": 98
+    },
+    "threads": {
+      "posts": 567,
+      "reach": 1451,
+      "engagement": 17,
+      "zeroReach": 210
+    },
+    "twitter": {
+      "posts": 444,
+      "reach": 2467,
+      "engagement": 0,
+      "zeroReach": 76
+    },
+    "youtube": {
+      "posts": 444,
+      "reach": 11187,
+      "engagement": 57,
+      "zeroReach": 9
+    },
+    "facebook": {
+      "posts": 416,
+      "reach": 0,
+      "engagement": 310,
+      "zeroReach": 416
+    },
+    "bluesky": {
+      "posts": 408,
+      "reach": 0,
+      "engagement": 26,
+      "zeroReach": 408
+    },
+    "mastodon": {
+      "posts": 416,
+      "reach": 0,
+      "engagement": 7,
+      "zeroReach": 416
+    },
+    "wordpress": {
+      "posts": 124,
+      "reach": 0,
+      "engagement": 394,
+      "zeroReach": 124
+    }
   }
 ]
