@@ -49,12 +49,21 @@ const REDIRECT_URI = `http://localhost:${PORT}/callback`;
 // which only covers the posts themselves, not comment creation
 // (confirmed: the first live attempt without this scope failed with
 // "(#200) Permissions error").
+// read_insights (added 2026-12-27): required for the /insights and
+// /video_insights endpoints (impressions/views) — pages_read_engagement
+// alone covers likes/comments but NOT impressions, confirmed directly:
+// a video_insights call with this scope missing failed with
+// "(#200) read_insights permission missing" even though the exact same
+// metric name is valid. Without it, fetch-analytics.mjs's Facebook
+// Impressions came back null for 415 of 416 posts — not a reach
+// problem, a missing-permission problem.
 const SCOPES = [
   "pages_show_list",
   "pages_manage_posts",
   "pages_read_engagement",
   "pages_manage_engagement",
   "business_management",
+  "read_insights",
 ].join(",");
 
 // The Business Portfolio that owns the Bharatat100 Page (from Page

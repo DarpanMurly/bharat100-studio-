@@ -387,22 +387,34 @@ async function fetchWordpressStats(entries) {
 
   const byId = {};
   let viewsByPostId = {};
-  try {
-    const postIds = entries.map((e) => e.id).join(",");
-    const viewsRes = await fetch(
-      `https://public-api.wordpress.com/rest/v1.1/sites/${blogId}/stats/views/posts?post_ids=${postIds}&num=30`,
-      { headers: { Authorization: `Bearer ${accessToken}` } }
-    );
-    const viewsJson = await viewsRes.json();
-    for (const p of viewsJson.posts ?? []) {
-      // WordPress's stats/views/posts endpoint returns "ID" (uppercase),
-      // unlike almost every other WordPress.com endpoint's lowercase
-      // "id" — confirmed directly, this was silently reading undefined
-      // before and always falling back to null.
-      viewsByPostId[p.ID] = p.views;
+  // The endpoint hard-caps at 100 post IDs per call ("Number of post IDs
+  // must be between 1 and 100") - found 2026-12-27 once the archive
+  // crossed 100 WordPress articles. A single over-limit call returns an
+  // {error, message} body with no "posts" field, which `?? []` silently
+  // swallowed as "zero posts have view data" instead of surfacing the
+  // real failure - every post fell back to Views: null with no visible
+  // error. Chunk into batches of 100, same pattern as YouTube's 50-ID cap.
+  const WORDPRESS_STATS_BATCH_SIZE = 100;
+  for (let i = 0; i < entries.length; i += WORDPRESS_STATS_BATCH_SIZE) {
+    const batch = entries.slice(i, i + WORDPRESS_STATS_BATCH_SIZE);
+    const postIds = batch.map((e) => e.id).join(",");
+    try {
+      const viewsRes = await fetch(
+        `https://public-api.wordpress.com/rest/v1.1/sites/${blogId}/stats/views/posts?post_ids=${postIds}&num=30`,
+        { headers: { Authorization: `Bearer ${accessToken}` } }
+      );
+      const viewsJson = await viewsRes.json();
+      if (viewsJson.error) throw new Error(viewsJson.message ?? viewsJson.error);
+      for (const p of viewsJson.posts ?? []) {
+        // WordPress's stats/views/posts endpoint returns "ID" (uppercase),
+        // unlike almost every other WordPress.com endpoint's lowercase
+        // "id" — confirmed directly, this was silently reading undefined
+        // before and always falling back to null.
+        viewsByPostId[p.ID] = p.views;
+      }
+    } catch (err) {
+      console.log(`  WordPress view stats failed for batch starting at ${i}: ${err.message}`);
     }
-  } catch (err) {
-    console.log(`  WordPress view stats failed: ${err.message}`);
   }
 
   for (const entry of entries) {
