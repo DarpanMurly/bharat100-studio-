@@ -105,7 +105,7 @@
   },
   {
     "date": "2026-12-27",
-    "fetchedAt": "2026-12-27T16:11:37.897Z",
+    "fetchedAt": "2026-12-27T17:04:55.060Z",
     "instagram": {
       "posts": 560,
       "reach": 15133,
@@ -126,15 +126,15 @@
     },
     "youtube": {
       "posts": 444,
-      "reach": 11187,
+      "reach": 11190,
       "engagement": 57,
       "zeroReach": 9
     },
     "facebook": {
       "posts": 416,
-      "reach": 0,
+      "reach": 49,
       "engagement": 310,
-      "zeroReach": 416
+      "zeroReach": 370
     },
     "bluesky": {
       "posts": 408,
@@ -150,9 +150,9 @@
     },
     "wordpress": {
       "posts": 124,
-      "reach": 0,
+      "reach": 193,
       "engagement": 394,
-      "zeroReach": 124
+      "zeroReach": 67
     }
   }
 ]
