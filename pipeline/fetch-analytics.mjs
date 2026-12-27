@@ -200,9 +200,17 @@ async function fetchFacebookPostStats(entries) {
       const fieldsJson = await fieldsRes.json();
       if (fieldsJson.error) throw new Error(fieldsJson.error.message);
 
+      // /insights (post_impressions_organic) 400s with "nonexisting field
+      // (insights)" for every video here — confirmed 2026-12-27 this is
+      // because facebook-publish.mjs's uploads land as FACEBOOK REELS
+      // (permalink_url is /reel/<id>/, not /videos/<id>/), which expose
+      // metrics through /video_insights under Reels-specific metric names,
+      // not the general Post/Video insights metric set. Also confirmed
+      // read_insights (added to facebook-auth.mjs's SCOPES the same day)
+      // is required — without it this 403s instead of 400ing.
       let impressions = null;
       try {
-        const insightsUrl = `https://graph.facebook.com/${FACEBOOK_GRAPH_VERSION}/${entry.id}/insights?metric=post_impressions_organic&access_token=${pageAccessToken}`;
+        const insightsUrl = `https://graph.facebook.com/${FACEBOOK_GRAPH_VERSION}/${entry.id}/video_insights?metric=blue_reels_play_count&access_token=${pageAccessToken}`;
         const insightsRes = await fetch(insightsUrl);
         const insightsJson = await insightsRes.json();
         impressions = insightsJson.data?.[0]?.values?.[0]?.value ?? null;
