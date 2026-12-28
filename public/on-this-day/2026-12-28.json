@@ -1,0 +1,50 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "1937",
+      "headline": "He was born on this day. Decades later, he stepped down as chairman on this exact same date."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "Who he was",
+      "headline": "Ratan Tata was born on December 28, 1937, in Bombay.",
+      "body": "Raised largely by his grandmother after his parents separated, he joined Tata Sons in 1991 as chairman, taking over a sprawling, loosely-federated group of companies and consolidating it into one of India's most recognized global conglomerates."
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "The coincidence",
+      "headline": "On December 28, 2012 - his 75th birthday - he retired as chairman of Tata Sons.",
+      "body": "After 21 years leading the group, he stepped down on the same calendar date he was born, handing over to his successor and taking the honorary title of Chairman Emeritus the very next day."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "A Viksit Bharat is still being built on institutions shaped by leaders like him.",
+      "body": "Under his tenure, Tata acquired Jaguar Land Rover and Corus Steel, took the group global, and backed low-cost innovations like the Nano and the Swach water purifier - proof that Indian institutions can compete, and lead, on the world stage."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "Wikipedia - Ratan Tata",
+      "url": "https://en.wikipedia.org/wiki/Ratan_Tata"
+    },
+    {
+      "text": "Business Standard - Ratan Tata birth anniversary: career milestones",
+      "url": "https://www.business-standard.com/india-news/ratan-tata-birth-anniversary-career-milestones-124122800379_1.html"
+    }
+  ]
+}

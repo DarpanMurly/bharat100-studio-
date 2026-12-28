@@ -84,6 +84,7 @@ import exportsnov26 from "./scripts/exportsnov26.json";
 import exportsrecord26 from "./scripts/exportsrecord26.json";
 import exportssep26 from "./scripts/exportssep26.json";
 import fpirecord26 from "./scripts/fpirecord26.json";
+import frido26 from "./scripts/frido26.json";
 import funyamin26 from "./scripts/funyamin26.json";
 import galaxeye26 from "./scripts/galaxeye26.json";
 import gangaexp26 from "./scripts/gangaexp26.json";
@@ -271,6 +272,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "exportsrecord26": exportsrecord26 as VideoScript,
   "exportssep26": exportssep26 as VideoScript,
   "fpirecord26": fpirecord26 as VideoScript,
+  "frido26": frido26 as VideoScript,
   "funyamin26": funyamin26 as VideoScript,
   "galaxeye26": galaxeye26 as VideoScript,
   "gangaexp26": gangaexp26 as VideoScript,

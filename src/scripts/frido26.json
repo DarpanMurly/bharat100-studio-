@@ -1,0 +1,47 @@
+{
+  "id": "frido26",
+  "title": "A consumer health startup just 10x'd its revenue run rate - then raised Rs 250 crore to go further",
+  "pillar": "Personal Growth",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2026-12-28",
+  "sources": [
+    "YourStory, December 2026 - Consumer health brand Frido raises Rs 250 Cr from Claypond Capital, OrbiMed",
+    "Entrackr, December 2026 - Frido raises Rs 250 Cr from Claypond Capital and OrbiMed"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "In under three years, this startup's revenue run rate went from Rs 60 crore to Rs 600 crore.",
+      "sub": "Now it's raised Rs 250 crore to keep going.",
+      "narration": "In under three years, this startup's revenue run rate went from sixty crore rupees to six hundred crore rupees. Now it's raised two hundred fifty crore rupees to keep going."
+    },
+    {
+      "kind": "stat",
+      "text": "Frido, a consumer health and mobility-support brand, raised Rs 250 crore in a round led by Ranjan Pai's Claypond Capital, with existing investor OrbiMed also participating.",
+      "stat": "Rs 250 Crore",
+      "statLabel": "Frido's funding round, led by Claypond Capital (Dec 2026)",
+      "narration": "Frido, a consumer health and mobility support brand, raised two hundred fifty crore rupees in a round led by Ranjan Pai's Claypond Capital, with existing investor OrbiMed also participating."
+    },
+    {
+      "kind": "point",
+      "text": "The company makes orthotics, ergonomic body supports and comfort footwear - everyday products built around a problem most people only notice once something starts to hurt.",
+      "narration": "The company makes orthotics, ergonomic body supports and comfort footwear - everyday products built around a problem most people only notice once something starts to hurt."
+    },
+    {
+      "kind": "point",
+      "text": "The new funds go toward product innovation, R&D, manufacturing expansion and more brand stores across Indian cities, building on OrbiMed's first investment back in 2024."
+    },
+    {
+      "kind": "closer",
+      "text": "No flashy category, no viral app - just a product that works, sold to people who needed it.",
+      "sub": "Sometimes the biggest growth story is the quietest one.",
+      "narration": "No flashy category, no viral app - just a product that works, sold to people who needed it. Sometimes the biggest growth story is the quietest one."
+    }
+  ],
+  "outroCta": "Follow for the next builder story",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next builder story.",
+  "caption": "In under three years, this startup's revenue run rate went from Rs 60 crore to Rs 600 crore. Now it's raised Rs 250 crore to keep going.\n\nFrido, a consumer health and mobility-support brand, raised Rs 250 crore in a round led by Ranjan Pai's Claypond Capital, with existing investor OrbiMed also participating. The company makes orthotics, ergonomic body supports and comfort footwear - everyday products built around a problem most people only notice once something starts to hurt. The new funds go toward product innovation, R&D, manufacturing expansion and more brand stores across Indian cities.\n\nNo flashy category, no viral app, just a product that works, sold to people who needed it.\n\nSources: YourStory, Entrackr (December 2026)",
+  "hashtags": ["#Bharat100", "#Startup", "#D2C", "#India2047"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}
