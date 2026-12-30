@@ -61,5 +61,9 @@
     "Threads": "6b34c645f825697b22ad41a0"
   },
   "blueskyPostUri": "at://did:plc:qpuxotrsnxru3ntu2qtpdunj/app.bsky.feed.post/3n5uuwc53nf2d",
-  "blueskyPostedAt": "2026-12-30T09:42:09.977Z"
+  "blueskyPostedAt": "2026-12-30T09:42:09.977Z",
+  "bufferPostLinks": {
+    "Instagram": "https://www.instagram.com/reel/DhkS_6xKg13/",
+    "Threads": "https://www.threads.com/@bharatat100/post/DhkSpL9BZdY"
+  }
 }
