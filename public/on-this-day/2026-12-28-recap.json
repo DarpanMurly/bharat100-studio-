@@ -1,0 +1,91 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "Weekly Recap",
+      "headline": "This week in India's growth story."
+    },
+    {
+      "kind": "recap-list",
+      "eyebrow": "Monday, Dec 21",
+      "headline": "3 stories.",
+      "listItems": [
+        "India's own satellite navigation system just got its full power back. A new satellite just crossed the threshold that matters.",
+        "He top-scored in the final that won India its first World Cup.",
+        "A startup that fixes India's messy warehouses just raised Rs 330 crore. Its backers think supply chains are the next big bet."
+      ]
+    },
+    {
+      "kind": "recap-list",
+      "eyebrow": "Tuesday, Dec 22",
+      "headline": "3 stories.",
+      "listItems": [
+        "An AI recruiting startup just raised $3.71 million. One of its founders was Airbnb's first female engineer.",
+        "He had almost no formal training. India now celebrates his birthday as National Mathematics Day.",
+        "Indian Railways just moved 140 million tonnes of freight in a single month. And the full-year number is already past 1,100 million tonnes, with four months still to go."
+      ]
+    },
+    {
+      "kind": "recap-list",
+      "eyebrow": "Wednesday, Dec 23",
+      "headline": "3 stories.",
+      "listItems": [
+        "He freed peasants from moneylender debt before India was even independent. The country marks his birthday as Farmers' Day.",
+        "A toys and games brand just raised Rs 600 crore. Its revenue grew 34% last year alone.",
+        "India's UPI just processed 9,500 payments every second, on average. That works out to a record 824 million transactions in a single day."
+      ]
+    },
+    {
+      "kind": "recap-list",
+      "eyebrow": "Thursday, Dec 24",
+      "headline": "3 stories.",
+      "listItems": [
+        "A milk delivery startup just got its fourth check from the same investor. That investor has now put in $125 million total.",
+        "India's first modern metro took its first run on this day - six stations, one Prime Minister on board.",
+        "India just approved Rs 14,500 crore for something most solar panels don't have: a way to store power after sunset. Enough storage capacity to back up 92 gigawatt-hours of electricity."
+      ]
+    },
+    {
+      "kind": "recap-list",
+      "eyebrow": "Friday, Dec 25",
+      "headline": "3 stories.",
+      "listItems": [
+        "A year ago, this airport didn't exist. It just crossed 4 million passengers.",
+        "India marks his birthday every year by asking how well its own government is actually working.",
+        "A startup just raised $11.5 million to build India's own GPS. Not a better app - an entirely new satellite network."
+      ]
+    },
+    {
+      "kind": "recap-list",
+      "eyebrow": "Saturday, Dec 26",
+      "headline": "4 stories.",
+      "listItems": [
+        "A cookware brand just raised Rs 250 crore. It's not chasing an app - it's building more factories.",
+        "A month ago, India's core industries posted their fastest growth on record. This month, that growth cut by more than half.",
+        "She trained at IIT Kharagpur. Arizona State just created an endowed professorship and gave her the first one.",
+        "He gave up a lucrative law practice to build a self-sufficient town for people everyone else refused to touch."
+      ]
+    },
+    {
+      "kind": "recap-list",
+      "eyebrow": "Sunday, Dec 27",
+      "headline": "3 stories.",
+      "listItems": [
+        "A startup just raised Rs 77 crore. To build India's first indigenous jet engine.",
+        "He charged an enemy machine-gun bunker alone, wounded and didn't stop until the position fell.",
+        "A year ago, India's semiconductor mission was mostly groundbreaking ceremonies. This year, five of those plants actually started shipping chips."
+      ]
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "Every week adds another piece.",
+      "body": "None of these stories are the whole picture on their own - the picture is what they add up to, one week at a time, for the next 20 years."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for next week's stories."
+    }
+  ]
+}

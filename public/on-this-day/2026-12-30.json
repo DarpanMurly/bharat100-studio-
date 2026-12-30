@@ -1,0 +1,50 @@
+{
+  "theme": "heritage",
+  "slides": [
+    {
+      "kind": "cover",
+      "year": "1943",
+      "headline": "He hoisted India's own flag on Indian soil, years before independence actually came."
+    },
+    {
+      "kind": "context",
+      "eyebrow": "What happened",
+      "headline": "On December 30, 1943, Subhas Chandra Bose hoisted the Indian tricolour at the Gymkhana Ground in Port Blair, Andaman Islands.",
+      "body": "Bose, leading the Indian National Army and the Azad Hind provisional government, had arrived in Port Blair the day before. The flag-raising marked the first time the tricolour flew over Indian territory, under Japanese military control during World War II."
+    },
+    {
+      "kind": "detail",
+      "eyebrow": "What it's remembered for",
+      "headline": "The Andaman and Nicobar Islands became the first Indian territory to fly a flag of self-rule, four years before actual independence.",
+      "body": "Bose renamed the islands Shaheed and Swaraj Dweep and declared them the first liberated territory of Azad Hind, even though real administrative control stayed with Japanese forces throughout."
+    },
+    {
+      "kind": "closer",
+      "eyebrow": "Why it matters for Viksit Bharat 2047",
+      "headline": "A flag raised without full control over the ground beneath it still became a rallying symbol for the independence that followed.",
+      "body": "Every December 30, Port Blair's Netaji Stadium - the same Gymkhana Ground - still marks the anniversary of that first hoisting."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for tomorrow's story."
+    }
+  ],
+  "sources": [
+    {
+      "text": "Free Press Journal - Andaman 1943 Flag Hoisting: 81 Years To Historic Moment Of First Indian Tricolour Being Unfurled By Subhash Chandra Bose",
+      "url": "https://www.freepressjournal.in/india/andaman-1943-flag-hoisting-81-years-to-historic-moment-of-first-indian-tricolour-being-unfurled-by-subhash-chandra-bose"
+    },
+    {
+      "text": "The News Minute - Netaji and hoisting of tricolour in the Andamans: What really happened in 1943?",
+      "url": "https://www.thenewsminute.com/news/netaji-and-hoisting-tricolour-andamans-what-really-happened-1943-94277"
+    }
+  ]
+}

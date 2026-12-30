@@ -10,9 +10,9 @@ import { promisify } from "node:util";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { parseFile } from "music-metadata";
 import { normalizeForSpeech } from "./normalize.mjs";
 import { syncRegistry } from "./registry.mjs";
+import { narrate } from "./narrate.mjs";
 
 const execFileAsync = promisify(execFile);
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -25,21 +25,6 @@ const SCENE_PAUSE_SEC = 0.45; // breathing room after each line before the next 
 // read every row rather than just the ones that used to fit.
 const OUTRO_HOLD_SEC = 4.5;
 const TAIL_SEC = 1.2; // hold last frame before video ends
-
-async function narrate(text, voice, outPath) {
-  await execFileAsync("python", [
-    "-m",
-    "edge_tts",
-    "--voice",
-    voice,
-    "--text",
-    text,
-    "--write-media",
-    outPath,
-  ]);
-  const meta = await parseFile(outPath);
-  return meta.format.duration ?? 2;
-}
 
 async function main() {
   const scriptId = process.argv[2];
@@ -79,7 +64,7 @@ async function main() {
     const text = normalizeForSpeech(rawText);
     const clipPath = path.join(outDir, `clip_${i}.mp3`);
     process.stdout.write(`  [${i + 1}/${script.scenes.length}] narrating: "${text.slice(0, 60)}..." `);
-    const dur = await narrate(text, script.voice, clipPath);
+    const dur = await narrate(text, clipPath, script.voice);
     durationsSec.push(dur);
     clipPaths.push(clipPath);
     console.log(`${dur.toFixed(2)}s`);
@@ -92,7 +77,7 @@ async function main() {
   );
   const outroClipPath = path.join(outDir, "clip_outro.mp3");
   process.stdout.write(`  [outro] narrating: "${outroText.slice(0, 60)}..." `);
-  const outroSpokenDur = await narrate(outroText, script.voice, outroClipPath);
+  const outroSpokenDur = await narrate(outroText, outroClipPath, script.voice);
   console.log(`${outroSpokenDur.toFixed(2)}s`);
 
   // silence clips: inter-scene pause + outro reading hold

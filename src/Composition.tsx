@@ -164,6 +164,7 @@ import railfreightnov26 from "./scripts/railfreightnov26.json";
 import rajasood26 from "./scripts/rajasood26.json";
 import ramanathan26 from "./scripts/ramanathan26.json";
 import raphemphibr26 from "./scripts/raphemphibr26.json";
+import renewable30926 from "./scripts/renewable30926.json";
 import renewables26 from "./scripts/renewables26.json";
 import repm26 from "./scripts/repm26.json";
 import rewachurhat26 from "./scripts/rewachurhat26.json";
@@ -352,6 +353,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "rajasood26": rajasood26 as VideoScript,
   "ramanathan26": ramanathan26 as VideoScript,
   "raphemphibr26": raphemphibr26 as VideoScript,
+  "renewable30926": renewable30926 as VideoScript,
   "renewables26": renewables26 as VideoScript,
   "repm26": repm26 as VideoScript,
   "rewachurhat26": rewachurhat26 as VideoScript,
