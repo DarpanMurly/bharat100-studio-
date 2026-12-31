@@ -1,0 +1,48 @@
+{
+  "id": "procmart26",
+  "title": "This B2B marketplace's revenue grew 57% in a year - so its own backers just put in Rs 50 crore more",
+  "pillar": "Personal Growth",
+  "voice": "en-IN-PrabhatNeural",
+  "musicVolume": 0.08,
+  "publishDate": "2027-01-01",
+  "sources": [
+    "Entrackr, December 31, 2026 - ProcMart raises Rs 50 Cr from Fundamentum and Alteria Capital at Rs 1,235 Cr valuation",
+    "StartupFox, December 31, 2026 - ProcMart Raises Rs 50 Crore From Fundamentum and Alteria as Losses Grow in Step With Revenue"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "This B2B marketplace's revenue grew 57% in a year.",
+      "sub": "So its own backers just put in Rs 50 crore more.",
+      "narration": "This B2B marketplace's revenue grew fifty-seven percent in a year. So its own backers just put in fifty crore rupees more."
+    },
+    {
+      "kind": "stat",
+      "text": "ProcMart, a B2B procurement marketplace, raised Rs 50 crore from existing investors Fundamentum and Alteria Capital, at an estimated valuation of Rs 1,235 crore - up from Rs 910 crore in its last round.",
+      "stat": "Rs 50 Cr",
+      "statLabel": "ProcMart's extension round from Fundamentum and Alteria Capital (Dec 2026)",
+      "narration": "ProcMart, a B2B procurement marketplace, raised fifty crore rupees from existing investors Fundamentum and Alteria Capital, at an estimated valuation of twelve thirty-five crore rupees, up from nine hundred ten crore rupees in its last round."
+    },
+    {
+      "kind": "point",
+      "text": "Fundamentum put in Rs 35 crore of equity, and Alteria Capital added Rs 15 crore in debt - the company's existing backers doubling down, not new money coming in to prop it up.",
+      "narration": "Fundamentum put in thirty-five crore rupees of equity, and Alteria Capital added fifteen crore rupees in debt. The company's existing backers doubling down, not new money coming in to prop it up."
+    },
+    {
+      "kind": "point",
+      "text": "ProcMart's operating revenue rose to about Rs 772 crore in FY26, up 57% from Rs 491 crore the year before - though its losses widened too, from Rs 26 crore to Rs 41 crore.",
+      "narration": "ProcMart's operating revenue rose to about seven hundred seventy-two crore rupees in F-Y-twenty-six, up fifty-seven percent from four hundred ninety-one crore rupees the year before, though its losses widened too, from twenty-six crore rupees to forty-one crore rupees."
+    },
+    {
+      "kind": "closer",
+      "text": "Growing fast and burning more cash isn't a contradiction at this stage.",
+      "sub": "It's what scaling B2B infrastructure in India actually looks like.",
+      "narration": "Growing fast and burning more cash isn't a contradiction at this stage. It's what scaling B2B infrastructure in India actually looks like."
+    }
+  ],
+  "outroCta": "Follow for the next builder story",
+  "outroNarration": "Follow Bhaarat, at, one hundred, for the next builder story.",
+  "caption": "This B2B marketplace's revenue grew 57% in a year. So its own backers just put in Rs 50 crore more.\n\nProcMart, a B2B procurement marketplace, raised Rs 50 crore from existing investors Fundamentum and Alteria Capital, at an estimated valuation of Rs 1,235 crore - up from Rs 910 crore in its last round. Fundamentum put in Rs 35 crore of equity and Alteria Capital added Rs 15 crore in debt - the company's existing backers doubling down, not new money coming in to prop it up. ProcMart's operating revenue rose to about Rs 772 crore in FY26, up 57% from Rs 491 crore the year before, though its losses widened too, from Rs 26 crore to Rs 41 crore.\n\nGrowing fast and burning more cash isn't a contradiction at this stage. It's what scaling B2B infrastructure in India actually looks like.\n\nSources: Entrackr, StartupFox (December 2026)\n\nIndependent citizen project. Not affiliated with the Government of India.\n\n#Bharat100 #Startup #B2B #India2047",
+  "hashtags": ["#Bharat100", "#Startup", "#B2B", "#India2047"],
+  "platforms": ["Instagram", "YouTube", "X", "Threads", "Facebook", "Mastodon", "Bluesky"]
+}

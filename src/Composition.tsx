@@ -155,6 +155,7 @@ import pminov26 from "./scripts/pminov26.json";
 import pmioct26 from "./scripts/pmioct26.json";
 import pmrc26 from "./scripts/pmrc26.json";
 import portslogistics26 from "./scripts/portslogistics26.json";
+import procmart26 from "./scripts/procmart26.json";
 import prozo26 from "./scripts/prozo26.json";
 import punemetro26 from "./scripts/punemetro26.json";
 import punjabradiothon26 from "./scripts/punjabradiothon26.json";
@@ -344,6 +345,7 @@ const scriptRegistry: Record<string, VideoScript> = {
   "pmioct26": pmioct26 as VideoScript,
   "pmrc26": pmrc26 as VideoScript,
   "portslogistics26": portslogistics26 as VideoScript,
+  "procmart26": procmart26 as VideoScript,
   "prozo26": prozo26 as VideoScript,
   "punemetro26": punemetro26 as VideoScript,
   "punjabradiothon26": punjabradiothon26 as VideoScript,
